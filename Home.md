@@ -6,22 +6,15 @@
 [![ISSUES](https://img.shields.io/github/issues/F9y4ng/GreasyFork-Scripts?logo=github&style=for-the-badge "ISSUES")](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
 [![STARS](https://img.shields.io/github/stars/F9y4ng/GreasyFork-Scripts?color=brightgreen&logo=github&style=for-the-badge "STARS")](https://github.com/login?return_to=%2FF9y4ng%2FGreasyFork-Scripts)
 
-- ## [**Font Rendering.user.js**](Font_Rendering) (`version 2021.09.05.2`)
+- ## [**Font Rendering.user.js**](Font_Rendering) 
 
-  简介：让每个页面的字体变得有质感，默认使用微软雅黑字体，亦可自定义设置多种中文字体，附加字体描边、字体重写、字体阴影、字体平滑、对特殊样式元素的过滤和许可等效果，脚本菜单中可使用
-  设置界面进行参数设置，亦可对某域名下所有页面进行排除渲染。
-
-  > `version 2021.09.05.2`
+  简介：让每个页面的字体变得有质感，默认使用微软雅黑字体，亦可自定义设置多种中文字体，附加字体描边、字体重写、字体阴影、字体平滑、对特殊样式元素的过滤和许可等效果，脚本菜单中可使用设置界面进行参数设置，亦可对某域名下所有页面进行排除渲染。
 
   重大版本更新，请使用前仔细查看 [**脚本使用说明**](Font_Rendering)。`New`
 
   `!!! 首次使用前请仔细阅读使用说明！仔细阅读使用说明！阅读使用说明 !!!`
 
   `!!! 请勿使用来源未知的备份文件，以防跨站脚本攻击 !!!`
-
-  ```text
-  @ 修正bugs, 优化代码。
-  ```
 
   > [关于字体的添加](#)
   >
@@ -36,18 +29,11 @@
   > 根据**自有显示器的配置及设置**的情况，通过[脚本配置界面](#脚本设置界面)修正相关的参数来达到最佳的显示效果。如在使用过程中遇到错误或使用问题，请到
   > [@Github](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 或 [@Greasyfork](https://greasyfork.org/scripts/416688/feedback) 给我留言反馈。
 
-- ## [**Google & Baidu Switcher.user.js**](Google_Baidu_Switcher) (`version 3.6.20210905.2`)
+- ## [**Google & Baidu Switcher.user.js**](Google_Baidu_Switcher)
 
-  简介：最新版本的集合谷歌、百度、必应的搜索引擎跳转工具，必应跳转可在菜单进行自定义设置。此版本无外部脚本调用，更快速和准确的进行按钮定位，显示速度大大提升。如有异常请清空浏览器缓
-  存，再次载入使用，感谢使用！
-
-  > `version 3.6.20210905.2`
+  简介：最新版本的集合谷歌、百度、必应的搜索引擎跳转工具，必应跳转可在菜单进行自定义设置。此版本无外部脚本调用，更快速和准确的进行按钮定位，显示速度大大提升。如有异常请清空浏览器缓存，再次载入使用，感谢使用！
 
   重大版本更新，请使用前仔细查看 [**脚本使用说明**](Google_Baidu_Switcher)。`New`
-
-  ```text
-  @ 修正bugs, 优化代码。
-  ```
 
   > [**重要说明**](#)
   >
