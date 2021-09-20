@@ -20,9 +20,8 @@
 > ### 脚本调试日志 - 浏览器按F12打开日志界面 ```new```
 ![脚本日志记录](https://z3.ax1x.com/2021/09/20/4G7xjs.png "脚本日志记录")
 
-## 脚本错误反馈（图）
+## 脚本错误反馈（图）```new```
 
-> ### 脚本错误反馈 ```new```
 > #### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。此时，我们希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 或 [GreasyFork](https://greasyfork.org/scripts/416688/feedback) 。
 ![脚本错误反馈](https://z3.ax1x.com/2021/09/20/4GoyvR.png "脚本错误反馈")
 
