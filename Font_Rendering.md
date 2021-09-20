@@ -13,7 +13,7 @@
 
 2. [Script@GreasyFork](https://greasyfork.org/scripts/416688) 
 
-3. [Script@OpenuserJs](#)  -暂时停用-
+3. [Script@OpenuserJs（namespace专用）](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) ```（注意：namespace专用的脚本名称与“字体渲染（自用脚本）”不一致请勿重复安装）```
 
 ## 脚本日志记录（图）
 
