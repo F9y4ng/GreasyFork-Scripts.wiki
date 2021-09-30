@@ -16,7 +16,7 @@
 
 > 1. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 > 2. [Script@GreasyFork](https://greasyfork.org/scripts/416688)
-> 3. <a href="https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)">Script@OpenuserJsnamespace专用</a> ```（注意：namespace专用的脚本名称与“字体渲染（自用脚本）”不一致请勿重复安装）```
+> 3. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) [namespace专用] ```（注意：namespace专用的脚本名称与“字体渲染（自用脚本）”不一致请勿重复安装）```
 
 ## 脚本日志记录（图）
 
