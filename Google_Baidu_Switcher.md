@@ -12,7 +12,7 @@
 ![脚本菜单栏](https://z3.ax1x.com/2021/10/05/4jfN0s.png "脚本菜单栏")
 
 > ### 脚本菜单栏- 设置页面
-![设置页面](https://z3.ax1x.com/2021/10/05/4jfU7n.png "设置页面")
+![设置页面](https://z3.ax1x.com/2021/10/19/5d2Hk4.png "设置页面")
 
 > ### 菜单栏修改BING设置
 ![菜单栏修改BING设置](https://z3.ax1x.com/2021/07/21/WadjNn.png "菜单栏修改BING设置")
