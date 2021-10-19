@@ -10,7 +10,7 @@
 
  ***
 
-# 使用说明 V3.8.0 ```new```<a name="guide"></a>
+# 使用说明 V3.8.1 ```new```<a name="guide"></a>
 
 ## 脚本的安装途径
 
@@ -48,7 +48,7 @@
 
 > ### 脚本设置界面 [[使用帮助](#configText)] <a name="config"></a>
 
-![脚本设置UI界面](https://z3.ax1x.com/2021/09/14/4kmkCQ.png "脚本设置UI界面")
+![脚本设置UI界面](https://z3.ax1x.com/2021/10/19/5dgarT.png "脚本设置UI界面")
 
 > ### 脚本设置界面 - 保存与预览 <a name="save"></a> 
 
