@@ -10,7 +10,7 @@
 
  ***
 
-# 使用说明 V3.8.2 ```new```<a name="guide"></a>
+# 使用说明 V3.8.5 ```new```<a name="guide"></a>
 
 ## 脚本的安装途径
 
@@ -28,7 +28,7 @@
 
 > ##### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 或 [GreasyFork](https://greasyfork.org/scripts/416688/feedback)
 
-![脚本错误反馈](https://z3.ax1x.com/2021/09/20/4GoyvR.png "脚本错误反馈")
+![脚本错误反馈](https://z3.ax1x.com/2021/11/03/IEBwon.png "脚本错误反馈")
 
 ## 自适应滚动条（图）
 
@@ -80,7 +80,7 @@
 
 > ##### <b style="color:darkred">您可以通过此功能向字体表自行添加您需要的新字体，要根据所给出的预设格式添加，请仔细阅读 [[1.1 自定义字体的添加]](#custom) 的说明。</b>
 
-![自定义字体的添加](https://z3.ax1x.com/2021/09/27/4gxghj.png "自定义字体的添加")
+![自定义字体的添加](https://z3.ax1x.com/2021/11/03/IE0j2T.png "自定义字体的添加")
 
 > ### 脚本设置中关于数据重置 ```new``` <a name="resetconfig"></a> [[使用说明](#resetconfigText)]
 
