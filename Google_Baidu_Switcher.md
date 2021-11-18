@@ -39,7 +39,7 @@
 
 > ### Greasemonkey 的脚本菜单
 ![兼容Greasemonkey - 脚本菜单1](https://z3.ax1x.com/2021/06/26/RG3SkF.png "兼容Greasemonkey - 脚本菜单1")
-![兼容Greasemonkey - 脚本菜单2](https://z3.ax1x.com/2021/07/21/Waw8UA.png "兼容Greasemonkey - 脚本菜单2")
+![兼容Greasemonkey - 脚本菜单2](https://z3.ax1x.com/2021/11/18/IT4DOA.png "兼容Greasemonkey - 脚本菜单2")
 
 > ### 兼容AC-baidu双栏居中
 ![兼容AC-baidu双栏居中](https://z3.ax1x.com/2021/06/26/RG3ZTO.png "兼容AC-baidu双栏居中")
