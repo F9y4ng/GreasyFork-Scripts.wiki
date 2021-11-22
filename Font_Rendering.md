@@ -26,7 +26,7 @@
 
 ## 脚本错误反馈（图） ```new```
 
-> ##### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 或 [GreasyFork](https://greasyfork.org/scripts/416688/feedback)
+> ##### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
 
 ![脚本错误反馈](https://z3.ax1x.com/2021/11/03/IEBwon.png "脚本错误反馈")
 
