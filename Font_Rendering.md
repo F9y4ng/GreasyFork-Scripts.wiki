@@ -41,9 +41,9 @@
 > ### 脚本菜单项 - 点击“字体渲染设置”进入设置界面<a name="hotkey"></a>
 
 > 脚本菜单项新增了键盘快捷键(Alt+字母)操作脚本菜单的配置项。`New`
-* 字体渲染设置 → `Alt+P` / `Command+P`
-* 排除渲染/重新渲染 → `Alt+X` / `Command+X`
-* VIP 高级功能开关 → `Alt+G` / `Command+G`
+* 字体渲染设置 → `Alt+P` / `Command+U`
+* 排除渲染/重新渲染 → `Alt+X` / `Command+D`
+* VIP 高级功能开关 → `Alt+G` / `Command+E`
 * 向作者反馈问题或建议 → `Alt+T` / `Command+T`
 > ##### 防止多次触发，键盘快捷键每次点击之间有不同时间的间隔要求，多次快速触发快捷键将被忽略。
 
