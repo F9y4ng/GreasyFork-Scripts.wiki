@@ -51,7 +51,7 @@
 
 > ### 脚本菜单项 - VIP 高级功能设置
 
-![高级功能设置](https://z3.ax1x.com/2021/10/06/4vOVMR.png "高级功能设置")
+![高级功能设置](https://z3.ax1x.com/2021/11/23/o9Hq5n.png "高级功能设置")
 
 > ### 脚本设置界面 [[使用帮助](#configText)] <a name="config"></a>
 
