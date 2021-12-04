@@ -1,4 +1,4 @@
-# [**GreasyFork Scripts**](https://f9y4ng.github.io/GreasyFork-Scripts/) - (F9y4ng) [![WIKI](https://img.shields.io/badge/WIKI-GREASYFORK%20SCRIPTS-brightgreen.svg?logo=github "wiki")](https://github.com/F9y4ng/GreasyFork-Scripts/wiki)
+# [**GreasyFork Scripts**](https://f9y4ng.github.io/GreasyFork-Scripts/) [![WIKI](https://img.shields.io/badge/WIKI-GREASYFORK%20SCRIPTS-brightgreen.svg?logo=github "wiki")](https://github.com/F9y4ng/GreasyFork-Scripts/wiki)
 
 [![LICENSE](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg?style=for-the-badge&logo=github "LICENSE")](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/LICENSE)
 [![LAST COMMIT](https://img.shields.io/github/last-commit/F9y4ng/GreasyFork-Scripts?color=blue&logo=github&style=for-the-badge "LAST COMMIT")](https://github.com/F9y4ng/GreasyFork-Scripts/commits/master)
@@ -30,14 +30,16 @@
 
 > **如果您需要向字体表添加自定义字体，请按[帮助说明的指引](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font_Rendering#customfont)进行操作。**
 
-> 如果您需要增加新的字体进入代码字体表，请将 **完整且准确** 的字体 **中文全称** 及 **英文全称** 按 **预设格式** 添加进自定义字体列表。格式如：```{"ch":"鸿蒙黑体", "en":"HarmonyOS Sans SC"}```
+> 如果您需要增加新的字体进入代码字体表，请将 **完整且准确** 的字体 **中文全称** 及 **英文全称** 按 **预设格式** 添加进自定义字体列表。
+>
+>格式如：```{"ch":"鸿蒙黑体", "en":"HarmonyOS Sans SC"}```
 >
 > * 新增字体，一般情况下只接受字重为 **标准体/Regular** 的字体，需调整字重（粗体）请使用字体描边进行设置。
 > * 另外，网络上很多字体存在各种修改版、Hack 版，非原版字体会造成字体名不一致，从而使得代码无法识别。
 
 > 每当您的计算机安装了新字体，若要使其 **立即生效**，请在“ **VIP 高级功能开关** ”中为当前网站重建字体列表缓存。
-> * 注1：由于操作系统字体缓存，在计算机安装新字体后请**重启浏览器**，确保系统字体缓存在浏览器中生效。（某些浏览器存在此问题）
-> * 注2：要使所有域名网站的字体列表均立刻生效，需分别对要使用新字体的网站进行字体缓存重建处理，或等待缓存自动过期（24小时）
+> * 注1：由于操作系统字体缓存，在计算机安装新字体后请**重启浏览器**，确保系统字体缓存在浏览器中生效。
+> * 注2：要使所有域名网站的字体列表均立刻生效，可进入浏览器设置清空所有缓存。（ctrl+shift+del）
 
 ### **关于字体缩放**
 
