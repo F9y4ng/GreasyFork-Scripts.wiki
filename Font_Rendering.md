@@ -55,7 +55,7 @@
 
 > ### 脚本设置界面 [[使用帮助](#configText)] <a name="config"></a>
 
-![脚本设置UI界面](https://z3.ax1x.com/2021/10/31/ISoQa9.png "脚本设置UI界面")
+![脚本设置UI界面](https://s4.ax1x.com/2021/12/23/TJpQzD.png "脚本设置UI界面")
 
 > ### 脚本设置界面 - 保存与预览 <a name="save"></a> 
 
