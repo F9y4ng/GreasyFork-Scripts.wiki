@@ -16,7 +16,7 @@
 
 简介：无需安装MacType，优化浏览器字体显示，让每个页面的中文字体变得有质感，默认使用微软雅黑字体，亦可自定义设置多种中文字体，附加字体描边、字体重写、字体阴影、字体平滑、对特殊样式元素的过滤和许可等效果，脚本菜单中可使用设置界面进行参数设置，亦可对某域名下所有页面进行排除渲染，兼容常用的 Greasemonkey 脚本和浏览器插件。
 
-`!!! 重大版本更新，请使用前仔细查看 !!!` [[脚本使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font_Rendering)] `New`
+`!!! 重大版本更新，请使用前仔细查看` [[脚本使用说明 - WIKI](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font_Rendering)] `New !!!`
 
 `!!! 首次使用前请仔细阅读使用说明！仔细阅读使用说明！阅读使用说明 !!!`
 
@@ -48,7 +48,7 @@
 
 > 字体比例缩放（正式版），默认关闭，请在 **高级核心功能设置** 中打开字体缩放功能。
 >
-> * **已知问题：** 因Gecko(Firefox)内核对JS脚本及CSS限制，对部分网站兼容性较差，我们建议Gecko(Firefox)内核的用户谨慎使用该功能。
+> * **已知问题：** 因Gecko(Firefox)内核对JS脚本及CSS限制，强烈建议Firefox用户谨慎使用该功能。
 > * **未知情况：** 如在非Firefox浏览器中遇到样式异常或坐标偏移，请及时到 [@Github](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 向我反馈。
 
 ### **字体渲染（自用脚本）的新版本已完成，在使用新版脚本前，请注意以下事项：**
@@ -62,7 +62,7 @@
 
 简介：最新版本的集合谷歌、百度、必应的搜索引擎跳转工具，必应跳转可在菜单进行自定义设置。此版本无外部脚本调用，更快速和准确的进行按钮定位，显示速度大大提升。如有异常请清空浏览器缓存，再次载入使用，感谢使用！
 
-`!!! 重大版本更新，请使用前仔细查看 !!!` [[脚本使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Google_Baidu_Switcher)]`New`
+`!!! 重大版本更新，请使用前仔细查看` [[脚本使用说明 - WIKI](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Google_Baidu_Switcher)] `New !!!`
 
 `!!! 自动更新检测默认开启 !!!`
 
