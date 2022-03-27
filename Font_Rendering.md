@@ -2,11 +2,11 @@
 
 > ### 渲染前效果
 
-![渲染前](https://z3.ax1x.com/2021/08/22/hSMhIU.png "渲染前")
+![渲染前](https://s3.ax1x.com/2021/08/22/hSMhIU.png "渲染前")
 
 > ### 渲染后效果
 
-![渲染后](https://z3.ax1x.com/2021/08/22/hSMTz9.png "渲染后")
+![渲染后](https://s3.ax1x.com/2021/08/22/hSMTz9.png "渲染后")
 
  ***
 
@@ -22,19 +22,19 @@
 
 > ##### 脚本调试日志（浏览器按F12打开控制台console界面可看到以下信息）
 
-![脚本日志记录](https://z3.ax1x.com/2021/11/03/IVuHnU.png "脚本日志记录")
+![脚本日志记录](https://s3.ax1x.com/2021/11/03/IVuHnU.png "脚本日志记录")
 
 ## 脚本错误反馈（图） ```new```
 
 > ##### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
 
-![脚本错误反馈](https://z3.ax1x.com/2021/11/03/IEBwon.png "脚本错误反馈")
+![脚本错误反馈](https://s3.ax1x.com/2021/11/03/IEBwon.png "脚本错误反馈")
 
 ## 自适应滚动条（图）
 
 > ##### 脚本设置界面的自适应滚动条会在浏览器不能在当前页面完整显示时自动出现，以保证您可以正常操作。
 
-![自适应滚动条](https://z3.ax1x.com/2021/10/06/4vOge0.png "自适应滚动条")
+![自适应滚动条](https://s3.ax1x.com/2021/10/06/4vOge0.png "自适应滚动条")
 
 ## 脚本菜单（图）（脚本菜单延时载入）
 
@@ -61,11 +61,11 @@
 
 > ##### 预览按钮 [[使用说明](#previewText)]
 
-![保存与预览](https://z3.ax1x.com/2021/07/23/WyE3TK.png "预览")
+![保存与预览](https://s3.ax1x.com/2021/07/23/WyE3TK.png "预览")
 
 > ##### 保存按钮 [[操作预览](#savedate)]
 
-![保存与预览](https://z3.ax1x.com/2021/07/23/WyEJYD.png "保存")
+![保存与预览](https://s3.ax1x.com/2021/07/23/WyEJYD.png "保存")
 
 > ### 脚本设置中既定的字体表 - 需新增字体，请使用[自定义字体添加功能](#customfont)。
 
@@ -77,13 +77,13 @@
 
 > ##### <b style="color:darkred">通过判断您的系统中是否已安装过既定的字体表中所列举的字体，如果有安装则在列表中显示出来，字体表如下图所示：</b>
 
-![字体的选择](https://z3.ax1x.com/2021/07/10/WSPCq0.png "字体的选择")
+![字体的选择](https://s3.ax1x.com/2021/07/10/WSPCq0.png "字体的选择")
 
 > ### 脚本设置中关于自定义字体的添加 <a name="customfont"></a>
 
 > ##### <b style="color:darkred">自定义字体添加的开关。</b>
 
-![自定义字体的添加开关](https://z3.ax1x.com/2021/11/30/olHu9A.png "自定义字体的添加开关")
+![自定义字体的添加开关](https://s3.ax1x.com/2021/11/30/olHu9A.png "自定义字体的添加开关")
 
 > ##### <b style="color:darkred">您可以通过此功能向字体表自行添加您需要的新字体，要根据所给出的预设格式添加，请仔细阅读 [[1.1 自定义字体的添加]](#custom) 的说明。</b>
 
@@ -91,23 +91,23 @@
 
 > ### 脚本设置中关于数据重置 ```new``` <a name="resetconfig"></a> [[使用说明](#resetconfigText)]
 
-![数据重置](https://z3.ax1x.com/2021/07/29/WHvS6f.png "数据重置")
+![数据重置](https://s3.ax1x.com/2021/07/29/WHvS6f.png "数据重置")
 
 > ### 脚本设置中关于数据备份与还原 ```new``` <a name="backupconfig"></a> [[使用说明](#backupconfigText)]
 
-![数据备份](https://z3.ax1x.com/2021/07/10/WSPkIU.png "数据备份")
+![数据备份](https://s3.ax1x.com/2021/07/10/WSPkIU.png "数据备份")
 
 > ### 脚本设置中关于数据保存 ```new``` <a name="savedate"></a> [[使用说明](#saveText)]
 
-![数据保存](https://z3.ax1x.com/2021/07/15/WnjdQx.png "数据保存")
+![数据保存](https://s3.ax1x.com/2021/07/15/WnjdQx.png "数据保存")
 
 > ##### <b style="color:darkred">可设置独立网站的个性化数据的管理</b>
 
-![数据保存-个性化](https://z3.ax1x.com/2021/07/15/Wnj0OK.png "数据保存-个性化")
+![数据保存-个性化](https://s3.ax1x.com/2021/07/15/Wnj0OK.png "数据保存-个性化")
 
 > ##### <b style="color:darkred">网站个性化数据列表的管理</b> <a name="alldate"></a> [[使用说明](#saveText)]
 
-![数据保存-个性化管理](https://z3.ax1x.com/2021/11/30/olH8HS.png "数据保存-个性化管理")
+![数据保存-个性化管理](https://s3.ax1x.com/2021/11/30/olH8HS.png "数据保存-个性化管理")
 
 ## 脚本菜单中排除功能的介绍
 
@@ -117,7 +117,7 @@
 
 > ### 将排除的域名恢复字体渲染
 
-![将排除的域名恢复字体渲染](https://z3.ax1x.com/2021/11/18/IT1WFg.png "将排除的域名恢复字体渲染")
+![将排除的域名恢复字体渲染](https://s3.ax1x.com/2021/11/18/IT1WFg.png "将排除的域名恢复字体渲染")
 
 ## 脚本设置界面的介绍 <a name="configText"></a>
 
