@@ -2,11 +2,11 @@
 
 > ### 渲染前效果
 
-![渲染前](https://s3.ax1x.com/2021/08/22/hSMhIU.png "渲染前")
+![FR-before](https://user-images.githubusercontent.com/15855068/161383615-04fd1165-ac92-4337-9a26-933152228e2c.png)
 
 > ### 渲染后效果
 
-![渲染后](https://s3.ax1x.com/2021/08/22/hSMTz9.png "渲染后")
+![FR-after](https://user-images.githubusercontent.com/15855068/161383627-facce1e5-0c05-42cf-b0bc-dd967ab0ddc6.png)
 
  ***
 
@@ -22,19 +22,19 @@
 
 > ##### 脚本调试日志（浏览器按F12打开控制台console界面可看到以下信息）
 
-![脚本日志记录](https://s3.ax1x.com/2021/11/03/IVuHnU.png "脚本日志记录")
+![console](https://user-images.githubusercontent.com/15855068/161383635-a6d1d8b4-1e31-483f-acee-1f29d6e37e2b.png)
 
 ## 脚本错误反馈（图） ```new```
 
 > ##### 如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。希望您能及时将此信息反馈至 [Github(默认)](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
 
-![脚本错误反馈](https://s3.ax1x.com/2021/11/03/IEBwon.png "脚本错误反馈")
+![errorRep](https://user-images.githubusercontent.com/15855068/161383649-971eeefe-bcac-4f28-a5da-b12e003d0778.png)
 
 ## 自适应滚动条（图）
 
 > ##### 脚本设置界面的自适应滚动条会在浏览器不能在当前页面完整显示时自动出现，以保证您可以正常操作。
 
-![自适应滚动条](https://s3.ax1x.com/2021/10/06/4vOge0.png "自适应滚动条")
+![scrollingbar](https://user-images.githubusercontent.com/15855068/161383659-6e1044c5-f00d-4215-82c1-d7e0ec6813e1.png)
 
 ## 脚本菜单（图）（脚本菜单延时载入）
 
@@ -47,77 +47,77 @@
 * 向作者反馈问题或建议 → `Alt+T` / `Command+U`
 > ##### 防止多次触发，键盘快捷键每次点击之间有不同时间的间隔要求，多次快速触发快捷键将被忽略。
 
-![脚本菜单项](https://s4.ax1x.com/2021/12/14/ovPjQU.png "脚本菜单项")
+![menus](https://user-images.githubusercontent.com/15855068/161383682-41863137-fd1c-4c67-8ff8-1ceafe3be436.png)
 
 > ### 脚本菜单项 - 高级核心功能设置
 
-![高级功能设置](https://s4.ax1x.com/2021/12/14/oviASK.png "高级功能设置")
+![VIP](https://user-images.githubusercontent.com/15855068/161383695-05547ddb-d178-4ae8-97de-e5730a58515b.png)
 
 > ### 脚本设置界面 [[使用帮助](#configText)] <a name="config"></a>
 
-![脚本设置UI界面](https://s4.ax1x.com/2021/12/23/TJpQzD.png "脚本设置UI界面")
+![settingUI](https://user-images.githubusercontent.com/15855068/161383706-d8c22acc-f8e1-4a96-b960-b7c200df1b79.png)
 
 > ### 脚本设置界面 - 保存与预览 <a name="save"></a> 
 
 > ##### 预览按钮 [[使用说明](#previewText)]
 
-![保存与预览](https://s3.ax1x.com/2021/07/23/WyE3TK.png "预览")
+![preview](https://user-images.githubusercontent.com/15855068/161383713-9b99dcc8-26ab-40ce-a568-da63bd524030.png)
 
 > ##### 保存按钮 [[操作预览](#savedate)]
 
-![保存与预览](https://s3.ax1x.com/2021/07/23/WyEJYD.png "保存")
+![save](https://user-images.githubusercontent.com/15855068/161383717-2834fafe-4d99-4d96-9f66-d41c4a73325d.png)
 
 > ### 脚本设置中既定的字体表 - 需新增字体，请使用[自定义字体添加功能](#customfont)。
 
 > ##### ```字体的检测是以英文字体名为准，中文字体名作为辅助，所以您想添加新字体，请将字体的中英文名全称和PostScript名称一起提供。```
 
-![既定的字体表](https://s1.ax1x.com/2022/04/02/qIDG8K.png "既定的字体表")
+![insertFonts](https://user-images.githubusercontent.com/15855068/161383729-dc89bfa4-cd1c-4df1-80cb-f5ad819e1041.png)
 
 > ### 脚本设置中关于字体的选择 <a name="setfont"></a> [[使用说明](#setfontText)]
 
 > ##### <b style="color:darkred">通过判断您的系统中是否已安装过既定的字体表中所列举的字体，如果有安装则在列表中显示出来，字体表如下图所示：</b>
 
-![字体的选择](https://s3.ax1x.com/2021/07/10/WSPCq0.png "字体的选择")
+![fontSelect](https://user-images.githubusercontent.com/15855068/161383751-e5971f60-2cf7-4082-bc46-6b9d30df9e96.png)
 
 > ### 脚本设置中关于自定义字体的添加 <a name="customfont"></a>
 
 > ##### <b style="color:darkred">自定义字体添加的开关。</b>
 
-![自定义字体的添加开关](https://s3.ax1x.com/2021/11/30/olHu9A.png "自定义字体的添加开关")
+![customfont_trigger](https://user-images.githubusercontent.com/15855068/161383756-2ba89f14-3737-40cb-8692-9b3721906100.png)
 
 > ##### <b style="color:darkred">您可以通过此功能向字体表自行添加您需要的新字体，要根据所给出的预设格式添加，请仔细阅读 [[1.1 自定义字体的添加]](#custom) 的说明。</b>
 
-![自定义字体的添加](https://s1.ax1x.com/2022/03/11/b5qHg0.png "自定义字体的添加")
+![customfonts](https://user-images.githubusercontent.com/15855068/161383773-33b92664-b44b-4e3a-a23a-414dd8ca17ff.png)
 
 > ### 脚本设置中关于数据重置 ```new``` <a name="resetconfig"></a> [[使用说明](#resetconfigText)]
 
-![数据重置](https://s3.ax1x.com/2021/07/29/WHvS6f.png "数据重置")
+![reset](https://user-images.githubusercontent.com/15855068/161383785-6522134b-2013-4e87-a993-6dfa1545ff67.png)
 
 > ### 脚本设置中关于数据备份与还原 ```new``` <a name="backupconfig"></a> [[使用说明](#backupconfigText)]
 
-![数据备份](https://s3.ax1x.com/2021/07/10/WSPkIU.png "数据备份")
+![backup](https://user-images.githubusercontent.com/15855068/161383790-6e021337-0e93-4d8e-a76c-dc7a023a1b76.png)
 
 > ### 脚本设置中关于数据保存 ```new``` <a name="savedate"></a> [[使用说明](#saveText)]
 
-![数据保存](https://s3.ax1x.com/2021/07/15/WnjdQx.png "数据保存")
+![savedate](https://user-images.githubusercontent.com/15855068/161383824-8b01908a-c85a-4379-864e-d3016af05711.png)
 
 > ##### <b style="color:darkred">可设置独立网站的个性化数据的管理</b>
 
-![数据保存-个性化](https://s3.ax1x.com/2021/07/15/Wnj0OK.png "数据保存-个性化")
+![curSavadate](https://user-images.githubusercontent.com/15855068/161383841-dc300583-607b-4fca-95b2-8d52920b93a5.png)
 
 > ##### <b style="color:darkred">网站个性化数据列表的管理</b> <a name="alldate"></a> [[使用说明](#saveText)]
 
-![数据保存-个性化管理](https://s3.ax1x.com/2021/11/30/olH8HS.png "数据保存-个性化管理")
+![personalsetting](https://user-images.githubusercontent.com/15855068/161383846-a38e772e-ce28-4d02-ac93-ce5fe7bf0c9a.png)
 
 ## 脚本菜单中排除功能的介绍
 
 > ### 将某域名排除禁用字体渲染
 
-![将某域名排除禁用字体渲染](https://s4.ax1x.com/2021/12/14/ovimeH.png "将某域名排除禁用字体渲染")
+![notallow](https://user-images.githubusercontent.com/15855068/161383850-b99fc8bd-d168-4751-8632-ad76a8b2c417.png)
 
 > ### 将排除的域名恢复字体渲染
 
-![将排除的域名恢复字体渲染](https://s3.ax1x.com/2021/11/18/IT1WFg.png "将排除的域名恢复字体渲染")
+![allow](https://user-images.githubusercontent.com/15855068/161383855-d9f20986-0d8f-4aa6-b503-ca685e0297da.png)
 
 ## 脚本设置界面的介绍 <a name="configText"></a>
 
