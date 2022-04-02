@@ -43,3 +43,24 @@
 
 > ### 兼容AC-baidu双栏居中
 ![compatibleacbaidu](https://user-images.githubusercontent.com/15855068/161384274-4a24e678-ae8d-4885-809e-2530cdfa6f48.png)
+
+> ### 手动检测脚本更新
+![checkupdate](https://user-images.githubusercontent.com/15855068/161385110-9522eb20-3f42-4975-9838-9ad3ca98ec05.png)
+
+> ### 脚本更新提示 - 已更新
+![updatetip](https://user-images.githubusercontent.com/15855068/161385116-ff705952-34ac-4388-8bcb-a9756b47c725.png)
+
+> ### 脚本更新提示 - 已更新 Console 提示
+![Manuallyupdate console](https://user-images.githubusercontent.com/15855068/161385154-2392b240-f8d9-4d1e-8f77-ed6405320eba.png)
+
+> ### 脚本更新提示 - 发现更新
+![needupdate](https://user-images.githubusercontent.com/15855068/161385167-471278c2-9a15-4c6a-9f60-ffeebf2a32a1.png)
+
+> ### 脚本更新提示 - 发现更新 Console提示
+![updatetip console](https://user-images.githubusercontent.com/15855068/161385189-90e49502-87d0-4f2d-9964-40d183d64be3.png)
+
+> ### 脚本更新提示 - 更新错误
+![updateerror tip](https://user-images.githubusercontent.com/15855068/161385201-a075027f-d618-46bf-b965-3ea1e8de4079.png)
+
+> ### 脚本更新提示 - 更新错误 脚本菜单
+![updateerror menus](https://user-images.githubusercontent.com/15855068/161385205-c0dfcdf2-68e9-4825-afa1-1f275c37dea3.png)
