@@ -1,12 +1,12 @@
 > ## 脚本介绍 ```new```
 > ### 首次使用脚本打开百度页面：
-![首次使用脚本](https://z3.ax1x.com/2021/06/26/RGlMUe.png "首次使用脚本")
+![firsttimevisit baidu](https://user-images.githubusercontent.com/15855068/161384120-abb54680-9b15-4f23-b2ba-d98cc602886f.png)
 
 > ### 首次打开Google页面：
-![首次使用脚本](https://z3.ax1x.com/2021/06/26/RGl38A.png "首次使用脚本")
+![firsttimevisit google](https://user-images.githubusercontent.com/15855068/161384128-d4561996-8077-46a5-8c14-28798af666f3.png)
 
 > ### 首次使用Console的默认提示
-![首次使用Console的默认提示](https://z3.ax1x.com/2021/08/14/fyvjtf.png "首次使用Console的默认提示")
+![console](https://user-images.githubusercontent.com/15855068/161384156-5074e6c0-fc91-4195-a4a0-edfb1a7d49f3.png)
 
 > ### 脚本菜单栏
 > 脚本菜单项新增了键盘快捷键(Alt+字母)操作脚本菜单的配置项。`New`
@@ -14,53 +14,32 @@
 > * 开启/关闭 Bing 搜索跳转 → `Alt+B` / `Command+B`
 > * 从服务器实时检查/重新开启版本更新 → `Alt+V` / `Command+K`
 > ##### 防止多次触发，键盘快捷键每次点击之间有不同时间的间隔要求，多次快速触发快捷键将被忽略。
-![脚本菜单栏](https://z3.ax1x.com/2021/11/18/ITGndf.png "脚本菜单栏")
+![scriptmenus](https://user-images.githubusercontent.com/15855068/161384168-9eecf8cd-9f1a-42b4-8cc7-6373fca435c5.png)
 
 > ### 脚本菜单栏- 设置页面
-![设置页面](https://z3.ax1x.com/2021/11/23/o9bBin.png "设置页面")
+![configuration](https://user-images.githubusercontent.com/15855068/161384182-cda618a1-7695-4aba-8c9f-a339bea9dfd2.png)
 
 > ### 菜单栏修改BING设置
-![菜单栏修改BING设置](https://z3.ax1x.com/2021/07/21/WadjNn.png "菜单栏修改BING设置")
+![turnonbing](https://user-images.githubusercontent.com/15855068/161384190-2f8511d4-8f34-4c1a-8dd5-45032c27be29.png)
 
 > ### 修改BING设置的系统提示
-![修改BING设置的系统提示](https://z3.ax1x.com/2021/06/26/RG1asx.png "修改BING设置的系统提示")
+![bingbuttonaddtip](https://user-images.githubusercontent.com/15855068/161384195-3aa68441-3318-4e29-b861-8854aacd6b65.png)
 
 > ### 打开BING搜索插入后的百度页面显示
-![打开BING搜索插入后的百度页面显示](https://z3.ax1x.com/2021/06/26/RG1hef.png "打开BING搜索插入后的百度页面显示")
+![baiduwithbing](https://user-images.githubusercontent.com/15855068/161384207-09afcd7f-6def-44ee-9ad7-d07e8588c16a.png)
 
 > ### 打开BING搜索插入后的Google页面显示
-![打开BING搜索插入后的Google页面显示](https://z3.ax1x.com/2021/06/26/RG1oFg.png "打开BING搜索插入后的Google页面显示")
+![googlewithbing](https://user-images.githubusercontent.com/15855068/161384212-aa4bd3cf-5dce-4dbf-b6ed-96be665e4d73.png)
 
 > ### 打开BING搜索插入后的Google页面显示 - 滚动折叠效果
-![打开BING搜索插入后的Google页面显示 - 滚动折叠效果](https://z3.ax1x.com/2021/06/26/RG17Wj.png "打开BING搜索插入后的Google页面显示 - 滚动折叠效果")
+![googlebuttonfold](https://user-images.githubusercontent.com/15855068/161384222-1539bdd0-a635-49e3-abf2-dd018a595c80.png)
 
 > ### 使用BING.COM搜索的页面
-![BING.COM搜索的页面](https://z3.ax1x.com/2021/06/26/RG1qln.png "BING.COM搜索的页面")
+![bing](https://user-images.githubusercontent.com/15855068/161384228-eeb64676-ff31-4c78-8f42-5989b08c8a37.png)
 
 > ### Greasemonkey 的脚本菜单
-![兼容Greasemonkey - 脚本菜单1](https://z3.ax1x.com/2021/06/26/RG3SkF.png "兼容Greasemonkey - 脚本菜单1")
-![兼容Greasemonkey - 脚本菜单2](https://z3.ax1x.com/2021/11/18/IT4DOA.png "兼容Greasemonkey - 脚本菜单2")
+![greasymonkey menu](https://user-images.githubusercontent.com/15855068/161384262-dafa6693-1101-45f6-bcae-bc711e4c9780.png)
+![greasymonkey menu2](https://user-images.githubusercontent.com/15855068/161384265-a56d03eb-4099-4b27-9c33-f187baabbd11.png)
 
 > ### 兼容AC-baidu双栏居中
-![兼容AC-baidu双栏居中](https://z3.ax1x.com/2021/06/26/RG3ZTO.png "兼容AC-baidu双栏居中")
-
-> ### 手动检测脚本更新
-![手动检测脚本更新](https://z3.ax1x.com/2021/07/21/WawfrF.png "手动检测脚本更新")
-
-> ### 脚本更新提示 - 已更新
-![脚本更新提示 - 已更新](https://z3.ax1x.com/2021/06/26/RG3UhQ.png "脚本更新提示 - 已更新")
-
-> ### 脚本更新提示 - 已更新 Console 提示
-![脚本更新提示 - 已更新2](https://z3.ax1x.com/2021/06/26/RG3BXq.png "脚本更新提示 - 已更新2")
-
-> ### 脚本更新提示 - 发现更新
-![脚本更新提示 - 发现更新](https://z3.ax1x.com/2021/06/26/RG3oB6.png "脚本更新提示 - 发现更新")
-
-> ### 脚本更新提示 - 发现更新 Console提示
-![脚本更新提示 - 发现更新2](https://z3.ax1x.com/2021/06/26/RG8CE8.png "脚本更新提示 - 发现更新2")
-
-> ### 脚本更新提示 - 更新错误
-![脚本更新提示 - 更新错误](https://z3.ax1x.com/2021/09/23/4wQkJe.png "脚本更新提示 - 更新错误")
-
-> ### 脚本更新提示 - 更新错误 脚本菜单
-![脚本更新提示 - 更新错误2](https://z3.ax1x.com/2021/07/21/Waw7P1.png "脚本更新提示 - 更新错误2")
+![compatibleacbaidu](https://user-images.githubusercontent.com/15855068/161384274-4a24e678-ae8d-4885-809e-2530cdfa6f48.png)
