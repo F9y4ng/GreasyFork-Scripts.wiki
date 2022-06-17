@@ -55,7 +55,7 @@
 
 > ### 脚本设置界面 [[使用帮助](#configText)] <a name="config"></a>
 
-![settingUI](https://user-images.githubusercontent.com/15855068/161383706-d8c22acc-f8e1-4a96-b960-b7c200df1b79.png)
+![settingUI](https://user-images.githubusercontent.com/15855068/174305311-463c62e1-86fe-4776-a261-da28808165be.png)
 
 > ### 脚本设置界面 - 保存与预览 <a name="save"></a> 
 
