@@ -10,7 +10,7 @@
 
  ***
 
-# 使用说明 V4.8.0 ```new```<a name="guide"></a>
+# 使用说明 V5.0.0 ```new```<a name="guide"></a>
 
 ## 脚本的安装途径
 
@@ -88,6 +88,16 @@
 > ##### <b style="color:darkred">您可以通过此功能向字体表自行添加您需要的新字体，要根据所给出的预设格式添加，请仔细阅读 [[1.1 自定义字体的添加]](#custom) 的说明。</b>
 
 ![customfonts](https://user-images.githubusercontent.com/15855068/161383773-33b92664-b44b-4e3a-a23a-414dd8ca17ff.png)
+
+> ### 脚本设置中关于自定义等宽字体的添加 <a name="custommonofont"></a>
+
+> ##### <b style="color:darkred">自定义等宽字体添加的开关。</b>
+
+![自定义等宽字体的添加开关](https://user-images.githubusercontent.com/15855068/177039265-30bbfbab-c8ad-4eb1-a7ec-ecb0f4f454b0.png "自定义等宽字体的添加开关")
+
+> ##### <b style="color:darkred">您可以通过此功能自定义等宽字体添加工具设置你需要的等宽字体，请仔细阅读 [<b style="color:blue">[9.1 自定义等宽字体的添加]</b>](#custommono) 的说明。</b> <i style="color:crimson">`New!`</i>
+
+![自定义等宽字体的添加](https://user-images.githubusercontent.com/15855068/177039274-fa36abff-0f60-415a-af2b-0fbc5acff85a.png "自定义等宽字体的添加")
 
 > ### 脚本设置中关于数据重置 ```new``` <a name="resetconfig"></a> [[使用说明](#resetconfigText)]
 
@@ -205,6 +215,10 @@
 >> * 要过滤页面ID为here的DIV标签的代码为　```div[id="here"]```
 >
 > ##### <b style="color:darkred">注：该区域的填写需要CSS知识，任何您不想被渲染的网页部分都可以通过标签、样式或标签+属性的方式进行复杂过滤。如过滤造成混乱请重置。</b>
+>
+> <a name="custommono"></a>
+>> #### 9.1 **自定义等宽字体的添加**：双击『排除渲染的HTML标签』右边的铃铛可打开自定义等宽字体的添加工具。将等宽字体按您需要的渲染顺序进行填写，并使用单引号将字体名称包括，字体名称之间请以半角逗号分隔。例如：`'Source Code Pro','Mono','Monaco'` [[如图所示](#custommonofont)]
+>>
 >
 > ****
 >
