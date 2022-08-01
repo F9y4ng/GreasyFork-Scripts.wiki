@@ -54,7 +54,7 @@
 ***
 
 # 优雅的搜索引擎跳转助手 [**Google & Baidu Switcher.user.js**](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Google_Baidu_Switcher) `WIKI`
- 　[[查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[键盘快捷键设置](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Google_Baidu_Switcher#%E8%84%9A%E6%9C%AC%E8%8F%9C%E5%8D%95%E6%A0%8F)]
+ 　[[查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[键盘快捷键设置](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Google_Baidu_Switcher#%E8%84%9A%E6%9C%AC%E8%8F%9C%E5%8D%95)]
 
 简介：优雅的搜索引擎跳转助手，更美观、更便捷。新版本增加去重定向功能、自定义搜索引擎选取功能，提供可视化搜索参数设置，及自动更新检测等高级功能。
 
