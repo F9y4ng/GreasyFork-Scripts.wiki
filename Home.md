@@ -3,7 +3,7 @@
 [![LICENSE](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg?style=for-the-badge&logo=github "LICENSE")](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/LICENSE)
 [![LAST COMMIT](https://img.shields.io/github/last-commit/F9y4ng/GreasyFork-Scripts?color=blue&logo=github&style=for-the-badge "LAST COMMIT")](https://github.com/F9y4ng/GreasyFork-Scripts/commits/master)
 [![ISSUES](https://img.shields.io/github/issues/F9y4ng/GreasyFork-Scripts?logo=github&style=for-the-badge "ISSUES")](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
-[![STARS](https://img.shields.io/github/stars/F9y4ng/GreasyFork-Scripts?color=brightgreen&logo=github&style=for-the-badge "STARS")](https://github.com/login?return_to=%2FF9y4ng%2FGreasyFork-Scripts)
+[![STARS](https://img.shields.io/github/stars/F9y4ng/GreasyFork-Scripts?color=brightgreen&logo=github&style=for-the-badge "STARS")](https://github.com/F9y4ng/GreasyFork-Scripts/stargazers)
 
 请先根据你的浏览器安装一个**用户脚本管理器**（如TamperMonkey, ViolentMonkey），然后再**安装此脚本**。
 
@@ -19,6 +19,11 @@
 `!!! 首次使用前请仔细阅读使用说明！仔细阅读使用说明！阅读使用说明 !!!`
 
 `!!! 为保证您的数据安全，请及时备份您的本地数据！请勿使用来源未知的备份文件 !!!`
+
+## 特别注意
+Chromium内核低于88.0的浏览器将不再被兼容，Manifest V3后低版本浏览器兼容性会进一步降低。
+
+需继续使用低版本Chromium内核浏览器的用户请安装 [v2022.09.03.1](https://greasyfork.org/scripts/416688?version=1089117) 版本。
 
 ## 关于问题反馈
 **注意**：使用浏览器或脚本管理器的`Beta`、`Dev`、`Canary`、`Nightly`等测试分支版本有可能造成未知的兼容性问题或异常错误，本脚本将不会针对测试版本错误进行修正，**需使用测试版本的用户请停用本脚本选择其他同类脚本**。因有极小概率发生因数据兼容性错误造成本地数据被异常初始化，**为确保数据安全，请及时且定期备份您的本地数据。**
@@ -43,10 +48,10 @@
 * 注3：若仅安装**内置字体表**定义的字体，重启浏览器后，需要**手动**重建字体列表全局缓存。
 
 ## 关于字体缩放
-字体比例缩放（正式版），默认关闭，请在 **高级核心功能设置** 中打开字体缩放功能。
-
-* **已知问题：Firefox/Gecko内核**：针对Position:sticky/fixed的修正说明：因Gecko内核限制，1.部分网站样式无法完美修正，会造成样式错乱；2.在某些网站样式修正操作会造成页面卡顿；3.如遇到以上两种情况，请暂停使用该功能；若有必要需求，请使用浏览器缩放替代。_（Greasemonkey扩展不支持此功能）_
-* **未知情况：** 如在非Firefox浏览器中遇到样式异常或坐标偏移，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
+字体比例缩放（实验性功能）Beta版，默认关闭，请在 **高级核心功能设置** 中打开字体缩放功能。
+* **已知问题一：** Firefox/Gecko内核下，仅修正了坐标偏移问题，针对 `Position:fixed/sticky` 的样式修正因性能问题已终止。**强烈建议**：Firefox用户使用浏览器缩放替代(`Ctrl++`, `Ctrl+-`)。
+* **已知问题二：** 针对视窗单位 `vw, vh, vm*` 的全局修正因性能问题及跨域问题已终止，会对部分网站在字体缩放时造成居中样式错误，建议在此类网站中停用字体缩放（即：设置参数为1.000），使用浏览器缩放替代(`Ctrl++`, `Ctrl+-`)。
+* **未知情况：** 如遇到非以上情况的样式异常或坐标偏移，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
 
 ## 字体渲染（自用脚本）新版本，使用前请注意以下事项：
 新版脚本中 **内置了默认的字体渲染样式，该样式为我本地配置，并不能完美适配于你的计算机**。所以，首次使用时，如果出现渲染效果没有达到理想状态，属于**正常情况**。请根据**自有显示器的配置及设置**，通过**脚本配置界面**修正相关参数来达到最佳显示效果。如在使用过程中遇到错误或使用问题，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
