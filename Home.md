@@ -33,6 +33,7 @@
 > 1. 先打开脚本调试开关：将代码第54行 `const IS_OPEN_DEBUG = false` 改为 `true`，并保存。
 > 2. 在浏览器中按F12打开console(控制台)面板，刷新页面，进行操作直至复现你遇到的问题，然后在控制台中右键菜单选择 **另存为...**。
 > 3. 将保存好的日志文件上传至[Github ISSUES](https://github.com/F9y4ng/GreasyFork-Scripts/issues)，进行错误报告(Bug report)。
+> 4. 日常使用时，请勿将脚本调试开关开启，会造成脚本执行缓慢或页面卡顿等情况。
 
 ## 关于字体的添加
 **如果您需要向字体表添加自定义字体，请按[帮助说明](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)进行操作。** 字体表字体及其他中文字体分享：[点这里下载](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46)
