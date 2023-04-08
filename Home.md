@@ -5,11 +5,11 @@
 [![ISSUES](https://img.shields.io/github/issues/F9y4ng/GreasyFork-Scripts?logo=github&style=for-the-badge "ISSUES")](https://github.com/F9y4ng/GreasyFork-Scripts/issues)
 [![STARS](https://img.shields.io/github/stars/F9y4ng/GreasyFork-Scripts?color=brightgreen&logo=github&style=for-the-badge "STARS")](https://github.com/F9y4ng/GreasyFork-Scripts/stargazers)
 
-请先根据你的浏览器安装一个**用户脚本管理器**（如TamperMonkey, ViolentMonkey）然后再**安装脚本**。
+- 请先根据您的浏览器安装一款**用户脚本管理器**扩展（如：Tampermonkey）然后再尝试**安装脚本**。
+- **Chrome** 及 **Firefox** 推荐安装使用 **Tampermonkey**，**Safari** 推荐安装使用 **Userscripts**. `New!`
+- 使用 **Adguard桌面版** 或 **Userscripts** 等脚本管理器，可通过 [键盘快捷键](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%EF%BC%88%E8%87%AA%E7%94%A8%E8%84%9A%E6%9C%AC%EF%BC%89#user-content-hotkey) 呼出脚本管理菜单。
 
-(不建议使用AdGuard安装脚本，因为脚本设置功能将无法查看。如有配置需要，请使用“键盘快捷键”。)
-
-***
+---
 
 # 字体渲染（自用脚本） `Font Rendering.user.js`
  　[[查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)] 　[[安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)] 　[[查看脚本说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%EF%BC%88%E8%87%AA%E7%94%A8%E8%84%9A%E6%9C%AC%EF%BC%89)] 
@@ -20,46 +20,63 @@
 * 脚本错误、异常请反馈至[[Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues)], 字体、渲染样式、乱码问题请反馈至[[Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/categories/%E9%97%AE%E7%AD%94%E4%B8%93%E5%8C%BA-question-answer)]。
 * 为保证您的数据安全，请及时备份您的本地数据！请勿使用来源未知的备份文件。
 
+## **字体渲染** 新版本，使用前请注意以下事项：
+
+- 新版脚本中**内置了默认的字体渲染样式，该样式为我的本地配置，并不能完美适配于你的计算机**。所以，首次使用时，如果出现渲染效果没有达到理想状态，属于**正常情况**。请根据**自有显示器的配置及设置**，通过**脚本配置界面**修正相关参数来达到最佳显示效果。
+- 老用户从旧版本升级至最新版时，如遇到样式异常，可通过重置功能使用最新的过滤规则来尝试纠正问题，再重新配置个性化数据保存。**强迫症用户**建议重置所有配置数据，使用最新规则重新配置渲染参数并保存，记得重新备份数据。
+- 如在使用过程中遇到错误或使用问题，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
+
+> ##### 注：在 WIN10 系统下，不论高分屏或低分屏，系统或浏览器应用 150%以上的缩放率可获得最佳的渲染效果，这是 WIN10 默认字体渲染所导致的。
+
 ## 关于问题反馈
-**注意**：使用浏览器或脚本管理器的`Beta`、`Dev`、`Canary`、`Nightly`等测试分支版本有可能造成未知的兼容性问题或异常错误，本脚本将不会针对测试版本错误进行修正，**需使用测试版本的用户请停用本脚本选择其他同类脚本**。因有极小概率发生因数据兼容性错误造成本地数据被异常初始化，**为确保数据安全，请及时且定期备份您的本地数据。**
 
-反馈问题的朋友请注意：反馈脚本错误或样式问题，请将发生问题的 **具体访问网址**、使用的 **浏览器版本**、**脚本运行器版**、**相关错误的截图**（仅开此脚本的情况下的）、以及 **具体操作流程** 或 **错误提示**（如果有的话）发出来，你遇到的问题不一定能在其他地方复现。建议通过 **错误报告(Bug report)** 来提交ISSUES.
+**注意**：使用浏览器或脚本管理器的`Beta`、`Dev`、`Canary`、`Nightly`等测试分支版本有可能造成未知的兼容性问题或异常错误，本脚本不会针对测试版本产生的错误进行修正，**对于必须使用测试版本并对脚本处理效果有极高要求的用户，建议你停用本脚本选择其他同类脚本**。因有极小概率发生因数据兼容性错误造成本地数据被异常初始化，**为确保数据安全，请及时且定期备份您的本地数据。**
 
-* [关于个别网站样式错误修正的设置分享，不定期更新，自取自用。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42)
-* [分享：关于分别设置英文字体和中文字体的方法。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83)
-* [如何正确地对不同显示器、浏览器设定字体渲染参数？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160)
+请反馈问题的朋友注意：反馈脚本错误或样式显示问题，请把**仅使用本脚本的情况下**发生问题的**具体访问网址**、使用的**浏览器版本**、**脚本运行器版**、**相关错误的截图**、以及**具体操作流程**或**错误提示**（如果有的话）发出来，你遇到的问题不一定能在其他地方复现。
+
+- [关于个别网站样式错误修正的设置分享，不定期更新，自取自用。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42)
+- [分享：关于分别设置英文字体和中文字体的方法。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83)
+- [如何正确地对不同显示器、浏览器设定字体渲染参数？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160)
 
 > ### 如何提供脚本错误日志？ `New`
-> 1. 先打开脚本调试开关：将代码第54行 `const IS_OPEN_DEBUG = false` 改为 `true`，并保存。
-> 2. 在浏览器中按F12打开console(控制台)面板，刷新页面，进行操作直至复现你遇到的问题，然后在控制台中右键菜单选择 **另存为...**。
-> 3. 将保存好的日志文件上传至[Github ISSUES](https://github.com/F9y4ng/GreasyFork-Scripts/issues)，进行错误报告(Bug report)。
-> 4. 日常使用时，请勿将脚本调试开关开启，会造成脚本执行缓慢或页面卡顿等情况。
+>
+> 1. 先打开脚本调试开关：
+>    - v2023.04.08.1 以上版本，向 URL 添加 `?whoami=F9y4ng` 或 `&whoami=F9y4ng`，开启临时调试模式。
+>    - 使用旧版本需将代码大约第 54 行 `const IS_OPEN_DEBUG = false` 改为 `true`，并保存。
+> 2. 在浏览器中按 F12 打开控制台面板，刷新页面，操作直至复现问题，在控制台空白处右键菜单选择 **另存为...**。
+> 3. 进行 **错误报告（Bug report）**，并将保存好的日志文件打包上传至 [Github ISSUES](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
+> 4. 日常使用时，请勿开启脚本调试开关，以免造成脚本执行缓慢或页面卡顿等情况。
 
-## 关于字体的添加
+## 关于自定义字体的添加
+
 **如果您需要向字体表添加自定义字体，请按[帮助说明](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)进行操作。** 字体表字体及其他中文字体分享：[点这里下载](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46)
 
-如果您需要增加新的字体进入代码字体表，请将 **完整且准确** 的字体 **中英文全称** 及 **PostScript名称** 按 **预设格式** 添加进自定义字体列表。
+如果您需要增加新的字体进入代码字体表，请将 **完整且准确** 的字体 **中英文名称** 及 **PostScript 名称** 按 **预设格式** 添加进自定义字体列表。
 
-格式如右：```{"ch":"鸿蒙黑体", "en":"HarmonyOS Sans SC", "ps":"HarmonyOS_Sans_SC"}```
-* 新增字体，一般情况下只接受字重为 **标准体/常规体/Regular** 的字体，如需调整字重（粗体）请使用字体描边进行设置。
-* 网络上很多字体存在各种修改版、Hack 版，非原版字体会造成字体名不一致，错误的字体名称会导致代码无法正确识别字体。
+格式如右：`{"ch":"鸿蒙黑体", "en":"HarmonyOS Sans SC", "ps":"HarmonyOS_Sans_SC"}`
 
- 每当计算机安装了新字体，要使其**立即生效**，请先重启浏览器，然后在脚本菜单“**高级核心功能设置**”中重建字体列表全局缓存。
-* 注1：计算机安装新字体后，请及时**重启浏览器**，以确保新的系统字体缓存在浏览器生效。
-* 注2：自定义字体表的**保存操作**会自动触发字体列表全局缓存的重建，无需额外手动处理。
-* 注3：若仅安装**内置字体表**定义的字体，重启浏览器后，需要**手动**重建字体列表全局缓存。
+- 新增字体，一般只接受字重为 **标准体/Regular** 的字体，需调整字重粗体请使用字体描边进行设置。
+- “ps:”表示字体 PostScript 名称，此为可选属性。为实现字体全局生效，请尽量填写"ps:"属性。
+- 网络上很多字体存在各种修改版、Hack 版，非原版字体会造成字体名不一致，从而使得代码无法识别。
+
+每当计算机安装了新字体，要使其**立即生效**，请在“**高级核心功能设置**”中重建字体列表全局缓存。
+
+- 注 1：由于操作系统字体缓存，在计算机安装新字体后请**重启浏览器**，确保系统字体缓存在浏览器中生效。
+- 注 2：自定义字体表的**编辑保存操作**会自动触发字体列表全局缓存的重建，无需额外手动处理。
+- 注 3：若仅安装**内置字体表**定义的字体，重启浏览器后，需要**手动**重建字体列表全局缓存。
 
 ## 关于字体缩放
-字体比例缩放（测试版），默认关闭，请在 **高级核心功能设置** 中打开字体缩放功能。
-* **已知问题一：** Firefox/Gecko内核下，仅修正了坐标偏移问题，针对 `Position:fixed/sticky` 的样式修正因性能问题已终止。**强烈建议**：Firefox用户使用浏览器缩放替代(`Ctrl++`, `Ctrl+-`)。
-* **已知问题二：** 针对视窗单位 `vw, vh, vm*` 的全局修正因性能问题及跨域问题已终止，会对部分网站在字体缩放时造成样式排版错误，建议在此类网站中停用字体缩放（即：设置参数为1.000），使用浏览器缩放替代(`Ctrl++`, `Ctrl+-`)。
-* **未知情况：** 如遇到非以上情况的样式异常或坐标偏移，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
 
-## 字体渲染（自用脚本）新版本，使用前请注意以下事项：
+字体比例缩放（实验性功能）Beta 版，默认关闭，请在 **高级核心功能设置** 中打开字体缩放功能。
 
-新版脚本中 **内置了默认的字体渲染样式，该样式为我本地配置，并不能完美适配于你的计算机**。所以，首次使用时，如果出现渲染效果没有达到理想状态，属于 **正常情况**。请根据 **自有显示器的配置及设置**，通过 **脚本配置界面** 修正相关参数来达到最佳显示效果。如在使用过程中遇到错误或使用问题，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
+- **已知问题一：** 由于 Firefox(Gecko 内核)的兼容性原因，仅修正了脚本内部坐标偏移问题，但会对部分网站样式、功能兼容不足，造成样式错乱、页面动作缺失等问题，请根据实际需求酌情使用。**强烈建议您**：使用 Firefox 浏览器自身缩放功能替代(`Ctrl++`, `Ctrl+-`)。
+- **已知问题二：** 针对视口单位 `vw, vh, vmin, vmax` 的修正已完成，解决了在字体缩放后视口单位长度不准确的问题。该功能为**实验性功能**，在核心高级功能中默认开启。在日常使用时，遇到以下特殊情况的处理方法：
+  1. 部分站点由于未配置 CORS 策略，会使浏览器阻止对外部样式的获取（控制台 console 会看到相应报错，如：`No 'Access-Control-Allow-Origin' header is present on the requested resource.`），此时，可在扩展商店安装并开启 [Allow CORS: Access-Control-Allow-origin](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf)。
+  2. 在部分应用了 CSP 策略的站点，浏览器可能会阻止内部样式的加载和解析（控制台 console 会看到相应的报错，如：`Refused to apply inline style because it violates the following Content Security Policy directive: "default-src 'self'".`），此时，可在扩展商店安装并开启 [Allow CSP: Content-Security-Policy](https://chrome.google.com/webstore/detail/allow-csp-content-securit/hnojoemndpdjofcdaonbefcfecpjfflh)
+  3. 使用其他同类扩展也可解决以上问题，如介意安全问题、或有其他顾虑、或不想使用该功能，请在高级核心功能设置中关闭**视口单位修正选项**或**字体缩放功能选项**，或将字体缩放设置为 `1.0` 后保存为站点独享数据。
+- **未知情况：** 如遇到其他状况下的样式异常、坐标偏移，或其他相关问题，请及时向我[反馈](https://github.com/F9y4ng/GreasyFork-Scripts/issues)。
 
-***
+---
 
 # 优雅的搜索引擎跳转助手 `Google & Baidu Switcher.user.js`
  　[[查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)] 　[[查看脚本说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E4%BC%98%E9%9B%85%E7%9A%84%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E8%B7%B3%E8%BD%AC%E5%8A%A9%E6%89%8B)] 
