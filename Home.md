@@ -30,7 +30,7 @@
 
 ## 关于Manifest V3
 
-**升级至正式版Tampermonkey4.19.0、Violentmonkey2.14.0后，如出现脚本加载延迟、或没有正确加载样式的情况，请按以下方法处理：**
+**升级至Tampermonkey4.19.0、Violentmonkey2.14.0正式版后如出现脚本加载延迟、或未正确加载样式的临时处理办法：**
 
 * 针对**Tampermonkey**：进入脚本管理器管理面板，进入设置标签页，下拉至“实验”，将注入模式改为“即时”。
 ![tm_manifestv3](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/2e499d17-a825-49de-b272-52cb5898d4e9)
