@@ -30,13 +30,15 @@
 
 ## 关于Manifest V3
 
-脚本管理器 **Tampermonkey v4.19+、Violentmonkey v2.14+** 都已开始对 **Manifest V3** 进行兼容和代码的重构，在新API的影响下，会造成脚本脚本加载延迟的问题（尤其在 `@run-at` 为 `document-start` 时最为明显）。针对以上两个脚本管理器的处理办法：
+**脚本管理器 Tampermonkey、Violentmonkey，使用过程中如果出现脚本加载延迟的情况，请按以下方法处理：**
 
-* 针对**Tampermonkey v4.19+**：进入脚本管理器管理面板，进入设置标签页，下拉至“实验”，将注入模式改为“即时”。
+* 针对**Tampermonkey**：进入脚本管理器管理面板，进入设置标签页，下拉至“实验”，将注入模式改为“即时”。
 ![tm_manifestv3](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/2e499d17-a825-49de-b272-52cb5898d4e9)
 
-* 针对**Violentmonkey v2.14+**：进入脚本管理器控制台界面，进入设置标签页，在高级-通用中找到并勾选“同步 page 模式”。
+* 针对**Violentmonkey**：进入脚本管理器控制台界面，进入设置标签页，在高级-通用中找到并勾选“同步 page 模式”。
 ![vm_manifestv3](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/9af61df0-4460-4c9e-b0c0-d243cc25fba5)
+
+* 若以上设置仍不起作用，请将TM、VM扩展删除后重新安装，重启浏览器后重试。
 
 ## 关于问题反馈
 
