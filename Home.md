@@ -22,6 +22,6 @@
 * [👉 安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
 
 ### 自动关闭知乎登录提示 `Autoclose Zhihu Login.user.js`
-* [⚙ 脚本使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E4%BC%98%E9%9B%85%E7%9A%84%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E8%B7%B3%E8%BD%AC%E5%8A%A9%E6%89%8B)
+* [⚙ 脚本使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E8%87%AA%E5%8A%A8%E5%85%B3%E9%97%AD%E7%9F%A5%E4%B9%8E%E7%99%BB%E5%BD%95%E6%8F%90%E7%A4%BA)
 * [👀 查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Autoclose%20Zhihu%20Login.user.js)
 * [👉 安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Autoclose%20Zhihu%20Login.user.js)
