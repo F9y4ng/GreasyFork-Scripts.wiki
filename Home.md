@@ -5,7 +5,7 @@
 4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)
 
 > 如果您喜欢本项目中的脚本，可以在右上角 **Star** 它。
-> * 请先根据浏览器安装**用户脚本管理器**扩展（如：Tampermonkey、Userscripts等）然后再尝试**安装脚本**。
+> * 请先安装**用户脚本管理器**扩展（如：Tampermonkey、Violentmonkey、Userscripts等）然后再尝试**安装脚本**。
 > * 建议您在**使用前/时认真阅读**所安装脚本的使用说明和介绍，在下面脚本列表中已给出**使用说明**的链接。
 > * 当您首次使用这些脚本时，请及时关注[脚本主页](https://f9y4ng.github.io/GreasyFork-Scripts/)中针对每个脚本的**注意事项**（它们很重要）。
 > * 本项目中的[Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues)和[Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/)中有其他用户提出的各种问题和解决方案，建议您**先搜索，再提问**。
