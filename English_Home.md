@@ -7,9 +7,9 @@
 
 > If you like the script in this project, you can **Star** it in the upper right corner.
 > * Please install the **User Script Manager** extension (e.g. Tampermonkey, Violentmonkey, Greasemonkey, etc.) before **Install Scripts**.
-> * It is recommended that you read the introduction to the use of **installed scripts before/when **using them, a link to **Introduction** is given in the list of scripts below.
-> * When you use these scripts for the first time, keep an eye on the **Notes** for each script in the [Scripts Home Page](https://f9y4ng.github.io/GreasyFork-Scripts/) (they are important).
-> * The [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) and [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) in this project contain various questions and solutions from other users, and it is recommended that you **search first, then ask questions**.
+> * It is recommended that you read the instructions for the installed script **before/when** using it., a link to **Introduction to use** is given in the list of scripts below.
+> * When you use these scripts for the first time, please pay attention to the notes on each script in the [Scripts Home Page](https://f9y4ng.github.io/GreasyFork-Scripts/). (Very important!)
+> * There are various questions and solutions raised by other users in the [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) and [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) in this project. It is recommended that you search first before asking questions.
 
 ## Declaration
 Some personal modified Blink kernel browsers with **DirectWrite** disabled will cause most fonts to be unrecognized by the program, or non-ASCII characters and Emoji icons will not be rendered correctly. **Important Note**: All scripts updates will no longer provide code compatibility and Q&A for browsers with _`disabled DirectWrite`_, to use the scripts in this project, we recommend you use a official browser.
