@@ -1,4 +1,4 @@
-# 脚本主页 [![LICENSE](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg?style=for-the-badge&logo=github "LICENSE")](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/LICENSE)　[ 中文 | [English](../English_Home) ]
+# 脚本主页 [![LICENSE](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg?style=for-the-badge&logo=github "LICENSE")](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/LICENSE)　[ 中文 | [English](English_Home) ]
 
 1. [**GreasyFork-Scripts@Github**](https://f9y4ng.github.io/GreasyFork-Scripts/)
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
