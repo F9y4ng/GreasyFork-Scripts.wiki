@@ -6,7 +6,7 @@
 4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)
 
 > If you like the script in this project, you can **Star** it in the upper right corner.
-> * Please install the **User Script Manager** extension (e.g. Tampermonkey, Violentmonkey, Greasemonkey, etc.) before **Install Scripts**.
+> * Please install the **script manager extension** (Tampermonkey/Violentmonkey/Greasemonkey) before **Install Scripts**.
 > * It is recommended that you read the instructions for the installed script **before/when** using it., a link to **Introduction to use** is given in the list of scripts below.
 > * When you use these scripts for the first time, please pay attention to the notes on each script in the [Scripts Home Page](https://f9y4ng.github.io/GreasyFork-Scripts/). (Very important!)
 > * There are various questions and solutions raised by other users in the [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) and [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) in this project. It is recommended that you search first before asking questions.
