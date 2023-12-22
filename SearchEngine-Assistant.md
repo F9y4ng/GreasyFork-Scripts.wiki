@@ -1,4 +1,4 @@
-# Script Function Introduction
+# Script Introduction
 "Elegant search engine Jump Assistant" facilitates users to jump between different search engines; supports custom commonly used search engines and search keyword highlighting effects; provides advanced functions such as removing search link redirection, blocking search results advertisements, etc.; it is compatible with well-known search engines such as Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Ecosia, You, Startpage, Brave, etc.
 
 ## Recent New Features
@@ -37,7 +37,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 ![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c7dda9eb-3c03-416c-b149-9e49a09ca580)
 
 ## Search keywords to customize colors
-![customColor](https://user-images.githubusercontent.com/15855068/199680867-156becc7-6454-45a4-9b2c-848573272bb5.png)
+![customColor_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cd406548-d52f-49ea-b6f7-6bc5ac6da3dd)
 
 ## Jump screenshot of the search page
 
