@@ -1,4 +1,4 @@
-## Introduction
+## Introduction　　[ [中文](自动关闭知乎登录提示) | English ]
 "Autoclose Zhihu Login Prompt" is only used to close the automatically pop-up login prompt. It does nothing else and will not do anything else in the future.
 
 ## Important
