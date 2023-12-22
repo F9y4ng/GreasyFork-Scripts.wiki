@@ -17,7 +17,7 @@ Some personal modified Blink kernel browsers with **DirectWrite** disabled will 
 
 # Script List
 ### Font Rendering (Customized) `Font Rendering.user.js`
-* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%EF%BC%88%E8%87%AA%E7%94%A8%E8%84%9A%E6%9C%AC%EF%BC%89)
+* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font-Rendering-(Customized))
 * 👀 [View source code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 * 👉 [Install this script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)
 
