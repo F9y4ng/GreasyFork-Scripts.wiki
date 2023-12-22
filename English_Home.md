@@ -22,7 +22,7 @@ Some personal modified Blink kernel browsers with **DirectWrite** disabled will 
 * 👉 [Install this script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)
 
 ### Search Engine Assistants `Google & Baidu Switcher.user.js`
-* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/SearchEngine-Assistant)
+* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Search-Engine-Jump-Assistant)
 * 👀 [View source code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
 * 👉 [Install this script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
 
