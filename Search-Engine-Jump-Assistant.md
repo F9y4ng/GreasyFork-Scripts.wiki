@@ -27,16 +27,16 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 ## Script console prompt
 ![console_en](https://user-images.githubusercontent.com/15855068/236118263-a24ee718-9996-4580-b044-b312b27506ee.png)
 
-## Script Parameter Configuration Page
+## Script Advanced Feature Settings
 ![config_en](https://user-images.githubusercontent.com/15855068/236118764-4152171d-b0a1-4416-bdf7-0d7183115b1a.png)
 
-## Search result filter settings [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
+## Search Filter Settings [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
 ![filter_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6f460c22-4a28-41b4-ad73-3b2b0a052d6d)
 
-## Script Jump Collection List
+## SearchEngine Jump List
 ![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c7dda9eb-3c03-416c-b149-9e49a09ca580)
 
-## Search keywords to customize colors
+## Search keywords custom color
 ![customColor_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cd406548-d52f-49ea-b6f7-6bc5ac6da3dd)
 
 ## Jump screenshot of the search page
