@@ -1,1 +1,110 @@
-SearchEngine Assistant
+# Script Function Introduction
+"Elegant search engine Jump Assistant" facilitates users to jump between different search engines; supports custom commonly used search engines and search keyword highlighting effects; provides advanced functions such as removing search link redirection, blocking search results advertisements, etc.; it is compatible with well-known search engines such as Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Ecosia, You, Startpage, Brave, etc.
+
+## Recent New Features
+* Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
+* Search result keyword blocking feature to remove spam and block content farms: [Usage and Rules #288](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288) 
+* Efficient ad filtering and redirection removal.
+
+## Precautions
+This script is compatible with mainstream browsers (`e.g. Edge, Chrome, Firefox, Opera, Safari`), and mainstream script managers (`e.g. Tampermonkey, Violentmonkey, Greasymonkey`).Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
+
+## Script menu
+![menu_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a780ba8c-648e-4cad-aa7f-cff3d19f5155)
+
+### Script Shortcuts
+The Script menu item has a new configuration item for keyboard shortcuts (function keys + letters) to operate the script menu.
+
+|Scripting Shortcuts|Windows|Linux/Unix|MacOS|
+| :----- |  :-----:  |  :-----:  |  :----:  |
+|Parameter Settings|`Alt+E`|`Alt+E`|`Option+E`|
+|Search Filter Settings|`Alt+B`|`Alt+B`|`Option+B`|
+|Hi, Where to visit?|`Alt+V`|`Alt+V`|`Option+V`|
+
+
+> Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
+
+## Script console prompt
+![console_en](https://user-images.githubusercontent.com/15855068/236118263-a24ee718-9996-4580-b044-b312b27506ee.png)
+
+## Script Parameter Configuration Page
+![config_en](https://user-images.githubusercontent.com/15855068/236118764-4152171d-b0a1-4416-bdf7-0d7183115b1a.png)
+
+## Search result filter settings [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
+![filter_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6f460c22-4a28-41b4-ad73-3b2b0a052d6d)
+
+## Script Jump Collection List
+![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c7dda9eb-3c03-416c-b149-9e49a09ca580)
+
+## Search keywords to customize colors
+![customColor](https://user-images.githubusercontent.com/15855068/199680867-156becc7-6454-45a4-9b2c-848573272bb5.png)
+
+## Jump screenshot of the search page
+
+* **Baidu**
+
+![baidu](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/60c67119-3265-431c-b27f-1e7c89ea117e)
+
+* **Bing**
+
+![bing](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d9afe943-e483-49de-a46e-f43dcc1f9789)
+
+* **Google**
+
+![google](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5b297dcc-38e0-4a44-92ac-b2e666adfb07)
+
+* **Duckduckgo**
+
+![duckduckgo](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/29e78a75-6e81-4c5c-a353-d588cb5096a9)
+
+* **Sogou**
+
+![sogou](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/65359b02-3c9a-45a8-82e1-69cb767eb21c)
+
+* **wuzhuiso**
+
+![wuzhuiso](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/42f7371f-672f-472e-8370-ff333262ab90)
+
+* **Yandex**
+
+![yandex](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c22eae60-54e3-4f54-99c0-61b3fd0a7f3d)
+
+* **360so**
+
+![360so](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/508d97bc-f350-483e-9673-58bc0f00d362)
+
+* **Toutiao**
+
+![toutiao](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/680f39eb-c44c-402d-9044-c1c1eb387943)
+
+* **Dev.Baidu**
+
+![dev baidu](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/95a44b3f-ae73-4b9f-aa4e-2417d5d81d5c)
+
+* **Ecosia**
+
+![ecosia](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/08e12bfa-f6c6-45dc-a277-1a3e85f799b7)
+
+* **Yahoo**
+
+![yahoo](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/4d2aa84d-27f4-4e52-bb9b-7790f853a808)
+
+* **You**
+
+![you](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c5a9384c-7c3f-4b10-958b-70539598fcce)
+
+* **StartPage**
+
+![startpage](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/150faaea-bc8f-4d41-9d3b-9de95faea0d1)
+
+* **Brave**
+
+![brave](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/05b6f0cf-9a9d-4a37-ad44-d83120d45d79)
+
+* **Yep**
+
+![yep](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8a3c0298-059e-4bcc-b834-5579ee5db154)
+
+* **Swisscows**
+
+![swisscows](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/7b14ebb4-7d16-4bd4-86a3-c44ef5819ba7)
