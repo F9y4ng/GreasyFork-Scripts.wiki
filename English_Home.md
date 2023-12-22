@@ -27,6 +27,6 @@ Some personal modified Blink kernel browsers with **DirectWrite** disabled will 
 * 👉 [Install this script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
 
 ### Autoclose Zhihu Login Prompt `Autoclose Zhihu Login.user.js`
-* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E8%87%AA%E5%8A%A8%E5%85%B3%E9%97%AD%E7%9F%A5%E4%B9%8E%E7%99%BB%E5%BD%95%E6%8F%90%E7%A4%BA)
+* ⚙ [Introduction to use](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Autoclose-Zhihu-Login-Prompt)
 * 👀 [View source code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Autoclose%20Zhihu%20Login.user.js)
 * 👉 [Install this script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Autoclose%20Zhihu%20Login.user.js)
