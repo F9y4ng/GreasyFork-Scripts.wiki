@@ -1,7 +1,7 @@
-# 脚本功能介绍
-无需安装MacType，优化浏览器字体渲染效果，让每个页面的字体变得更有质感。默认使用“微软雅黑字体”，也可根据喜好自定义其他字体使用。脚本针对浏览器字体渲染提供了字体重写、字体平滑、字体缩放、字体描边、字体阴影、对特殊样式元素的过滤和许可、自定义等宽字体等高级功能。脚本支持全局渲染与个性化渲染功能，可通过“单击脚本管理器图标”或“使用快捷键”呼出配置界面进行参数配置。脚本已兼容绝大部分主流浏览器及主流脚本管理器，且兼容常用的Greasemonkey脚本和浏览器扩展。
+# Introduction
+Without MacType, improve browser displaying more textured. "Microsoft Yahei" is used by default. For browser displaying, the script provides advanced features such as font rewriting, smoothing, scaling, stroke, shadow, special style elements, custom monospaced, etc. It can configure by "click Script Manager icon" or "use hotkeys" to call out the setup. The script is already compatible with major browsers and userscript managers, also commonly used Greasemonkey scripts and browser extensions.
 
-🧶**有用的链接：**
+🧶**Useful Links:**
 
 * [如何正确地对不同显示器、浏览器设定字体渲染参数？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160)
 * [如何优雅正确地下载及使用更多中文及英文字体？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
@@ -10,147 +10,147 @@
 * [关于个别网站样式错误修正的设置分享，不定期更新，自取自用。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42)
 * [分享：代码块中“等宽英文字体”的定义和自定义等宽字体的方式](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74)
 
-# 渲染效果对比
-![渲染效果对比](https://user-images.githubusercontent.com/15855068/211160880-f4ff33e7-091a-4dbc-9bca-fa69dfb998c2.gif)
-效果图仅供参考，图片大小1.23M，请耐心等待……
+# Comparison of rendering effects
+![Comparison of rendering effects](https://user-images.githubusercontent.com/15855068/211160880-f4ff33e7-091a-4dbc-9bca-fa69dfb998c2.gif)
+The renderings are for reference only, the image size is 1.23M, please wait patiently...
 
  ***
 
-# 使用说明 V6.0<a name="guide"></a>
-## 脚本的安装途径
+# Instructions for use V6.0<a name="guide"></a>
+## How to install the script
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 3. [Script@GreasyFork](https://greasyfork.org/scripts/416688)
-4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) [namespace专用] ```（注意：namespace专用的脚本名称与“字体渲染（自用脚本）”不一致请勿重复安装）```
+4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) [namespace exclusive] (Please do not install it again.)
 
-## 脚本日志记录（图）
-脚本调试日志（浏览器按F12打开控制台console界面可看到以下信息）
+## Script logging (picture)
+Script debugging log (press F12 on the browser to open the console interface to see the following information)
 
 ![console](https://user-images.githubusercontent.com/15855068/230585664-9f678f1e-bb13-4e3b-919c-1fc55292a80e.png)
 
-## 脚本错误反馈（图）
-如果脚本在运行过程中出现重大异常或错误，程序会自动启动错误反馈功能。
+## Script error feedback (picture)
+If a major exception or error occurs during the running of the script, the program will automatically activate the error feedback function.
 
-![脚本错误反馈](https://user-images.githubusercontent.com/15855068/218945246-57640561-bea9-4ab7-acd2-e03604aef560.png)
+![Script error feedback](https://user-images.githubusercontent.com/15855068/218945246-57640561-bea9-4ab7-acd2-e03604aef560.png)
 
-## 自适应滚动条（图）
-脚本设置界面的自适应滚动条会在浏览器不能在当前页面完整显示时自动出现。
+## Adaptive scroll bar (picture)
+The adaptive scroll bar in the script setting interface will automatically appear when the browser cannot fully display the current page.
 
-![自适应滚动条](https://user-images.githubusercontent.com/15855068/161383659-6e1044c5-f00d-4215-82c1-d7e0ec6813e1.png)
+![Adaptive scroll bar](https://user-images.githubusercontent.com/15855068/161383659-6e1044c5-f00d-4215-82c1-d7e0ec6813e1.png)
 
-## 脚本菜单（图）
-脚本为保证本地字体检测的准确性，在手动打开脚本菜单时，采用延时载入的方式开启菜单。（即所有第三方字体的加载完成或超时时长内触发）
-### 扩展脚本菜单<a name="hotkey"></a>
+## Script menu (picture)
+In order to ensure the accuracy of local font detection, the script uses delayed loading to open the menu when manually opening the script menu. (i.e. triggered when all third-party fonts are loaded or within the timeout period)
+### Extended script menu<a name="hotkey"></a>
 
-![脚本菜单](https://user-images.githubusercontent.com/15855068/218489013-57215aa2-46eb-493c-8754-92ea1e4e0dc5.png)
-![脚本菜单2](https://user-images.githubusercontent.com/15855068/218489043-1aee7569-6ecb-4ff0-aa07-e6e1c0ded062.png)
+![Script menu](https://user-images.githubusercontent.com/15855068/218489013-57215aa2-46eb-493c-8754-92ea1e4e0dc5.png)
+![Script menu2](https://user-images.githubusercontent.com/15855068/218489043-1aee7569-6ecb-4ff0-aa07-e6e1c0ded062.png)
 
-**脚本菜单项新增了键盘快捷键(功能键+字母)操作脚本菜单的配置项。**
+**The script menu item has a new keyboard shortcut (function key + letter) configuration item to operate the script menu.**
 
-|脚本快捷功能|Windows|Linux/Unix|MacOS|
+|Scripting Shortcuts|Windows|Linux/Unix|MacOS|
 |:-|:-:|:-:|:-:|
-|字体渲染设置|`Alt+P`|`Alt+P`|`Option+P`|
-|排除渲染/重新渲染|`Alt+X`|`Alt+X`|`Option+X`|
-|高级核心功能设置|`Alt+G`|`Alt+G`|`Option+G`|
-|向作者反馈问题|`Alt+T`|`Alt+T`|`Option+T`|
+|Font Rendering Settings|`Alt+P`|`Alt+P`|`Option+P`|
+|Exclude/Re-rendering|`Alt+X`|`Alt+X`|`Option+X`|
+|Advanced Core Settings|`Alt+G`|`Alt+G`|`Option+G`|
+|Feedback to Author|`Alt+T`|`Alt+T`|`Option+T`|
 
-防止多次触发，键盘快捷键每次点击之间有不同时间的间隔要求，多次快速触发快捷键将被忽略。
+Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
 
-### 高级核心功能设置
+### Advanced Core Settings
 ![VIP](https://user-images.githubusercontent.com/15855068/211140821-497ea6f1-58bc-4311-9f91-44f40bd8898a.png)
 ![VIP2](https://user-images.githubusercontent.com/15855068/211140825-e171a704-183c-4769-a1aa-92a0123aed73.png)
 
-### 字体渲染设置界面<a name="config"></a>
-预览完整的字体渲染设置界面，您可以查看所有功能的[使用帮助](#configText)。
+### Font Rendering Settings Interface<a name="config"></a>
+To preview the complete Font Rendering Settings screen, you can view the [usage help](#configText) for all features.
 
 ![settingUI](https://user-images.githubusercontent.com/15855068/236115831-c79b6100-5631-4924-8162-0438312ccc40.png)
 
-### 自定义字体重写数据
-如果您需要重新设置字体重写规则，请访问[这里](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372)查阅使用说明。
+### Customized font rewrite data
+If you need to reset the font rewrite rules, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372) for instructions.
 
 ![fontoverwrite](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/ee8753b6-1572-4591-bef6-f19743d807ea)
 
 ![fontrewritezone](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/72ae5d51-043c-4122-8dc3-c34ccc24518b)
 
-### 自定义站点缩放设置数据
-如果您需要重新设置站点缩放的修正数据规则，请访问[这里](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussioncomment-7161615)查阅使用说明。
+### Customized site scaling settings data
+If you need to reset the corrected data rules for site scaling, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussioncomment-7161615) for instructions.
 
 ![fontscaleset](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e0cf537e-d520-41af-b919-414a3e00234d)
 
 ![fontscalesetzone](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/ff6e6447-40da-4924-9c31-f33d37b2080f)
 
-### 设置界面（保存与预览）<a name="save"></a> 
-**预览按钮** [[使用说明](#previewText)]
+### Settings screen (save and preview)<a name="save"></a> 
+**Preview button** [[Usage Guidelines](#previewText)]
 
 ![preview](https://user-images.githubusercontent.com/15855068/161383713-9b99dcc8-26ab-40ce-a568-da63bd524030.png)
 
-**保存按钮** [[操作预览](#savedate)]
+**Save button** [[Operation Preview](#savedate)]
 
 ![save](https://user-images.githubusercontent.com/15855068/161383717-2834fafe-4d99-4d96-9f66-d41c4a73325d.png)
 
-### 既定的字体表
-* 如果您需要新增自定义字体，请使用[自定义字体添加功能](#customfont)来将字体添加进字体表中。
-* 脚本的字体的检测是以英文字体名为主，中文字体名为辅，但中英文字体名称必须提供。
-* 字体表中可选提供Postscript名称，但建议您尽可能的提供字体的Postscript Name。
+### Built-in font library
+* If you need to add a new custom font, use the [Custom Font Add Function](#customfont) to add the font into the font table.
+* The script's fonts are detected by English font names, supplemented by Chinese font names, but both English and Chinese font names must be provided.
+* The Postscript Name is optional in the font list, but it is recommended that you provide the Postscript Name of the font if possible.
 
 ![insertFonts](https://user-images.githubusercontent.com/15855068/218497515-199dec10-176d-4352-858a-361ed97184af.png)
 
-### 个性字体的选择<a name="setfont"></a>
-通过判断您的系统中是否已安装过既定的字体表中所列举的字体，如果有安装则在列表中显示出来，字体表如下图所示：
+### Custom font selection<a name="setfont"></a>
+By judging whether the fonts listed in the established font table have been installed in your system, if they are installed, they will be displayed in the list. The font table is as shown below:
 
-![个性字体的选择](https://user-images.githubusercontent.com/15855068/161383751-e5971f60-2cf7-4082-bc46-6b9d30df9e96.png)
+![Custom font selection](https://user-images.githubusercontent.com/15855068/161383751-e5971f60-2cf7-4082-bc46-6b9d30df9e96.png)
 
-### 自定义字体表<a name="customfont"></a>
-开启自定义字体 [[个性字体的选择与自定义字体的使用方法](#setfontText)]
+### Custom font library<a name="customfont"></a>
+Turn on custom fonts [[Selection of personalized fonts and how to use custom fonts](#setfontText)]
 
-![开启自定义字体](https://user-images.githubusercontent.com/15855068/161383756-2ba89f14-3737-40cb-8692-9b3721906100.png)
+![Turn on custom fonts](https://user-images.githubusercontent.com/15855068/161383756-2ba89f14-3737-40cb-8692-9b3721906100.png)
 
-您可以通过此功能向字体表自行添加您需要的新字体，要根据所给出的预设格式添加，请仔细阅读 [[1.1 自定义字体的添加]](#custom) 的说明。
+You can use this function to add the new fonts you need to the font table. To add them according to the given preset format, please read the instructions of [[1.1 Adding custom fonts]](#custom) carefully.
 
-![自定义字体的添加](https://user-images.githubusercontent.com/15855068/161383773-33b92664-b44b-4e3a-a23a-414dd8ca17ff.png)
+![Adding custom fonts](https://user-images.githubusercontent.com/15855068/161383773-33b92664-b44b-4e3a-a23a-414dd8ca17ff.png)
 
-### 自定义等宽字体<a name="custommonofont"></a>
-开启自定义等宽字体
+### Custom monospaced font<a name="custommonofont"></a>
+Enable custom monospaced fonts
 
-![开启自定义等宽字体](https://user-images.githubusercontent.com/15855068/177039265-30bbfbab-c8ad-4eb1-a7ec-ecb0f4f454b0.png "开启自定义等宽字体")
+![Enable custom monospaced fonts](https://user-images.githubusercontent.com/15855068/177039265-30bbfbab-c8ad-4eb1-a7ec-ecb0f4f454b0.png "Enable custom monospaced fonts")
 
-您可以通过此功能自定义等宽字体添加工具设置你需要的等宽字体，请仔细阅读 [<b style="color:blue">[9.1 自定义等宽字体的添加]</b>](#custommono) 的说明。
+You can use this function to add a custom monospaced font to set the monospaced font you need. Please read carefully [<b style="color:blue">[9.1 Adding a custom monospaced font]</b>](#custommono).
 
-![自定义等宽字体的添加-默认关闭](https://user-images.githubusercontent.com/15855068/236116194-217972b1-df94-46f2-a406-e74340f24b0b.png)
-![自定义等宽字体的添加](https://user-images.githubusercontent.com/15855068/236116198-fb2c9e02-bb64-4424-9ab0-8d073e6e8701.png)
+![Addition of custom monospaced fonts - off by default](https://user-images.githubusercontent.com/15855068/236116194-217972b1-df94-46f2-a406-e74340f24b0b.png)
+![Adding custom monospaced fonts](https://user-images.githubusercontent.com/15855068/236116198-fb2c9e02-bb64-4424-9ab0-8d073e6e8701.png)
 
-### 数据重置<a name="resetconfig"></a> 
-[[查看数据重置的使用说明](#resetconfigText)]
+### Data reset<a name="resetconfig"></a> 
+[[View instructions for data reset](#resetconfigText)]
 
-![数据重置](https://user-images.githubusercontent.com/15855068/161383785-6522134b-2013-4e87-a993-6dfa1545ff67.png)
+![Data reset](https://user-images.githubusercontent.com/15855068/161383785-6522134b-2013-4e87-a993-6dfa1545ff67.png)
 
-### 备份与还原<a name="backupconfig"></a>
-[[查看备份与还原的使用说明](#backupconfigText)]
+### Backup and restore<a name="backupconfig"></a>
+[[View backup and restore instructions](#backupconfigText)]
 
-![备份与还原](https://user-images.githubusercontent.com/15855068/161383790-6e021337-0e93-4d8e-a76c-dc7a023a1b76.png)
+![Backup and restore](https://user-images.githubusercontent.com/15855068/161383790-6e021337-0e93-4d8e-a76c-dc7a023a1b76.png)
 
-### 数据的保存<a name="savedate"></a>
-[[查看数据保存的使用说明](#saveText)]
+### Data storage<a name="savedate"></a>
+[[View instructions for saving data](#saveText)]
 
-![数据的保存](https://user-images.githubusercontent.com/15855068/161383824-8b01908a-c85a-4379-864e-d3016af05711.png)
+![Data storage](https://user-images.githubusercontent.com/15855068/161383824-8b01908a-c85a-4379-864e-d3016af05711.png)
 
-可设置独立网站的个性化数据的管理
+Management of personalized data that can be set up for independent websites
 
 ![curSavadate](https://user-images.githubusercontent.com/15855068/161383841-dc300583-607b-4fca-95b2-8d52920b93a5.png)
 
-网站个性化数据列表的管理<a name="alldate"></a> [[功能介绍](#saveText)]
+Management of website personalized data list<a name="alldate"></a> [[Function introduction](#saveText)]
 
 ![personalsetting](https://user-images.githubusercontent.com/15855068/236116333-57ba7ca5-2028-42c8-9bd7-192781ce1a52.png)
 
-## 排除渲染的功能介绍
-### 将某域名禁用字体渲染
+## Introduction to the function of excluding rendering
+### Disable font rendering for a domain name
 ![exclude](https://user-images.githubusercontent.com/15855068/236116465-f8f14852-a6a6-40be-bdf6-cb921563a75c.png)
 ![notallow](https://user-images.githubusercontent.com/15855068/161383850-b99fc8bd-d168-4751-8632-ad76a8b2c417.png)
-### 将某域名恢复字体渲染
+### Restore font rendering for a domain name
 ![include](https://user-images.githubusercontent.com/15855068/236116472-349a0cfe-f4b7-4520-b364-a6c999773f05.png)
 ![allow](https://user-images.githubusercontent.com/15855068/161383855-d9f20986-0d8f-4aa6-b503-ca685e0297da.png)
-### 自定义禁用字体渲染的站点
-以下为泛域名规则下恢复渲染，以及编辑排除列表的示例 [[使用说明](#panDomain)]
+### Customize sites that disable font rendering
+The following is an example of resuming rendering under pan-domain name rules and editing the exclusion list [[Instructions](#panDomain)]
 
 ![manageExclude](https://user-images.githubusercontent.com/15855068/236116478-65506c28-a3e4-4e47-839e-f246c71f5c95.png)
 ![includePan](https://user-images.githubusercontent.com/15855068/236116476-4e121e03-2620-46e2-a147-6f4f93dc4838.png)
