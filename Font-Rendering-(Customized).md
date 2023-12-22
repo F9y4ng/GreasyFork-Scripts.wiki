@@ -21,7 +21,7 @@ The renderings are for reference only, the image size is 1.23M, please wait pati
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 3. [Script@GreasyFork](https://greasyfork.org/scripts/416688)
-4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) [namespace exclusive] (Please do not install it again.)
+4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) [FOR NAMESPACE] (If you install from other source, Please don't install this again.)
 
 ## Script logging (picture)
 Script debugging log (press F12 on the browser to open the console interface to see the following information)
