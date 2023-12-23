@@ -1,4 +1,4 @@
-# Introduction　　[ [中文](字体渲染（自用脚本）) | English ]
+# Introduction　[ [中文](字体渲染（自用脚本）) | English ]
 Without MacType, improve browser displaying more textured. "Microsoft Yahei" is used by default. For browser displaying, the script provides advanced features such as font rewriting, smoothing, scaling, stroke, shadow, special style elements, custom monospaced, etc. It can configure by "click Script Manager icon" or "use hotkeys" to call out the setup. The script is already compatible with major browsers and userscript managers, also commonly used Greasemonkey scripts and browser extensions.
 
 🧶**Useful Links:**
@@ -156,160 +156,159 @@ The following is an example of resuming rendering under pan-domain name rules an
 
  ***
 
-## 字体渲染设置的功能文字说明<a name="configText"></a>
-如 [脚本设置界面](#config) 所示：```阅读介绍时您可以在脚本菜单中打开“字体渲染设置”界面，对比阅读说明体验更好！```
+## Description of font rendering settings<a name="configText"></a>
+As shown in [Script Settings Interface](#config): ```When reading the introduction, you can open the "Font Rendering Settings" interface in the script menu, which will give you a better experience than reading the instructions! ```
 
-### 1. 个性字体的选择<a name="setfontText"></a>
-选择你想要所有网页上显示的字体。列表中罗列的是你的计算机上已经安装过，且在代码字体表中的中文字体，想要使用苹方、思源、鸿蒙等字体，一定要先行安装字体，再配置使用。[[如图所示](#setfont)]
-* 首次使用默认微软雅黑字体，之后若没有重新选择字体将自动使用上次正确保存的字体。
-* 输入框输入关键词可以搜索字体表中的字体，支持中文和英文的字体名。
-* 字体的选择尽量精简，即使选择多个字体，也会优先渲染第一个字体，所以多选不如只选一个最喜欢的。
-* 如果字体重写功能被关闭，那么字体替换功能也将被自动禁用，网页字体将采用“网站默认”的字体设置。
-* <b style="color:darkred">每当您的计算机安装了新字体，您需要在高级功能设置中重建字体缓存，才能使新字体立即生效。</b>
+### 1. Personalized font selection<a name="setfontText"></a>
+Choose the font you want to appear on all web pages. The Chinese fonts listed in the list are already installed on your computer and are in the code font table. You must install the fonts first and then configure and use them. [[As shown in the picture](#setfont)]
+* Use the default Microsoft Yahei font for the first time. If you do not reselect the font later, it will automatically use the last correctly saved font.
+* Enter keywords in the input box to search for fonts in the font table. Chinese and English font names are supported.
+* The selection of fonts should be as concise as possible. Even if multiple fonts are selected, the first font will be rendered first, so it is better to select only one favorite than multiple selections.
+* If the font rewriting function is turned off, the font replacement function will also be automatically disabled, and the web font will use the "website default" font setting.
+* <b style="color:darkred">Whenever a new font is installed on your computer, you need to rebuild the font list cache in the advanced feature settings for the new font to take effect immediately. </b>
 
-> #### 自定义字体的添加<a name="custom"></a>
-> 自行添加您自己所需要的新字体到字体表。
+> #### Adding custom fonts<a name="custom"></a>
+> Add your own new fonts to the custom font library.
 >
-> * 如何打开自定义字体的添加功能？[点击这里查看](#customfont)
-> * 添加格式为 `{ "ch":"中文字体名一", "en":"EN Fontname 1", "ps":"PostScript Name" }`
-> * 每行一组字体数据，<b style="color:red">注意所有参数均需要半角双引号(")包含</b>；
-> * 中文字体名支持中文、日文、韩文、英文，以及数字、半角减号(-)、半角下划线(_)、半角空格( )、@；
-> * 英文字体名支持英文，数字及半角减号(-)、半角下划线(_)、半角空格( )、@；
-> * @ 仅能出现在字体名称前，表示竖向排版文字；
-> * ”ps:“为字体的PostScript名称，可选填写，为使新增字体在全局生效，请提供正确的PostScript名称。
-> * [如何优雅正确地下载及使用更多中文及英文字体？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
-> * 清空所有数据后保存即为将自定义字体列表初始化；
-> * 添加的字体格式若出现格式错误将被程序自动过滤掉；
-> * 添加的重复字体将在字体表合并时被自动忽略；
-> * <b style="color:teal">自定义字体的保存操作会自动触发字体列表全局缓存的重建，无需额外操作；</b>
-> * <b style="color:indigo">不建议添加过多的自定义字体，以避免因字体检测时间过长而影响页面响应；</b>
+> * How to enable the adding function of custom fonts? [Click here to view](#customfont)
+> * Add the format as `{ "ch":"Chinese Fontname 1", "en":"EN Fontname 1", "ps":"PostScript Name" }`
+> * One set of font data per line, <b style="color:red">Note that all parameters need to be enclosed in half-width double quotes (")</b>;
+> * Chinese font names support Chinese, Japanese, Korean, English, as well as numbers, half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
+> * English font names support English, numbers and half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
+> * @ can only appear before the font name, indicating vertical typesetting of text;
+> * "ps:" is the PostScript name of the font, which is optional. To make the new font take effect globally, please provide the correct PostScript name.
+> * [How to download and use more Chinese and English fonts correctly? ](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
+> * Clear all data and save to initialize the custom font list;
+> * If there is a format error in the added font format, it will be automatically filtered out by the program;
+> *Added duplicate fonts will be automatically ignored when merging font tables;
+> * <b style="color:teal">The saving operation of custom fonts will automatically trigger the reconstruction of the global cache of the font list, no additional operations are required;</b>
+> * <b style="color:indigo">It is not recommended to add too many custom fonts to avoid affecting page response due to too long font detection time;</b>
 
 ***
 
-### 2. 字体重写
-通过将页面其他字体重写为你选择的字体，重新进行渲染，打开[ON]可使得所有的网页字体均发生改变，并将部分常用字体替换为您选择的字体
-> 注：关闭字体重写将自动禁用个性字体的选择功能。（即：使用网站默认的字体设定）
+### 2. Font rewriting
+By rewriting other fonts on the page to the font of your choice and re-rendering, turning [ON] on will change all web fonts and replace some commonly used fonts with the font of your choice.
+> Note: Turning off font rewriting will automatically disable the selection of personalized fonts. (i.e. use the website’s default font settings)
 
 ***
 
-### 3. 字体平滑
-字体平滑选项控制的是页面上字体的边缘平滑度，打开[ON]状态会使字体更加自然圆滑。关闭[OFF]状态会使字体边缘更加锐利，Win10下字体会因为系统渲染问题而发虚
+### 3. Font smoothing
+The font smoothing option controls the edge smoothness of fonts on the page. Turning [ON] on will make the fonts more natural and rounded. Turning off the [OFF] state will make the edges of the fonts sharper, and the fonts under Win10 will be blurred due to system rendering problems.
 
 ***
 
-### 4. 字体比例缩放（实验性）
-字体缩放，控制页面字体等比例缩放，以解决某些字体正常显示过小的情况。Firefox浏览器的用户注意：因GECKO内核限制脚本缩放会造成很多不可修复的问题，建议谨慎使用该功能。
+### 4. Font scaling (experimental)
+Font scaling controls the proportional scaling of page fonts to solve the problem that some fonts are normally displayed too small. Attention users of Firefox browser: Due to the GECKO kernel's limitation of script scaling, it will cause many irreparable problems. It is recommended to use this function with caution.
 
-**视口修正**：如果您发现某些站点出现整体的样式错误的情况（此时查看console控制台会发现有报错），请尝试关闭该功能。
-> 注：字体缩放的范围为0.800~1.500，设置为1.000，则表示关闭字体缩放。
-
-***
-
-### 5. 字体描边尺寸
-字体描边使字体实现外部描边的效果，字体会以更大的字重的展现，字体描边颜色取自原字体颜色本身。不同的显示器，需要你手动调整到适合自己的参数。
-
-**粗体修正**：如果您发现某些站点出现页面卡顿、锁死或高CPU占用的情况，请尝试关闭该功能。
-> 注：字体描边的范围为0.000~1.000，设置为0，则表示关闭字体描边。
+**Viewport Correction**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
+> Note: The range of font scaling is 0.800~1.500. Setting it to 1.000 means turning off font scaling.
 
 ***
 
-### 6. 字体阴影尺寸
-阴影使页面上的字体显示更加清晰，新版本已修正了因多重阴影造成字体模糊的问题。根据你的需求，自行调整阴影大小
+### 5. Font stroke
+Font stroke allows the font to achieve the effect of an external stroke. The font will be displayed with a larger font weight. The font stroke color is taken from the original font color itself. Different monitors require you to manually adjust the parameters that suit you.
 
-> 注：字体阴影的范围为0.00~4.00，设置为0，则表示关闭字体阴影。
+**Bold correction**: If you find that some sites experience page freezes, freezes, or high CPU usage, please try turning off this feature.
+> Note: The range of font stroke is 0.000~1.000. Setting it to 0 means turning off font stroke.
 
 ***
 
-### 7. 字体阴影颜色
-字体阴影颜色一般情况下以淡灰色或深灰色作为基色，会使网页上的字体显示的更加清晰。输入框支持以下颜色格式，在你输入后由程序自动转化为HEXA格式显示，但颜色值与你填写的保持一致。
+### 6. Font shadow
+Shadows make the fonts on the page appear clearer, and the new version has fixed the problem of blurry fonts caused by multiple shadows. Adjust the shadow size yourself according to your needs
 
-**字体阴影颜色支持的格式**_（不论何种格式，都严格遵循颜色语法。若输入错误，阴影颜色会自动恢复为刚刚正确显示的颜色。）_
+> Note: The range of font shadow is 0.00~4.00. Setting it to 0 means turning off font shadow.
+
+***
+
+### 7. Font shadow color
+The font shadow color generally uses light gray or dark gray as the base color, which will make the fonts on the web page appear more clearly. The input box supports the following color formats. After you input, the program automatically converts it to HEXA format for display, but the color value remains consistent with what you filled in.
+
+**Supported formats for font shadow color**_(No matter what format, the color syntax is strictly followed. If you enter an error, the shadow color will automatically revert to the color just displayed correctly.)_
 
 * **HEX**: ```#CECECE```, ```#BA7```, ```#f9abc3```, ```#f3a``` _（请大小写一致）_
 * **HEXA**: ```#aabbccdd```, ```#BABABA0D``` _（请大小写一致）_
 * **RGB**:  ```rgb(124,124,124)```
 * **RGBA**: ```rgba(124,124,124,0.3)```
-* **_当前颜色_**: ```currentcolor``` 或 ```#FFFFFF``` 或 ```#fff``` 或 ```rgb(255,255,255)``` 或 ```rgba(255,255,255,1)```
+* **_currentcolor_**: ```currentcolor``` 或 ```#FFFFFF``` 或 ```#fff``` 或 ```rgb(255,255,255)``` 或 ```rgba(255,255,255,1)```
 
-> 注：代码默认将所有定义为纯白色的颜色代码均表示为currentcolor，即当前字体颜色。
-
-***
-
-### 8. 需要渲染的网页元素
-这里所填写的是需要渲染的网页元素，默认为排除大多数网站常用的特殊CSS样式后需要渲染的页面元素。默认为只读，双击文本域解锁编辑。若需新增样式请继续在代码之后进行添加，填写格式如下所示，遵循CSS语法：
-
-* `:not(.fa)` 　 _注：.fa为网页代码中标签的class值。_
-* `:not([class*="fa"])` _注：网页代码中包含fa字符的class值。_
-* 排除渲染的追加`:not(样式选择器)`，增加需渲染的追加`,新样式选择器`，更多CSS语法知识请自行学习。
-
-> 注：该区域为重要参数，如果您对CSS不熟悉，请勿轻易修改其中的代码，以避免造成渲染失效。如失效请通过**重置按钮**初始化数据。
+> Note: By default, the code expresses all color codes defined as pure white as currentcolor, which is the current font color.
 
 ***
 
-### 9. 排除渲染的HTML标签
-这里所填写的HTML标签将不会进行字体描边、字体阴影的效果渲染。若需继续添加要排除的标签，请使用半角逗号(,)进行分割，填写格式如下所示，遵循CSS语法
+### 8. Web page elements that need to be rendered
+What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. The default is read-only, double-clicking the text field unlocks editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
 
-* 要过滤页面所有样式中包含nav的HTML标签的代码为　```[class*="nav"]```
-* 要过滤页面ID为here的DIV标签的代码为　```div[id="here"]```
+* `:not(.fa)` _Note: .fa is the class value of the tag in the web page code. _
+* `:not([class*="fa"])` _Note: The web page code contains the class value of the fa character. _
+* Exclude the appended `:not(style selector)` for rendering, and add the appended `, new style selector` that needs to be rendered. Please learn more CSS syntax knowledge by yourself.
 
-> 注：该区域的填写需要CSS知识，任何您不想被渲染的网页部分都可以通过标签、样式或标签+属性的方式进行复杂过滤。如过滤造成混乱请重置。
+> Note: This area is an important parameter. If you are not familiar with CSS, please do not modify the code easily to avoid rendering failure. If it fails, please initialize the data through the **reset button**.
 
-> #### 自定义等宽字体的添加<a name="custommono"></a>
-> 双击『**排除渲染的HTML标签**』右边的🔔可打开自定义等宽字体的添加工具。
-> 
-> > **自定义等宽字体根域及元素选择器的添加**
-> > * 该文本域可定义你需要在个别站点中的某些元素重新渲染等宽字体。
-> > * 每一行填写一个等宽字体应用的站点根域及元素选择规则。
-> > * 格式如：@站点根域##元素选择器1,元素选择器2,……
+***
+
+### 9. Exclude rendered HTML tags
+The HTML tags filled in here will not be rendered with font stroke or font shadow effects. If you need to continue adding tags to be excluded, please use half-width commas (,) to separate them. The format is as follows, following CSS syntax.
+
+* To filter the HTML tags containing nav in all styles of the page, the code is ```[class*="nav"]```
+* To filter the DIV tag with the page ID here, the code is ```div[id="here"]```
+
+> Note: Filling in this area requires CSS knowledge. Any part of the web page that you do not want to be rendered can be complex filtered through tags, styles, or tags + attributes. If the filtering causes confusion, please reset it.
+
+> #### Adding custom monospaced font<a name="custommono"></a>
+> Double-click the 🔔 on the right side of "**Exclude rendered HTML tags**" to open the tool for adding custom monospaced fonts.
+>
+> > **Add custom fixed-width font root domain and element selector**
+> > * This text field defines whether you need certain elements in individual sites to re-render monospaced fonts.
+> > * Fill in each line with the site root domain and element selection rules for a fixed-width font application.
+> > * Format such as: @site root domain##element selector 1, element selector 2,...
 > > ```js
 > > @github.com##[class~='blob-code'] *
 > > @github.dev##.example,#abc,div:not(.test)
 > > @github.io###test:not([class*='test'])
 > > ```
-> > **自定义等宽字体根域及元素选择器的添加**
-> > * 首先，在您的计算机系统中安装您所要使用的英文等宽字体;
-> > * 然后将英文等宽字体名称按您需要的渲染顺序进行填写；
-> > * 使用单引号将字体名称包括，字体名称之间请以半角逗号分隔。例如：`'Source Code Pro','Mono','Monaco'` [[如图所示](#custommonofont)]
+> > **Add custom fixed-width font root domain and element selector**
+> > * First, install the English monospaced font you want to use in your computer system;
+> > * Then fill in the English fixed-width font name in the rendering order you need;
+> > * Use single quotes to include font names, and separate font names with commas. For example: `'Source Code Pro','Mono','Monaco'` [[As shown in the picture](#custommonofont)]
 >
-
-**注：如需使用自定义等宽字体，请谨慎删除『**排除渲染的HTML标签**』该文本域中相关的关键代码：**`pre,pre *,code,code *`
-
-***
-
-### 10. 重置按钮
-<a name="resetconfigText">重置按钮</a>，将脚本设置中所有参数将被还原为程序初始状态，该操作需要手动保存。一般是在您错误配置参数且造成无法挽回的情况下才进行重置参数的操作。**恢复按钮**，是将当前配置的数据恢复为上一次正确保存的参数值，该操作会自动恢复预览。[[如图所示](#resetconfig)]
-> 注：个性化网站设置管理请在保存按钮中按文字提示进行操作。
+**Note:** If you need to use a custom fixed-width font, please be careful to delete the relevant key codes in the text field of "**Exclude rendered HTML tags**": `pre,pre *,code,code *`
 
 ***
 
-### 11.备份按钮
-<a name="backupconfigText">备份按钮</a>，用于备份本地的配置数据，可实现跨浏览器、跨设备的数据共享。导出的备份文件格式为 ```backup.*.sqlitedb``` ，其中* = 备份的日期时间和浏览器名称。备份会导出并自动下载备份文件。需要还原时，先点击🔎```[点击这里载入*.sqlitedb备份文件]``` 来载入本地的备份文件，再点击还原按钮进行还原操作。[[如图所示](#backupconfig)]
-> 注：备份功能默认开启，如不需要此功能，可通过高级功能设置来关闭。
+### 10. Reset button
+<a name="resetconfigText">Reset button</a> will restore all parameters in the script settings to the initial state of the program. This operation needs to be saved manually. Generally, resetting parameters is only performed when you configure parameters incorrectly and the result is irreversible. **Restore button** is to restore the currently configured data to the last correctly saved parameter value. This operation will automatically restore the preview. [[As shown in the picture](#resetconfig)]
+> Note: To manage personalized website settings, please follow the text prompts in the save button.
 
 ***
 
-### 12. 保存按钮
-<a name="saveText">保存按钮</a>，用于配置数据的保存，新版保存功能分为全局数据保存（全局默认）和当前网站的数据保存（个性化）。个性化设置优先于全局设置进行渲染，对当前网站的个性化数据的管理可直接删除或覆盖保存。[```[全部数据列表]```](#alldate) 中是您所有的个性化网站数据列表，用于删除您不再需要的网站个性化数据。[[如图所示](#save)]
-> 注：个性化数据总量的最高值为100条，过多的个性化数据会影响脚本执行效率，进而影响网页的正常访问。如果你的计算机性能强悍，可通过高级功能设置来修改最高值。
-
-> #### 预览按钮
-> <a name="previewText">预览按钮</a>，用于在保存数据前预览字体渲染效果，可随时调整参数至满意后再保存，此过程无需刷新页面即可实时预览渲染效果。该功能默认关闭，需要在高级功能设置中打开。[[如图所示](#save)]
+### 11.Backup button
+<a name="backupconfigText">Backup button</a> is used to back up local configuration data, enabling cross-browser and cross-device data sharing. The format of the exported backup file is ```backup.*.sqlitedb```, where * = the date and time of the backup and the browser name. The backup is exported and the backup file is automatically downloaded. When you need to restore, first click 🔎```[Click here to load *.sqlitedb backup file]``` to load the local backup file, and then click the restore button to perform the restore operation. [[As shown in the picture](#backupconfig)]
+> Note: The backup function is enabled by default. If you do not need this function, you can turn it off through advanced function settings.
 
 ***
 
-### 13. 配置页面中的🔔
-对应操作的提示，通过鼠标单击而显示，如果您不知如何操作或想了解该项操作的功能，每次重大版本更新后，还请仔细阅读🔔中的内容。
+### 12. Save button
+<a name="saveText">Save button</a> is used to save configuration data. The new version's save function is divided into global data saving (global default) and data saving of the current website (personalized). Personalized settings take precedence over global settings for rendering, and the management of personalized data for the current website can be directly deleted or overwritten and saved. [```[All data list]```](#alldate) is a list of all your personalized website data, which is used to delete website personalized data that you no longer need. [[As shown in the picture](#save)]
+> Note: The maximum total amount of personalized data is 100 items. Excessive personalized data will affect the script execution efficiency and thus affect the normal access of the web page. If your computer has powerful performance, you can modify the maximum value through advanced function settings.
+
+> #### preview button
+> <a name="previewText">Preview button</a> is used to preview the font rendering effect before saving the data. You can adjust the parameters to your satisfaction at any time before saving. This process allows you to preview the rendering effect in real time without refreshing the page. This feature is turned off by default and needs to be turned on in the advanced feature settings. [[As shown in the picture](#save)]
 
 ***
 
-### 14. 自定义排除站点的设置<a name="panDomain"></a>
-自定义排除站点支持正确的域名格式及泛域名格式，以下主要介绍泛域名的使用方法：
-
-1. 程序支持首位为`*`的泛域名，如`*.google.com`，其包含了所有`google.com`的二级域名，但不包含`google.com`；
-2. 需注意的是：`*.google.com`包含`a.google.com`, `wvw.google.com`，但不包含`a.b.google.com`；
-3. 在一般使用场景下并不建议使用泛域名，以防造成该根域下的子域名全部被排除。
+### 13. 🔔 in the configuration page
+The prompts for the corresponding operation are displayed by clicking the mouse. If you don't know how to operate or want to know the function of the operation, please read the content in 🔔 carefully after each major version update.
 
 ***
 
-### 15. 页面顶端旋转的问号
-帮助按钮，点击打开脚本使用帮助页面。
+### 14. Customize settings for excluded sites<a name="panDomain"></a>
+Customized excluded sites support the correct domain name format and pan-domain name format. The following mainly introduces how to use pan-domain names:
+
+1. The program supports generic domain names starting with `*`, such as `*.google.com`, which includes all second-level domain names of `google.com`, but does not include `google.com`;
+2. It should be noted that: `*.google.com` includes `a.google.com`, `wvw.google.com`, but does not include `a.b.google.com`;
+3. It is not recommended to use a generic domain name in general usage scenarios to prevent all subdomain names under the root domain from being excluded.
+
+***
+
+### 15. Rotating question mark at the top of the page
+Help button, click to open the script usage help page.
