@@ -98,36 +98,35 @@ If you need to reset the corrected data rules for site scaling, please visit [he
 ### Custom font selection<a name="setfont"></a>
 By judging whether the fonts listed in the established font table have been installed in your system, if they are installed, they will be displayed in the list. The font table is as shown below:
 
-![Custom font selection](https://user-images.githubusercontent.com/15855068/161383751-e5971f60-2cf7-4082-bc46-6b9d30df9e96.png)
+![fontSelect_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c61aa221-b027-442e-9887-c8f536c59a1e)
 
 ### Custom font library<a name="customfont"></a>
 Turn on custom fonts [[Selection of personalized fonts and how to use custom fonts](#setfontText)]
 
-![Turn on custom fonts](https://user-images.githubusercontent.com/15855068/161383756-2ba89f14-3737-40cb-8692-9b3721906100.png)
+![customfont_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/4fee32db-3f0b-4d7f-ad81-82d9d10a1dde)
 
 You can use this function to add the new fonts you need to the font table. To add them according to the given preset format, please read the instructions of [[1.1 Adding custom fonts]](#custom) carefully.
 
-![Adding custom fonts](https://user-images.githubusercontent.com/15855068/161383773-33b92664-b44b-4e3a-a23a-414dd8ca17ff.png)
+![customfontlibrary_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6bf42488-05e1-41a3-bdb6-4ae38f7917a8)
 
 ### Custom monospaced font<a name="custommonofont"></a>
 Enable custom monospaced fonts
 
-![Enable custom monospaced fonts](https://user-images.githubusercontent.com/15855068/177039265-30bbfbab-c8ad-4eb1-a7ec-ecb0f4f454b0.png "Enable custom monospaced fonts")
+![customMonospacedFont_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63b831e5-48d6-4e3f-a0e6-5ba4dbb06a66)
 
 You can use this function to add a custom monospaced font to set the monospaced font you need. Please read carefully [<b style="color:blue">[9.1 Adding a custom monospaced font]</b>](#custommono).
 
-![Addition of custom monospaced fonts - off by default](https://user-images.githubusercontent.com/15855068/236116194-217972b1-df94-46f2-a406-e74340f24b0b.png)
-![Adding custom monospaced fonts](https://user-images.githubusercontent.com/15855068/236116198-fb2c9e02-bb64-4424-9ab0-8d073e6e8701.png)
+![customMonospacedFontZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cf7fc1e2-5d6b-462d-8fbe-89a1fb5f530e)
 
 ### Data reset<a name="resetconfig"></a> 
 [[View instructions for data reset](#resetconfigText)]
 
-![Data reset](https://user-images.githubusercontent.com/15855068/161383785-6522134b-2013-4e87-a993-6dfa1545ff67.png)
+![reset_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/31554d71-bb16-4a43-8bbb-bc6b8261d1b7)
 
 ### Backup and restore<a name="backupconfig"></a>
 [[View backup and restore instructions](#backupconfigText)]
 
-![Backup and restore](https://user-images.githubusercontent.com/15855068/161383790-6e021337-0e93-4d8e-a76c-dc7a023a1b76.png)
+![backup_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/134f4a5b-d307-4a15-9390-f0d7a469c1da)
 
 ### Data storage<a name="savedate"></a>
 [[View instructions for saving data](#saveText)]
