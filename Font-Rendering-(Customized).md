@@ -141,7 +141,7 @@ Management of website personalized data list<a name="alldate"></a> [[Function in
 
 ![personalsetting_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5c6cb43b-390b-4291-8fc5-228484739fa7)
 
-## Introduction to the function of excluding rendering
+## Introduction to exclude rendering
 ### Disable font rendering for a domain name
 ![exclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5426bc29-a530-47c2-8feb-3af8b8d0a634)
 
