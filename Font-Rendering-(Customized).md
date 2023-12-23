@@ -131,28 +131,28 @@ You can use this function to add a custom monospaced font to set the monospaced 
 ### Data storage<a name="savedate"></a>
 [[View instructions for saving data](#saveText)]
 
-![Data storage](https://user-images.githubusercontent.com/15855068/161383824-8b01908a-c85a-4379-864e-d3016af05711.png)
+![saveData_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/2bc06d41-86f0-4424-af68-57f7e43959b0)
 
 Management of personalized data that can be set up for independent websites
 
-![curSavadate](https://user-images.githubusercontent.com/15855068/161383841-dc300583-607b-4fca-95b2-8d52920b93a5.png)
+![curSavadate_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a2665953-f641-4733-abfc-71bba011843a)
 
 Management of website personalized data list<a name="alldate"></a> [[Function introduction](#saveText)]
 
-![personalsetting](https://user-images.githubusercontent.com/15855068/236116333-57ba7ca5-2028-42c8-9bd7-192781ce1a52.png)
+![personalsetting_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5c6cb43b-390b-4291-8fc5-228484739fa7)
 
 ## Introduction to the function of excluding rendering
 ### Disable font rendering for a domain name
-![exclude](https://user-images.githubusercontent.com/15855068/236116465-f8f14852-a6a6-40be-bdf6-cb921563a75c.png)
-![notallow](https://user-images.githubusercontent.com/15855068/161383850-b99fc8bd-d168-4751-8632-ad76a8b2c417.png)
+![exclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5426bc29-a530-47c2-8feb-3af8b8d0a634)
+
 ### Restore font rendering for a domain name
-![include](https://user-images.githubusercontent.com/15855068/236116472-349a0cfe-f4b7-4520-b364-a6c999773f05.png)
-![allow](https://user-images.githubusercontent.com/15855068/161383855-d9f20986-0d8f-4aa6-b503-ca685e0297da.png)
+![include_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/002d597d-8783-4b54-8464-8e2abf20a845)
+
 ### Customize sites that disable font rendering
 The following is an example of resuming rendering under pan-domain name rules and editing the exclusion list [[Instructions](#panDomain)]
 
-![manageExclude](https://user-images.githubusercontent.com/15855068/236116478-65506c28-a3e4-4e47-839e-f246c71f5c95.png)
-![includePan](https://user-images.githubusercontent.com/15855068/236116476-4e121e03-2620-46e2-a147-6f4f93dc4838.png)
+![includePan_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/3cd6e591-3b1c-46de-a405-1eba9b79b5f9)
+![manageExclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/f0b78721-69c1-469f-bc6b-86de3dad88c6)
 
  ***
 
