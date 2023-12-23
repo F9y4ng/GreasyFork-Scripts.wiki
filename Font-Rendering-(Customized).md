@@ -31,7 +31,7 @@ Script debugging log (press F12 on the browser to open the console interface to 
 ## Script error feedback (picture)
 If a major exception or error occurs during the running of the script, the program will automatically activate the error feedback function.
 
-![Script error feedback](https://user-images.githubusercontent.com/15855068/218945246-57640561-bea9-4ab7-acd2-e03604aef560.png)
+![errorReport_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b6bec543-26e7-482d-80cb-490376cfd399)
 
 ## Adaptive scroll bar (picture)
 The adaptive scroll bar in the script setting interface will automatically appear when the browser cannot fully display the current page.
