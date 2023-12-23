@@ -3,16 +3,16 @@ Without MacType, improve browser displaying more textured. "Microsoft Yahei" is 
 
 🧶**Useful Links:**
 
-* [如何正确地对不同显示器、浏览器设定字体渲染参数？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160)
-* [如何优雅正确地下载及使用更多中文及英文字体？](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
-* [分享：关于分别设置英文字体和中文字体的方法。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83)
-* [分享字体表中的部分中文字体，自取自用。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46)
-* [关于个别网站样式错误修正的设置分享，不定期更新，自取自用。](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42)
-* [分享：代码块中“等宽英文字体”的定义和自定义等宽字体的方式](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74)
+* [How to correctly set font rendering parameters for different monitors and browsers?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160) (Chinese)
+* [How to download and use more Chinese and English fonts correctly?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64) (Chinese)
+* [How to set English fonts and Chinese fonts separately?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83) (Chinese)
+* [Share some Chinese fonts in the font list for your own use.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46) (Chinese)
+* [The settings for correcting individual website style errors are shared for your own use.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42) (Chinese)
+* [The definition of "mono-width English font" and how to customize mono-width fonts?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74) (Chinese)
 
 # Comparison of rendering effects
-![Comparison of rendering effects](https://user-images.githubusercontent.com/15855068/211160880-f4ff33e7-091a-4dbc-9bca-fa69dfb998c2.gif)
-The renderings are for reference only, the image size is 1.23M, please wait patiently...
+![Exmaple_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/9632354e-1c7a-4f10-a197-2e7337f0d5ca)
+The renderings are for reference only, the image size is 500KB, please wait patiently...
 
  ***
 
