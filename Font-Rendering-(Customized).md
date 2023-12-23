@@ -26,7 +26,7 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 ## Script logging (picture)
 Script debugging log (press F12 on the browser to open the console interface to see the following information)
 
-![console](https://user-images.githubusercontent.com/15855068/230585664-9f678f1e-bb13-4e3b-919c-1fc55292a80e.png)
+![console_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/838f7347-0fa1-4bef-b8f2-e7975cb4fe4f)
 
 ## Script error feedback (picture)
 If a major exception or error occurs during the running of the script, the program will automatically activate the error feedback function.
@@ -36,14 +36,14 @@ If a major exception or error occurs during the running of the script, the progr
 ## Adaptive scroll bar (picture)
 The adaptive scroll bar in the script setting interface will automatically appear when the browser cannot fully display the current page.
 
-![Adaptive scroll bar](https://user-images.githubusercontent.com/15855068/161383659-6e1044c5-f00d-4215-82c1-d7e0ec6813e1.png)
+![scrollingbar_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/834f9a48-4b7b-487b-a792-7152f95c6a4b)
 
 ## Script menu (picture)
 In order to ensure the accuracy of local font detection, the script uses delayed loading to open the menu when manually opening the script menu. (i.e. triggered when all third-party fonts are loaded or within the timeout period)
 ### Extended script menu<a name="hotkey"></a>
 
-![Script menu](https://user-images.githubusercontent.com/15855068/218489013-57215aa2-46eb-493c-8754-92ea1e4e0dc5.png)
-![Script menu2](https://user-images.githubusercontent.com/15855068/218489043-1aee7569-6ecb-4ff0-aa07-e6e1c0ded062.png)
+![menus_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63397298-0562-4b7c-b46f-4ba0996ccf76)
+![menus2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8bd75f7f-1a44-473e-ac13-0c5fdda45a1e)
 
 **The script menu item has a new keyboard shortcut (function key + letter) configuration item to operate the script menu.**
 
@@ -57,36 +57,36 @@ In order to ensure the accuracy of local font detection, the script uses delayed
 Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
 
 ### Advanced Core Settings
-![VIP](https://user-images.githubusercontent.com/15855068/211140821-497ea6f1-58bc-4311-9f91-44f40bd8898a.png)
-![VIP2](https://user-images.githubusercontent.com/15855068/211140825-e171a704-183c-4769-a1aa-92a0123aed73.png)
+![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d6e7bf5c-eca0-4eaf-a78f-a796e46022bc)
+![VIP2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/59e8a359-bcab-48f8-896d-cf1d86b76a1e)
 
 ### Font Rendering Settings Interface<a name="config"></a>
 To preview the complete Font Rendering Settings screen, you can view the [usage help](#configText) for all features.
 
-![settingUI](https://user-images.githubusercontent.com/15855068/236115831-c79b6100-5631-4924-8162-0438312ccc40.png)
+![settingUI_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/97d76792-1af1-4067-a751-34fe376421b5)
 
 ### Customized font rewrite data
 If you need to reset the font rewrite rules, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372) for instructions.
 
-![fontoverwrite](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/ee8753b6-1572-4591-bef6-f19743d807ea)
+![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
 
-![fontrewritezone](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/72ae5d51-043c-4122-8dc3-c34ccc24518b)
+![fontRewriteZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b06d7940-a433-48a1-9c37-5f3950dbd9e2)
 
 ### Customized site scaling settings data
 If you need to reset the corrected data rules for site scaling, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussioncomment-7161615) for instructions.
 
-![fontscaleset](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e0cf537e-d520-41af-b919-414a3e00234d)
+![fontScaleSet_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/05b466e5-54b5-4b00-85bf-14ba98ae976b)
 
-![fontscalesetzone](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/ff6e6447-40da-4924-9c31-f33d37b2080f)
+![fontScaleSetZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/58255037-13ea-47fb-aded-fdbd876aa004)
 
 ### Settings screen (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
 
-![preview](https://user-images.githubusercontent.com/15855068/161383713-9b99dcc8-26ab-40ce-a568-da63bd524030.png)
+![preview_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cc036703-890a-4af4-be71-05d829d0a9a5)
 
 **Save button** [[Operation Preview](#savedate)]
 
-![save](https://user-images.githubusercontent.com/15855068/161383717-2834fafe-4d99-4d96-9f66-d41c4a73325d.png)
+![save_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/255ac920-67ce-45d5-98c0-e1ffb5c9a177)
 
 ### Built-in font library
 * If you need to add a new custom font, use the [Custom Font Add Function](#customfont) to add the font into the font table.
