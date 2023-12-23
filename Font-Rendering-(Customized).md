@@ -225,11 +225,11 @@ The font shadow color generally uses light gray or dark gray as the base color, 
 
 **Supported formats for font shadow color**_(No matter what format, the color syntax is strictly followed. If you enter an error, the shadow color will automatically revert to the color just displayed correctly.)_
 
-* **HEX**: ```#CECECE```, ```#BA7```, ```#f9abc3```, ```#f3a``` _（请大小写一致）_
-* **HEXA**: ```#aabbccdd```, ```#BABABA0D``` _（请大小写一致）_
+* **HEX**: ```#CECECE```, ```#BA7```, ```#f9abc3```, ```#f3a``` _(Please be consistent in case)_
+* **HEXA**: ```#aabbccdd```, ```#BABABA0D``` _(Please be consistent in case)_
 * **RGB**:  ```rgb(124,124,124)```
 * **RGBA**: ```rgba(124,124,124,0.3)```
-* **_currentcolor_**: ```currentcolor``` 或 ```#FFFFFF``` 或 ```#fff``` 或 ```rgb(255,255,255)``` 或 ```rgba(255,255,255,1)```
+* **_currentcolor_**: ```currentcolor``` or ```#FFFFFF``` or ```#fff``` or ```rgb(255,255,255)``` or ```rgba(255,255,255,1)```
 
 > Note: By default, the code expresses all color codes defined as pure white as currentcolor, which is the current font color.
 
