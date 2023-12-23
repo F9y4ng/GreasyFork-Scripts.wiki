@@ -235,8 +235,8 @@ The font shadow color generally uses light gray or dark gray as the base color, 
 
 ***
 
-### 8. Web page elements that need to be rendered
-What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. The default is read-only, double-clicking the text field unlocks editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
+### 8. Rendered Elements
+What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. Read-only by default, double-click the text field to unlock editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
 
 * `:not(.fa)` _Note: .fa is the class value of the tag in the web page code. _
 * `:not([class*="fa"])` _Note: The web page code contains the class value of the fa character. _
@@ -246,7 +246,7 @@ What is filled in here is the web page elements that need to be rendered. The de
 
 ***
 
-### 9. Exclude rendered HTML tags
+### 9. Exclude HTML Labels
 The HTML tags filled in here will not be rendered with font stroke or font shadow effects. If you need to continue adding tags to be excluded, please use half-width commas (,) to separate them. The format is as follows, following CSS syntax.
 
 * To filter the HTML tags containing nav in all styles of the page, the code is ```[class*="nav"]```
@@ -255,7 +255,7 @@ The HTML tags filled in here will not be rendered with font stroke or font shado
 > Note: Filling in this area requires CSS knowledge. Any part of the web page that you do not want to be rendered can be complex filtered through tags, styles, or tags + attributes. If the filtering causes confusion, please reset it.
 
 > #### Adding custom monospaced font<a name="custommono"></a>
-> Double-click the 🔔 on the right side of "**Exclude rendered HTML tags**" to open the tool for adding custom monospaced fonts.
+> Double-click the 🔔 on the right side of "**Exclude HTML Labels**" to open the tool for adding custom monospaced fonts.
 >
 > > **Add custom fixed-width font root domain and element selector**
 > > * This text field defines whether you need certain elements in individual sites to re-render monospaced fonts.
