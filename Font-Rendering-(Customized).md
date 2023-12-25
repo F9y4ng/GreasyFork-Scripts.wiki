@@ -86,7 +86,7 @@ If you need to reset the corrected data rules for site scaling, please visit [he
 
 **Save button** [[Operation Preview](#savedate)]
 
-![save_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/255ac920-67ce-45d5-98c0-e1ffb5c9a177)
+![save_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6944a98a-5001-45df-a7ff-ff523be8d5fd)
 
 ### Built-in font library
 * If you need to add a new custom font, use the [Custom Font Add Function](#customfont) to add the font into the font table.
