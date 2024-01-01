@@ -176,6 +176,7 @@ Choose the font you want to appear on all web pages. The Chinese fonts listed in
 > * Chinese font names support Chinese, Japanese, Korean, English, as well as numbers, half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
 > * English font names support English, numbers and half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
 > * @ can only appear before the font name, indicating vertical typesetting of text;
+> * if no Chinese font name, please use English or another language font name instead;
 > * "ps:" is the PostScript name of the font, which is optional. To make the new font take effect globally, please provide the correct PostScript name.
 > * [How to download and use more Chinese and English fonts correctly? ](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
 > * Clear all data and save to initialize the custom font list;
