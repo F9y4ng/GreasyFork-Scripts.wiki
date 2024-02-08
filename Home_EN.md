@@ -12,8 +12,8 @@
 > * When you use these scripts for the first time, please pay attention to the notes on each script in the [Scripts Home Page](https://f9y4ng.github.io/GreasyFork-Scripts/index_en.html). (Very important!)
 > * There are various questions and solutions raised by other users in the [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) and [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) in this project. It is recommended that you search first before asking questions.
 
-## Declaration
-Some personal modified Blink kernel browsers with **DirectWrite** disabled will cause most fonts to be unrecognized by the program, or non-ASCII characters and Emoji icons will not be rendered correctly. **Important Note**: All scripts updates will no longer provide code compatibility and Q&A for browsers with _`disabled DirectWrite`_, to use the scripts in this project, we recommend you use a official browser.
+## 🚩 Solemnly Declared
+In some unofficial modified versions of the BLINK kernel browser, disabled DirectWrite will cause most fonts to be unrecognized by the program, or non-ASCII characters and emoji icons will not be rendered correctly. Important note: The script updates will no longer provide code compatibility and troubleshooting for browsers with disabled DirectWrite, and it is recommended that you use a major browser to use the user-scripts in this project.
 
 # Script List
 ### Font Rendering (Customized) `Font Rendering.user.js`
