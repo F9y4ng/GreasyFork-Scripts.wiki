@@ -1,5 +1,5 @@
 # Introduction　[ [中文](优雅的搜索引擎助手) | English ] 　[ [Home](Home_EN) ]
-"Elegant search engine Jump Assistant" facilitates users to jump between different search engines; supports custom commonly used search engines and search keyword highlighting effects; provides advanced functions such as removing search link redirection, blocking search results advertisements, etc.; it is compatible with well-known search engines such as Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Ecosia, You, Startpage, Brave, etc.
+"Elegant search engine assistant" facilitates users to jump between different search engines; supports custom commonly used search engines and search keyword highlighting effects; provides advanced functions such as removing search link redirection, blocking search results advertisements, etc.; it is compatible with well-known search engines such as Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Ecosia, You, Startpage, Brave, etc.
 
 ## Recent New Features
 * Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
@@ -39,7 +39,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 ## Search keywords custom color
 ![customColor_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cd406548-d52f-49ea-b6f7-6bc5ac6da3dd)
 
-## Jump screenshot of the search page
+## Screenshot of the search page
 
 * **Baidu**
 
