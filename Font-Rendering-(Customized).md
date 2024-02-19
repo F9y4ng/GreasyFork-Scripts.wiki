@@ -258,7 +258,7 @@ The HTML tags filled in here will not be rendered with font stroke or font shado
 > #### Adding custom monospaced font<a name="custommono"></a>
 > Double-click the 🔔 on the right side of "**Exclude HTML Labels**" to open the tool for adding custom monospaced fonts.
 >
-> > **Add custom fixed-width font root domain and element selector**
+> > **Add custom monospaced font root domain and element selector**　[[Add site rules for custom monospaced font](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74)]
 > > * This text field defines whether you need certain elements in individual sites to re-render monospaced fonts.
 > > * Fill in each line with the site root domain and element selection rules for a fixed-width font application.
 > > * Format such as: @site root domain##element selector 1, element selector 2,...
