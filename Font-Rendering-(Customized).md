@@ -57,8 +57,8 @@ In order to ensure the accuracy of local font detection, the script uses delayed
 Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
 
 ### Advanced Core Settings
-![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d6e7bf5c-eca0-4eaf-a78f-a796e46022bc)
-![VIP2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/59e8a359-bcab-48f8-896d-cf1d86b76a1e)
+![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d975c5fb-8b6c-42fb-91da-db0f017c4d35)
+![VIP2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/fdc47a27-0994-4e47-b055-5e07d3ce3142)
 
 ### Font Rendering Settings Interface<a name="config"></a>
 To preview the complete Font Rendering Settings screen, you can view the [usage help](#configText) for all features.
