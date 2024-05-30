@@ -79,6 +79,13 @@ If you need to reset the corrected data rules for site scaling, please visit [he
 
 ![fontScaleSetZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/58255037-13ea-47fb-aded-fdbd876aa004)
 
+### Fix Bold
+Fixed the rendering error of the stroke attached to the bold style in Blink browser of Ver 96.0 or above. ON by default, please disable it if lagging problem occurs.
+#### Add Shadow Fix
+Fixed a rendering issue in Blink browser (default parameter) when attaching shadow effect to bold style in Ver 123.0 or above. The rendering problem may vary with the customized fonts, please decide whether to turn on this option according to the actual display effect of your local monitor. This option is OFF by default (along with Bold Fix), but please turn it off separately if the style is abnormal.
+
+![fixshadow_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/601fbdf6-78a3-4778-8906-135c18282a13)
+
 ### Settings screen (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
 
