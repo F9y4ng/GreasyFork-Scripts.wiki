@@ -1,5 +1,5 @@
 # Introduction　[ [中文](优雅的搜索引擎助手) | English ] 　[ [Home](Home_EN) ]
-"Elegant search engine assistant" facilitates users to jump between different search engines; supports custom commonly used search engines and search keyword highlighting effects; provides advanced functions such as removing search link redirection, blocking search results advertisements, etc.; it is compatible with well-known search engines such as Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Ecosia, You, Startpage, Brave, etc.
+"Elegant search engine assistant" allows switching between engines; supports custom engines, keyword highlighting; offers redirect removal, ad blocking, keyword filtering, and auto-updates; compatible with Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Qwant, Ecosia, You, Startpage, Brave, Yep, Swisscows, searXNG and more.
 
 ## Recent New Features
 * Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
@@ -7,7 +7,7 @@
 * Efficient ad filtering and redirection removal.
 
 ## Precautions
-This script is compatible with mainstream browsers (`e.g. Edge, Chrome, Firefox, Opera, Safari`), and mainstream script managers (`e.g. Tampermonkey, Violentmonkey, Greasymonkey`).Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
+This script is compatible with mainstream browsers `(e.g. Edge, Chrome, Firefox, Opera, Safari)`, and mainstream script managers `(e.g. Tampermonkey, Violentmonkey, Greasymonkey)`.Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
 
 ## Script menu
 ![menu_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a780ba8c-648e-4cad-aa7f-cff3d19f5155)
@@ -34,7 +34,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 ![filter_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6f460c22-4a28-41b4-ad73-3b2b0a052d6d)
 
 ## SearchEngine Jump List
-![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c7dda9eb-3c03-416c-b149-9e49a09ca580)
+![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6c1cc38b-e782-49a8-bfdc-3f3bd3e090c2)
 
 ## Search keywords custom color
 ![customColor_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cd406548-d52f-49ea-b6f7-6bc5ac6da3dd)
@@ -61,9 +61,9 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 
 ![sogou](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/65359b02-3c9a-45a8-82e1-69cb767eb21c)
 
-* **wuzhuiso**
+* **Qwant**
 
-![wuzhuiso](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/42f7371f-672f-472e-8370-ff333262ab90)
+![qwant](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/ac9dceb4-3e78-43e7-a6a9-dc449ac64905)
 
 * **Yandex**
 
@@ -91,7 +91,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 
 * **You**
 
-![you](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c5a9384c-7c3f-4b10-958b-70539598fcce)
+![you](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/7a96828a-c087-4d40-a6e1-090c95df8a95)
 
 * **StartPage**
 
@@ -99,7 +99,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 
 * **Brave**
 
-![brave](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/05b6f0cf-9a9d-4a37-ad44-d83120d45d79)
+![brave](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cb210ad4-f589-48a5-890a-0c3a9e0e8e25)
 
 * **Yep**
 
@@ -108,3 +108,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 * **Swisscows**
 
 ![swisscows](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/7b14ebb4-7d16-4bd4-86a3-c44ef5819ba7)
+
+* **searXNG**
+
+![searxng](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/4f5fd070-9e6b-40cf-b502-79945877e0d0)
