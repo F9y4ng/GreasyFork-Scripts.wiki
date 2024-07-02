@@ -1,5 +1,5 @@
 # Introduction　[ [中文](字体渲染（自用脚本）) | English ] 　[ [Home](Home_EN) ]
-Without MacType, improve browser displaying more textured. "Microsoft Yahei" is used by default. For browser displaying, the script provides advanced features such as font rewriting, smoothing, scaling, stroke, shadow, special style elements, custom monospaced, etc. It can configure by "click Script Manager icon" or "use hotkeys" to call out the setup. The script is already compatible with major browsers and userscript managers, also commonly used Greasemonkey scripts and browser extensions.
+Enhance browser’s font rendering without installing MacType. This script offers a high-quality, customizable experience with default ‘Microsoft YaHei’ font. It provides advanced features like font rewriting, smoothing, scaling, stroking, shadowing, and filtering of special style elements. It supports global and personalized rendering, compatible with most mainstream browsers, script managers, and common userscripts & browser extensions. Configure parameters via the script manager icon or shortcuts.
 
 🧶**Useful Links:**
 
@@ -82,9 +82,15 @@ If you need to reset the corrected data rules for site scaling, please visit [he
 ### Fix Bold
 Fixed the rendering error of the stroke attached to the bold style in Blink browser of Ver 96.0 or above. ON by default, please disable it if lagging problem occurs.
 #### Add Shadow Fix
+![fixshadow_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/601fbdf6-78a3-4778-8906-135c18282a13)
+
 Fixed rendering issues in Blink browser version Ver 123.0 and above (default parameters) that adds shadow effects to bold styles. This rendering problem will cause rendering abnormalities of varying severity depending on the custom font. Please determine whether to enable this option based on the actual display effect of your local monitor. This option is OFF by default (turn off with the bold correction). If the style is abnormal, please turn it off separately.
 
-![fixshadow_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/601fbdf6-78a3-4778-8906-135c18282a13)
+#### Lazyload
+![lazyload](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e996cddc-6843-4cd5-be4f-cf0c4ccc2222)
+
+- This feature is turned off by default, and will only be turned on when there is an exception in the site's processing style or when there is a program conflict.
+- **Note**: For daily use, if there is no abnormal situation, please do not turn on delayed loading, which may cause page rendering blocking or delayed rendering in some sites.
 
 ### Settings screen (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
