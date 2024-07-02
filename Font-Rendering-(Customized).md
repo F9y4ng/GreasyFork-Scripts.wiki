@@ -90,7 +90,7 @@ Fixed rendering issues in Blink browser version Ver 123.0 and above (default par
 ![lazyload](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e996cddc-6843-4cd5-be4f-cf0c4ccc2222)
 
 - This feature is turned off by default and only needs to be turned on if there is an anomaly in the site's processing style or if there is a program conflict.
-- **Note**: For daily use, if there is no abnormal situation, please do not turn on delayed loading, which may cause page rendering blocking or delayed rendering in some sites.
+- **Note**: For daily use, if there is no abnormal situation, please do not turn on lazy loading, which may cause page rendering blocking or delayed rendering in some sites.
 
 ### Settings screen (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
