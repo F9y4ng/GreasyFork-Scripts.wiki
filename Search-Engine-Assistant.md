@@ -25,7 +25,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 > Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
 
 ## Script console prompt
-![console_en](https://user-images.githubusercontent.com/15855068/236118263-a24ee718-9996-4580-b044-b312b27506ee.png)
+![console_en](https://github.com/user-attachments/assets/c29fccd1-c8b2-42c6-8cc5-8df8df7b67ee)
 
 ## Script Advanced Feature Settings
 ![config_en](https://user-images.githubusercontent.com/15855068/236118764-4152171d-b0a1-4416-bdf7-0d7183115b1a.png)
