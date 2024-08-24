@@ -26,7 +26,7 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 ## Script logging (picture)
 Script debugging log (press F12 on the browser to open the console interface to see the following information)
 
-![console_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/838f7347-0fa1-4bef-b8f2-e7975cb4fe4f)
+![console_en](https://github.com/user-attachments/assets/63570678-869a-4b99-a8f7-136eb0276a51)
 
 ## Script error feedback (picture)
 If a major exception or error occurs during the running of the script, the program will automatically activate the error feedback function.
