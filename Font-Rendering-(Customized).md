@@ -3,12 +3,13 @@ Enhance browser’s font rendering without installing MacType. This script offer
 
 🧶**Useful Links:**
 
-* [How to correctly set font rendering parameters for different monitors and browsers?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160) (Chinese)
-* [How to download and use more Chinese and English fonts correctly?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64) (Chinese)
-* [How to set English fonts and Chinese fonts separately?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83) (Chinese)
-* [Share some Chinese fonts in the font list for your own use.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46) (Chinese)
-* [The settings for correcting individual website style errors are shared for your own use.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42) (Chinese)
-* [The definition of "mono-width English font" and how to customize mono-width fonts?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74) (Chinese)
+* [How to correctly set font rendering parameters for different monitors and browsers](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160) (Chinese)
+* [How to download and use more Chinese and English fonts correctly](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64) (Chinese)
+* [How to set English fonts and Chinese fonts separately](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/83) (Chinese)
+* [Share some Chinese fonts in the font list for your own use](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46) (Chinese)
+* [The settings for correcting individual website style errors are shared for your own use](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42) (Chinese)
+* [The definition of "mono-width English font" and how to customize mono-width fonts](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74) (Chinese)
+* [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 # Comparison of rendering effects
 ![Exmaple_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/9632354e-1c7a-4f10-a197-2e7337f0d5ca)
