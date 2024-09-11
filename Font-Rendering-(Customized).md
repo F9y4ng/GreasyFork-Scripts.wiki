@@ -17,7 +17,7 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 
  ***
 
-# Instructions for use V6.0<a name="guide"></a>
+# Instructions for use V6.5<a name="guide"></a>
 ## How to install the script
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
@@ -64,7 +64,7 @@ Prevent multiple triggers, keyboard shortcuts have different time intervals requ
 ### Font Rendering Settings Interface<a name="config"></a>
 To preview the complete Font Rendering Settings screen, you can view the [usage help](#configText) for all features.
 
-![settingUI_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/97d76792-1af1-4067-a751-34fe376421b5)
+![settingUI_en](https://github.com/user-attachments/assets/ac1b9397-68c7-4517-a2e1-5dd3b7eb8068)
 
 ### Customized font rewrite data
 If you need to reset the font rewrite rules, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372) for instructions.
@@ -215,7 +215,7 @@ The font smoothing option controls the edge smoothness of fonts on the page. Tur
 ### 4. Font scaling (experimental)
 Font scaling controls the proportional scaling of page fonts to solve the problem that some fonts are normally displayed too small. Attention users of Firefox browser: Due to the GECKO kernel's limitation of script scaling, it will cause many irreparable problems. It is recommended to use this function with caution.
 
-**Viewport Correction**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
+**Fix VPU**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
 > Note: The range of font scaling is 0.800~1.500. Setting it to 1.000 means turning off font scaling.
 
 ***
@@ -223,7 +223,7 @@ Font scaling controls the proportional scaling of page fonts to solve the proble
 ### 5. Font stroke
 Font stroke allows the font to achieve the effect of an external stroke. The font will be displayed with a larger font weight. The font stroke color is taken from the original font color itself. Different monitors require you to manually adjust the parameters that suit you.
 
-**Bold correction**: If you find that some sites experience page freezes, freezes, or high CPU usage, please try turning off this feature.
+**Fix Bold**: If you find that some sites experience page freezes, freezes, or high CPU usage, please try turning off this feature.
 > Note: The range of font stroke is 0.000~1.000. Setting it to 0 means turning off font stroke.
 
 ***
@@ -231,6 +231,7 @@ Font stroke allows the font to achieve the effect of an external stroke. The fon
 ### 6. Font shadow
 Shadows make the fonts on the page appear clearer, and the new version has fixed the problem of blurry fonts caused by multiple shadows. Adjust the shadow size yourself according to your needs
 
+**Canvas (experimental)**: It's a function switch for font rendering of Canvas, if you find the text in Canvas is garbled, please uncheck this option and save it as website data.
 > Note: The range of font shadow is 0.00~4.00. Setting it to 0 means turning off font shadow.
 
 ***
