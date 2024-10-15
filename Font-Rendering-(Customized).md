@@ -71,7 +71,10 @@ If you need to reset the font rewrite rules, please visit [here](https://github.
 
 ![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
 
-![fontRewriteZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b06d7940-a433-48a1-9c37-5f3950dbd9e2)
+#### Firefox Input Styling Fix
+If you are using Firefox, a styling compatibility issue can cause some INPUT on some sites to burst when using the font hotshift feature. If you encounter this problem, please enable the INPUT style fix here. Since the data is stored in the browser's localStorage, clearing the browser's cookies will erase the stored data.
+
+![fontRewriteZone_en](https://github.com/user-attachments/assets/7f579e8b-5202-4987-accb-22b8f7d592e1)
 
 ### Customized site scaling settings data
 If you need to reset the corrected data rules for site scaling, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussioncomment-7161615) for instructions.
