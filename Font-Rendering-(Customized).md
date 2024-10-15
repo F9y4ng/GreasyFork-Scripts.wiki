@@ -72,7 +72,7 @@ If you need to reset the font rewrite rules, please visit [here](https://github.
 ![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
 
 #### Firefox Input Styling Fix
-If you are using Firefox, a styling compatibility issue can cause some INPUT on some sites to burst when using the font hotshift feature. If you encounter this problem, please enable the INPUT style fix here. Since the data is stored in the browser's localStorage, clearing the browser's cookies will erase the stored data.
+If you are using the Firefox browser, due to its style compatibility issues, some `<INPUT>` tags on some sites will be exploded when using the font hotshift function. If you encounter this issue, please turn on the `<INPUT>` label style correction function here. Since this data is stored in the browser's localStorage, clearing the browser cookies will invalidate the saved data.
 
 ![fontRewriteZone_en](https://github.com/user-attachments/assets/7f579e8b-5202-4987-accb-22b8f7d592e1)
 
