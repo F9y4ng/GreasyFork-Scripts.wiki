@@ -124,7 +124,7 @@ Turn on custom fonts [[Selection of personalized fonts and how to use custom fon
 
 You can use this function to add the new fonts you need to the font table. To add them according to the given preset format, please read the instructions of [[1.1 Adding custom fonts]](#custom) carefully.
 
-![customfontlibrary_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6bf42488-05e1-41a3-bdb6-4ae38f7917a8)
+![customfontlibrary_en](https://github.com/user-attachments/assets/03d25826-f7fe-481b-9219-7204e7425479)
 
 ### Custom monospaced font<a name="custommonofont"></a>
 Enable custom monospaced fonts
