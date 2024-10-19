@@ -17,7 +17,7 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 
  ***
 
-# Instructions for use V6.5<a name="guide"></a>
+# Instructions for use V6.6<a name="guide"></a>
 ## How to install the script
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
@@ -70,6 +70,8 @@ To preview the complete Font Rendering Settings screen, you can view the [usage 
 If you need to reset the font rewrite rules, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372) for instructions.
 
 ![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
+
+![fontRewriteZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b06d7940-a433-48a1-9c37-5f3950dbd9e2)
 
 #### Firefox Input Styling Fix
 If you are using the Firefox browser, due to its style compatibility issues, some `<INPUT>` tags on some sites will be exploded when using the font hotshift function. If you encounter this issue, please turn on the `<INPUT>` tag style correction function here. Since this data is stored in the browser's localStorage, clearing the browser cookies will invalidate the saved data.
