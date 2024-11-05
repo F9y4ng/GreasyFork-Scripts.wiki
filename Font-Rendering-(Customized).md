@@ -292,10 +292,11 @@ The HTML tags filled in here will not be rendered with font stroke or font shado
 > > @github.dev##.example,#abc,div:not(.test)
 > > @github.io###test:not([class*='test'])
 > > ```
-> > **Add custom fixed-width font root domain and element selector**
-> > * First, install the English monospaced font you want to use in your computer system;
-> > * Then fill in the English fixed-width font name in the rendering order you need;
+> > **Add custom monospaced font**
+> > * First, install the monospaced font you want to use in your computer system;
+> > * Then fill in the monospace font name in the rendering order you need;
 > > * Use single quotes to include font names, and separate font names with commas. For example: `'Source Code Pro','Mono','Monaco'` [[As shown in the picture](#custommonofont)]
+> > * Note: If you do not add any custom monospaced fonts, the program-defined collection of monospaced fonts is used by default. 
 >
 **Note:** If you need to use a custom fixed-width font, please be careful to delete the relevant key codes in the text field of "**Exclude rendered HTML tags**": `pre,pre *,code,code *`
 
