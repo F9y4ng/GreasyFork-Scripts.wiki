@@ -1,7 +1,11 @@
 # Introduction　[ [中文](字体渲染（自用脚本）) | English ] 　[ [Home](Home_EN) ]
 Enhance browser’s font rendering without installing MacType. This script offers a high-quality, customizable experience with default ‘Microsoft YaHei’ font. It provides advanced features like font rewriting, smoothing, scaling, stroking, shadowing, and filtering of special style elements. It supports global and personalized rendering, compatible with most mainstream browsers, script managers, and common userscripts & browser extensions. Configure parameters via the script manager icon or shortcuts.
 
-🧶**Useful Links:**
+### 📌 What needs attention：
+If you are using `Tampermonkey,Violentmonkey`, please pay attention to the following in order to make the user experience more effective:
+* [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
+
+### 🧶Useful Links:
 
 * [How to correctly set font rendering parameters for different monitors and browsers](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/160) (Chinese)
 * [How to download and use more Chinese and English fonts correctly](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64) (Chinese)
@@ -9,7 +13,6 @@ Enhance browser’s font rendering without installing MacType. This script offer
 * [Share some Chinese fonts in the font list for your own use](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/46) (Chinese)
 * [The settings for correcting individual website style errors are shared for your own use](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/42) (Chinese)
 * [The definition of "mono-width English font" and how to customize mono-width fonts](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/74) (Chinese)
-* [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 # Comparison of rendering effects
 ![Exmaple_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/9632354e-1c7a-4f10-a197-2e7337f0d5ca)
