@@ -3,7 +3,7 @@
 1. [**GreasyFork-Scripts@Github**](https://f9y4ng.github.io/GreasyFork-Scripts/)
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
 3. [**Scripts@GreasyFork**](https://greasyfork.org/users/17249)
-4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)
+4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)　　(This installation source has a different script name than the other sources, please install with caution.)
 
 ✨ If you like the scripts in this project, you can **Star** it.
 
