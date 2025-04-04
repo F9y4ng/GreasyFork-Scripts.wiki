@@ -3,17 +3,17 @@
 1. [**GreasyFork-Scripts@Github**](https://f9y4ng.github.io/GreasyFork-Scripts/)
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
 3. [**Scripts@GreasyFork**](https://greasyfork.org/users/17249)
-4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts) （脚本名称不同，请谨慎安装，以免造成冗余错误）
+4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)　　（该安装源的脚本名称与其他源不同，请谨慎安装，以免造成冗余错误。）
 
 ✨ 如果您喜欢本项目中的脚本，可以在右上角 **Star** 它。
 
    * 请先安装**用户脚本管理器**扩展（如：Tampermonkey、Violentmonkey、Greasemonkey等）然后再尝试**安装脚本**。
    * 建议您在**使用前/时认真阅读**所安装脚本的使用说明和介绍，在下面脚本列表中已给出**使用说明**的链接。
-   * 当您首次使用这些脚本时，请及时关注[脚本主页](https://f9y4ng.github.io/GreasyFork-Scripts/)中针对每个脚本的**注意事项**（它们很重要）。
-   * 本项目中的[Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues)和[Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/)中有其他用户提出的各种问题和解决方案，建议您**先搜索，再提问**。
+   * 当您首次使用这些脚本时，请及时关注 [脚本主页](https://f9y4ng.github.io/GreasyFork-Scripts/) 中针对每个脚本的**注意事项**。（它们很重要！）
+   * 本项目中的 [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 和 [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) 中有其他用户提出的各种问题和解决方案，建议您**先搜索，再提问**。
 
 ## 🚩 郑重声明
-某些非官方修改版的Blink内核浏览器，关闭 DirectWrite 功能，会造成大部分字体无法被程序识别，或出现非ASCII字符与Emoji图标无法被正确渲染的问题。重要提示：后续所有脚本更新不再对应用 disabled DirectWrite 的浏览器做代码兼容和问题解答，要使用该项目内的脚本，建议您使用主流浏览器。
+某些非官方修改版的 Blink 内核浏览器，关闭 DirectWrite 功能，会造成大部分字体无法被程序识别，或出现非 ASCII 字符与 Emoji 图标无法被正确渲染的问题。重要提示：后续所有脚本更新不再对应用 `disabled DirectWrite` 的浏览器做代码兼容和问题解答，要使用该项目内的脚本，建议您使用主流浏览器。
 
 # 脚本列表
 ### 字体渲染（自用脚本） `Font Rendering.user.js`
