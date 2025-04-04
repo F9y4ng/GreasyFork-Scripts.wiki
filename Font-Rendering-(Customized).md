@@ -4,7 +4,7 @@ Enhance browser’s font rendering without installing MacType. This script offer
 ### 📌 What needs attention：
 * [[New Feature Introduction] Pull predefined site rendering rules to automatically fix style errors in most popular sites.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/446) (Chinese)
 
-If you are using `Tampermonkey,Violentmonkey`, please pay attention to the following in order to make the user experience more effective:
+If you are using Tampermonkey/Violentmonkey, Please pay attention to the following content:
 * [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 ### 🧶Useful Links:
