@@ -3,7 +3,7 @@
 1. [**GreasyFork-Scripts@Github**](https://f9y4ng.github.io/GreasyFork-Scripts/)
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
 3. [**Scripts@GreasyFork**](https://greasyfork.org/users/17249)
-4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)（脚本名称不同，请谨慎安装，以免造成冗余错误）
+4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts) （脚本名称不同，请谨慎安装，以免造成冗余错误）
 
 ✨ 如果您喜欢本项目中的脚本，可以在右上角 **Star** 它。
 
