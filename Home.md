@@ -12,8 +12,8 @@
    * 当您首次使用这些脚本时，请及时关注 [脚本主页](https://f9y4ng.github.io/GreasyFork-Scripts/) 中针对每个脚本的**注意事项**。（它们很重要！）
    * 本项目中的 [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 和 [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) 中有其他用户提出的各种问题和解决方案，建议您**先搜索，再提问**。
 
-## 🚩 郑重声明
-某些非官方修改版的 Blink 内核浏览器，关闭 DirectWrite 功能，会造成大部分字体无法被程序识别，或出现非 ASCII 字符与 Emoji 图标无法被正确渲染的问题。重要提示：后续所有脚本更新不再对应用 `disabled DirectWrite` 的浏览器做代码兼容和问题解答，要使用该项目内的脚本，建议您使用主流浏览器。
+> [!CAUTION]
+> 某些非官方修改版的 Blink 内核浏览器，关闭 DirectWrite 功能，会造成大部分字体无法被程序识别，或出现非 ASCII 字符与 Emoji 图标无法被正确渲染的问题。重要提示：后续所有脚本更新不再对应用 `disabled DirectWrite` 的浏览器做代码兼容和问题解答，要使用该项目内的脚本，建议您使用主流浏览器。
 
 # 脚本列表
 ### 字体渲染（自用脚本） `Font Rendering.user.js`
