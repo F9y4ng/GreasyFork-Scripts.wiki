@@ -1,13 +1,13 @@
 # Introduction　[ [中文](优雅的搜索引擎助手) | English ] 　[ [Home](Home_EN) ]
 "Elegant search engine assistant" allows switching between engines; supports custom engines, keyword highlighting; offers redirect removal, ad blocking, keyword filtering, and auto-updates; compatible with Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Qwant, Ecosia, You, Startpage, Brave, Yahoo, Yep, Swisscows, searXNG and more.
 
-## Recent New Features
-* Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
-* Search result keyword blocking feature to remove spam and block content farms: [Usage and Rules #288](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288) 
-* Efficient ad filtering and redirection removal.
+> [!TIP]
+> * Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
+> * Search result keyword blocking feature to remove spam and block content farms: [Usage and Rules #288](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288) 
+> * Efficient ad filtering and redirection removal.
 
-## Precautions
-This script is compatible with mainstream browsers `(e.g. Edge, Chrome, Firefox, Opera, Safari)`, and mainstream script managers `(e.g. Tampermonkey, Violentmonkey, Greasymonkey)`.Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
+> [!NOTE]
+> This script is compatible with mainstream browsers `(e.g. Edge, Chrome, Firefox, Opera, Safari)`, and mainstream script managers `(e.g. Tampermonkey, Violentmonkey, Greasymonkey)`.Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
 
 ## Script menu
 ![menu_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a780ba8c-648e-4cad-aa7f-cff3d19f5155)
