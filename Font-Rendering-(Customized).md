@@ -1,11 +1,11 @@
 # Introduction　[ [中文](字体渲染（自用脚本）) | English ] 　[ [Home](Home_EN) ]
 Enhance browser’s font rendering without installing MacType. This script offers a high-quality, customizable experience with default ‘Microsoft YaHei’ font. It provides advanced features like font rewriting, smoothing, scaling, stroking, shadowing, and filtering of special style elements. It supports global and personalized rendering, compatible with most mainstream browsers, script managers, and common userscripts & browser extensions. Configure parameters via the script manager icon or shortcuts.
 
-### 📌 What needs attention：
-* [[New Feature Introduction] Pull predefined site rendering rules to automatically fix style errors in most popular sites.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/446) (Chinese)
+> [!TIP]
+> [New Feature Introduction] [Pull predefined site rendering rules to automatically fix style errors in most popular sites.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/446) (Chinese)
 
-If you are using Tampermonkey/Violentmonkey, Please pay attention to the following content:
-* [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
+> [!NOTE]
+> If you are using Tampermonkey/Violentmonkey, Please pay attention to [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 ### 🧶Useful Links:
 
