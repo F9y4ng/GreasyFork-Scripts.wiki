@@ -105,10 +105,14 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 
 ![yep](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8a3c0298-059e-4bcc-b834-5579ee5db154)
 
+* **Mojeek**
+
+![mojeek](https://github.com/user-attachments/assets/72d9e7ce-0db6-4e07-bdd6-d402634d2e52)
+
+<!--
 * **Swisscows**
-
 ![swisscows](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/7b14ebb4-7d16-4bd4-86a3-c44ef5819ba7)
-
+-->
 * **searXNG**
 
 ![searxng](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/4f5fd070-9e6b-40cf-b502-79945877e0d0)
