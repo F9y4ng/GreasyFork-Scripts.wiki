@@ -1,5 +1,5 @@
 # Introduction　[ [中文](优雅的搜索引擎助手) | English ] 　[ [Home](Home_EN) ]
-"Elegant search engine assistant" allows switching between engines; supports custom engines, keyword highlighting; offers redirect removal, ad blocking, keyword filtering, and auto-updates; compatible with Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Qwant, Ecosia, You, Startpage, Brave, Yahoo, Yep, Swisscows, searXNG and more.
+"Elegant search engine assistant" allows switching between engines; supports custom engines, keyword highlighting; offers redirect removal, ad blocking, keyword filtering, and auto-updates; compatible with Baidu, Google, Bing, Duckduckgo, Yandex, Sogou, Qwant, Ecosia, You, Startpage, Brave, Yahoo, Yep, Mojeek, searXNG and more.
 
 > [!TIP]
 > * Adaptive site dark mode, optimized button styles. (Bing sets appearance to use system defaults, Google manually refreshes to take effect)
