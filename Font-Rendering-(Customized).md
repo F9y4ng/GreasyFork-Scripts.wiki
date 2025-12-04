@@ -35,23 +35,23 @@ Script debugging log (press F12 on the browser to open the console interface to 
 ![console_en](https://github.com/user-attachments/assets/63570678-869a-4b99-a8f7-136eb0276a51)
 
 ## Script error feedback (picture)
-If a major exception or error occurs during the running of the script, the program will automatically activate the error feedback function.
+The program automatically activates the error feedback function if a major exception or error occurs during the running of the script.
 
 ![errorReport_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b6bec543-26e7-482d-80cb-490376cfd399)
 
 ## Adaptive scroll bar (picture)
-The adaptive scroll bar in the script setting interface will automatically appear when the browser cannot fully display the current page.
+The adaptive scrollbar in the script settings screen will automatically appear if the browser cannot display the current page in its entirety.
 
 ![scrollingbar_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/834f9a48-4b7b-487b-a792-7152f95c6a4b)
 
 ## Script menu (picture)
-In order to ensure the accuracy of local font detection, the script uses delayed loading to open the menu when manually opening the script menu. (i.e. triggered when all third-party fonts are loaded or within the timeout period)
+The script uses delayed loading to open the menu when opening the script menu manually in order to ensure the accuracy of local font detection. (i.e. all third-party fonts are triggered within the load completion or timeout duration)
 ### Extended script menu<a name="hotkey"></a>
 
 ![menus_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63397298-0562-4b7c-b46f-4ba0996ccf76)
 ![menus2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8bd75f7f-1a44-473e-ac13-0c5fdda45a1e)
 
-**The script menu item has a new keyboard shortcut (function key + letter) configuration item to operate the script menu.**
+**The Script menu item has a new configuration item for keyboard shortcuts (function keys + letters) to operate the script menu.**
 
 |Scripting Shortcuts|Windows|Linux/Unix|MacOS|
 |:-|:-:|:-:|:-:|
@@ -60,7 +60,7 @@ In order to ensure the accuracy of local font detection, the script uses delayed
 |Advanced Core Settings|`Alt+G`|`Alt+G`|`Option+G`|
 |Feedback to Author|`Alt+T`|`Alt+T`|`Option+T`|
 
-Prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
+To prevent multiple triggers, keyboard shortcuts have different time intervals required between each click, multiple quick triggers of shortcuts will be ignored.
 
 ### Advanced Core Settings
 ![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d975c5fb-8b6c-42fb-91da-db0f017c4d35)
@@ -72,14 +72,14 @@ To preview the complete Font Rendering Settings screen, you can view the [usage 
 ![settingUI_en](https://github.com/user-attachments/assets/ac1b9397-68c7-4517-a2e1-5dd3b7eb8068)
 
 ### Customized font rewrite data
-If you need to reset the font rewrite rules, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussion-5692372) for instructions.
+If you need to reset the font rewrite rules, please visit here for instructions.
 
 ![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
 
 ![fontRewriteZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b06d7940-a433-48a1-9c37-5f3950dbd9e2)
 
 #### Firefox Input Styling Fix
-If you are using the Firefox browser, due to its style compatibility issues, some `<INPUT>` tags on some sites will be exploded when using the font hotshift function. If you encounter this issue, please turn on the `<INPUT>` tag style correction function here. Since this data is stored in the browser's localStorage, clearing the browser cookies will invalidate the saved data.
+If you are using Firefox, a styling compatibility issue may cause some `<INPUT>` tags to burst on some sites when using the font hot swap feature. If you are experiencing this problem, please enable `<INPUT>` tag style fixing here. Since this data is stored in the browser's localStorage, clearing the browser's cookies will erase the stored data.
 
 ![fontRewriteZone_en](https://github.com/user-attachments/assets/7f579e8b-5202-4987-accb-22b8f7d592e1)
 
@@ -91,17 +91,17 @@ If you need to reset the corrected data rules for site scaling, please visit [he
 ![fontScaleSetZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/58255037-13ea-47fb-aded-fdbd876aa004)
 
 ### Fix Bold
-Fixed the rendering error of the stroke attached to the bold style in Blink browser of Ver 96.0 or above. ON by default, please disable it if lagging problem occurs.
+Fixed a rendering bug in Blink browser of Ver 96.0 or above when attaching strokes to bold styles. Enabled by default, please disable it if lagging problem occurs.
 #### Add Shadow Fix
 ![fixshadow_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/601fbdf6-78a3-4778-8906-135c18282a13)
 
-Fixed rendering issues in Blink browser version Ver 123.0 and above (default parameters) that adds shadow effects to bold styles. This rendering problem will cause rendering abnormalities of varying severity depending on the custom font. Please determine whether to enable this option based on the actual display effect of your local monitor. This option is OFF by default (turn off with the bold correction). If the style is abnormal, please turn it off separately.
+Fixed a bug in the rendering of the shadow effect attached to bold styles in Blink browser (default parameter) in Ver 123.0 or above. This rendering problem will be different depending on the customized fonts, so please decide whether to turn on this function according to the actual display effect of your local monitor. This option is turned off by default (along with Bold Fix), but please turn it off individually if there are style anomalies.
 
 #### Lazyload
 ![lazyload](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e996cddc-6843-4cd5-be4f-cf0c4ccc2222)
 
 - This feature is turned off by default and only needs to be turned on if there is an anomaly in the site's processing style or if there is a program conflict.
-- **Note**: For daily use, if there is no abnormal situation, please do not turn on lazy loading, which may cause page rendering blocking or delayed rendering in some sites.
+- **Note**: For daily use, please do not turn on delayed loading without abnormal conditions, which may cause page rendering blocking or delayed rendering in some sites.
 
 ### Settings screen (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
@@ -114,13 +114,13 @@ Fixed rendering issues in Blink browser version Ver 123.0 and above (default par
 
 ### Built-in font library
 * If you need to add a new custom font, use the [Custom Font Add Function](#customfont) to add the font into the font table.
-* The script's fonts are detected by English font names, supplemented by Chinese font names, but both English and Chinese font names must be provided.
-* The Postscript Name is optional in the font list, but it is recommended that you provide the Postscript Name of the font if possible.
+* The detection of fonts in the script is based on English font names, supplemented by Chinese font names, but both English and Chinese font names must be provided.
+* It is optional to provide Postscript Names in the font table, but it is recommended that you provide `Postscript Names` for fonts whenever possible.
 
 ![insertFonts](https://user-images.githubusercontent.com/15855068/218497515-199dec10-176d-4352-858a-361ed97184af.png)
 
 ### Custom font selection<a name="setfont"></a>
-By judging whether the fonts listed in the established font table have been installed in your system, if they are installed, they will be displayed in the list. The font table is as shown below:
+By determining whether the fonts listed in the established font table have been installed on your system, and showing them in the list if they have been installed, the font table is shown below:
 
 ![fontSelect_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c61aa221-b027-442e-9887-c8f536c59a1e)
 
@@ -143,7 +143,7 @@ Enable custom monospaced fonts
 
 ![customMonospacedFont_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63b831e5-48d6-4e3f-a0e6-5ba4dbb06a66)
 
-You can use this function to add a custom monospaced font to set the monospaced font you need. Please read carefully [<b style="color:blue">[9.1 Adding a custom monospaced font]</b>](#custommono).
+You can set your desired isometric fonts with this function of the Custom Isometric Font Adding Tool, please read the instructions in [9.1 Adding Custom Isometric Fonts](#custommono) carefully.
 
 ![customMonospacedFontZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cf7fc1e2-5d6b-462d-8fbe-89a1fb5f530e)
 
@@ -162,7 +162,7 @@ You can use this function to add a custom monospaced font to set the monospaced 
 
 ![saveData_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/2bc06d41-86f0-4424-af68-57f7e43959b0)
 
-Management of personalized data that can be set up for independent websites
+Management of personalized data for independent websites can be set up.
 
 ![curSavadate_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a2665953-f641-4733-abfc-71bba011843a)
 
@@ -178,7 +178,7 @@ Management of website personalized data list<a name="alldate"></a> [[Function in
 ![include_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/002d597d-8783-4b54-8464-8e2abf20a845)
 
 ### Customize sites that disable font rendering
-The following is an example of resuming rendering under pan-domain name rules and editing the exclusion list [[Instructions](#panDomain)]
+The following is an example of resuming rendering under the pan-domain rule, and editing the exclusion list. [[Instructions](#panDomain)]
 
 ![includePan_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/3cd6e591-3b1c-46de-a405-1eba9b79b5f9)
 ![manageExclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/f0b78721-69c1-469f-bc6b-86de3dad88c6)
@@ -186,68 +186,72 @@ The following is an example of resuming rendering under pan-domain name rules an
  ***
 
 ## Description of font rendering settings<a name="configText"></a>
-As shown in [Script Settings Interface](#config): ```When reading the introduction, you can open the "Font Rendering Settings" interface in the script menu, which will give you a better experience than reading the instructions! ```
+As shown in [Script Settings Interface](#config): ```When reading the introduction you can open the "Font Rendering Settings" screen in the script menu for a better experience than reading the description! ```
 
 ### 1. Personalized font selection<a name="setfontText"></a>
-Choose the font you want to appear on all web pages. The Chinese fonts listed in the list are already installed on your computer and are in the code font table. You must install the fonts first and then configure and use them. [[As shown in the picture](#setfont)]
-* Use the default Microsoft Yahei font for the first time. If you do not reselect the font later, it will automatically use the last correctly saved font.
-* Enter keywords in the input box to search for fonts in the font table. Chinese and English font names are supported.
-* The selection of fonts should be as concise as possible. Even if multiple fonts are selected, the first font will be rendered first, so it is better to select only one favorite than multiple selections.
-* If the font rewriting function is turned off, the font replacement function will also be automatically disabled, and the web font will use the "website default" font setting.
-* <b style="color:darkred">Whenever a new font is installed on your computer, you need to rebuild the font list cache in the advanced feature settings for the new font to take effect immediately. </b>
+Select the fonts you want to display on all web pages. The fonts listed in the list are the Chinese fonts that have been installed on your computer and are in the code font list. If you want to use fonts such as Apple Square, Siyuan, Hongmeng, etc., you must install the fonts first and then configure them for use. [[As shown in the picture](#setfont)]
+* The default Microsoft Black font will be used for the first time, after that the last correctly saved font will be used automatically if you don't re-select the font.
+* Input box enter keywords to search fonts in font list, support Chinese and English font names.
+* The choice of fonts is as streamlined as possible, and even if you choose more than one font, the first one will be rendered first, so it's better to choose more than one than just the one you like best.
+* If font rewriting is disabled, font substitution will also be automatically disabled and the web page fonts will use the "site default" font settings.
+* **Whenever a new font is installed on your computer, you will need to rebuild the font cache in Advanced Feature Settings for the new font to take effect immediately.**
 
 > #### Adding custom fonts<a name="custom"></a>
 > Add your own new fonts to the custom font library.
 >
 > * How to enable the adding function of custom fonts? [Click here to view](#customfont)
 > * Add the format as `{ "ch":"Chinese Fontname 1", "en":"EN Fontname 1", "ps":"PostScript Name" }`
-> * One set of font data per line, <b style="color:red">Note that all parameters need to be enclosed in half-width double quotes (")</b>;
-> * Chinese font names support Chinese, Japanese, Korean, English, as well as numbers, half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
-> * English font names support English, numbers and half-width minus signs (-), half-width underscores (_), half-width spaces ( ), and @;
+> * One set of font data per line, **note that all parameters need to be included in half-angle double quotes (")**;
+> * Chinese font names support Chinese, Japanese, Korean, and English, as well as numbers, half-width minus (-), half-width underscore (_), half-width space ( ), and @;
+> * English font names support English, numbers and half-width minus signs (-), half-width underscores (_), half-width spaces ( ), @;
 > * @ can only appear before the font name, indicating vertical typesetting of text;
-> * if no Chinese font name, please use English or another language font name instead;
-> * "ps:" is the PostScript name of the font, which is optional. To make the new font take effect globally, please provide the correct PostScript name.
-> * [How to download and use more Chinese and English fonts correctly? ](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64)
-> * Clear all data and save to initialize the custom font list;
-> * If there is a format error in the added font format, it will be automatically filtered out by the program;
-> *Added duplicate fonts will be automatically ignored when merging font tables;
-> * <b style="color:teal">The saving operation of custom fonts will automatically trigger the reconstruction of the global cache of the font list, no additional operations are required;</b>
-> * <b style="color:indigo">It is not recommended to add too many custom fonts to avoid affecting page response due to too long font detection time;</b>
+> * "ps:" is the PostScript name of the font, it is optional to fill in, in order to make the new font effective globally, please provide the correct PostScript name;
+> * If the Chinese font name is not available, the English or other language font name may be used instead;
+> * If the English font name is not available, the full pinyin spelling or other English forms can be used instead, but the global uniqueness of the English font name should be ensured;
+> * [How to download and use more Chinese and English fonts correctly?](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/64) (Chinese)
+> * Initialize the custom font list by clearing all data and saving;
+> * Added font formats with formatting errors will be automatically filtered out by the program;
+> * Added duplicate fonts will be automatically ignored when the font table is merged;
+> * The save operation of a custom font automatically triggers a rebuild of the font list's global cache without additional action;
+> * It is not recommended to add too many custom fonts to avoid affecting the page response due to long font detection time.
 
 ***
 
 ### 2. Font rewriting
-By rewriting other fonts on the page to the font of your choice and re-rendering, turning [ON] on will change all web fonts and replace some commonly used fonts with the font of your choice.
-> Note: Turning off font rewriting will automatically disable the selection of personalized fonts. (i.e. use the website’s default font settings)
+By rewriting the rest of the page fonts to the fonts of your choice and re-rendering them, turn on [ON] to make all the page fonts change and replace some of the most popular fonts with the fonts of your choice.
+> Note: Turning off font rewriting will automatically disable the selection of personalized fonts. (i.e.: use the site's default font settings)
 
 ***
 
 ### 3. Font smoothing
-The font smoothing option controls the edge smoothness of fonts on the page. Turning [ON] on will make the fonts more natural and rounded. Turning off the [OFF] state will make the edges of the fonts sharper, and the fonts under Win10 will be blurred due to system rendering problems.
+The Font Smoothing option controls the smoothness of the edges of the fonts on the page, turning it [ON] will make the fonts more naturally rounded. Turning [OFF] will make the edges of the fonts sharper, and in Win10 the fonts will be fuzzy due to system rendering issues.
 
 ***
 
 ### 4. Font scaling (experimental)
-Font scaling controls the proportional scaling of page fonts to solve the problem that some fonts are normally displayed too small. Attention users of Firefox browser: Due to the GECKO kernel's limitation of script scaling, it will cause many irreparable problems. It is recommended to use this function with caution.
+Font scaling, control the page font is proportional scaling, in order to solve the normal display of some fonts is too small.Firefox browser users note: due to the GECKO kernel limitations of script scaling will cause a lot of non-repairable problems, it is recommended to use this feature with caution.
 
-**Fix VPU**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
-> Note: The range of font scaling is 0.800~1.500. Setting it to 1.000 means turning off font scaling.
+**Viewport Fix**: If you find that some sites are styled incorrectly in general (checking the console console at this point will show you that an error is being reported), try turning this feature off.
+
+> Note: The range of font scaling is 0.800~2.500, and setting it to 1.000 means turn off font scaling.
 
 ***
 
 ### 5. Font stroke
 Font stroke allows the font to achieve the effect of an external stroke. The font will be displayed with a larger font weight. The font stroke color is taken from the original font color itself. Different monitors require you to manually adjust the parameters that suit you.
 
-**Fix Bold**: If you find that some sites experience page freezes, freezes, or high CPU usage, please try turning off this feature.
-> Note: The range of font stroke is 0.000~1.000. Setting it to 0 means turning off font stroke.
+**Bold Fix**: If you notice page lag, lockups, or high CPU usage on some sites, try disabling this feature.
+
+> Note: The range of the font stroke is 0.000~1.000, and setting it to 0 means that the font stroke is turned off.
 
 ***
 
 ### 6. Font shadow
-Shadows make the fonts on the page appear clearer, and the new version has fixed the problem of blurry fonts caused by multiple shadows. Adjust the shadow size yourself according to your needs
+Font Shadows make the font display on the page clearer, and the new version has fixed the problem of blurred fonts caused by multiple shadows. Adjust the shadow size according to your needs.
 
-**Canvas (experimental)**: It's a function switch for font rendering of Canvas, if you find the text in Canvas is garbled, please uncheck this option and save it as website data.
-> Note: The range of font shadow is 0.00~4.00. Setting it to 0 means turning off font shadow.
+**Render Canvas (experimental)**: it is a function switch for font rendering in Canvas elements, if you find that the text in Canvas canvas is garbled, uncheck this option and save it as site-exclusive data.
+
+> Note: The range of the font shadow is 0.00 to 4.00, and a setting of 0 means that the font shadow is turned off.
 
 ***
 
@@ -267,18 +271,18 @@ The font shadow color generally uses light gray or dark gray as the base color, 
 ***
 
 ### 8. Rendered Elements
-What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. Read-only by default, double-click the text field to unlock editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
+What is filled in here are the page elements that need to be rendered, which by default are the page elements that need to be rendered after excluding the special CSS styles commonly used on most websites. The default is read-only, double-click the text field to unlock the editor. If you need to add new styles, please continue to add after the code, fill in the format shown below, follow the CSS syntax:
 
 * `:not(.fa)` _Note: .fa is the class value of the tag in the web page code. _
 * `:not([class*="fa"])` _Note: The web page code contains the class value of the fa character. _
 * Exclude the appended `:not(style selector)` for rendering, and add the appended `, new style selector` that needs to be rendered. Please learn more CSS syntax knowledge by yourself.
 
-> Note: This area is an important parameter. If you are not familiar with CSS, please do not modify the code easily to avoid rendering failure. If it fails, please initialize the data through the **reset button**.
+> Note: This area is an important parameter, if you are not familiar with CSS, please do not easily modify the code in it to avoid rendering failure. If it fails please initialize the data by **reset button**.
 
 ***
 
 ### 9. Exclude HTML Labels
-The HTML tags filled in here will not be rendered with font stroke or font shadow effects. If you need to continue adding tags to be excluded, please use half-width commas (,) to separate them. The format is as follows, following CSS syntax.
+The HTML tags filled in here will not be rendered with font stroke and font shadow effects. If you want to continue to add tags to be excluded, please use a half-colon comma (,) to separate the tags, fill in the format as shown below, follow the CSS syntax.
 
 * To filter the HTML tags containing nav in all styles of the page, the code is ```[class*="nav"]```
 * To filter the DIV tag with the page ID here, the code is ```div[id="here"]```
