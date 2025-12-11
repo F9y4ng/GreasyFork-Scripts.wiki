@@ -3,7 +3,10 @@
 1. [**GreasyFork-Scripts@Github**](https://f9y4ng.github.io/GreasyFork-Scripts/)
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
 3. [**Scripts@GreasyFork**](https://greasyfork.org/users/17249)
-4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)　　(This installation source has a different script name than the other sources, please install with caution.)
+4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)
+（WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!）
+4. [**Scripts@Scriptcat**](https://scriptcat.org/en/users/191525)
+（This installation source is dedicated to Scriptcat script manager, other script managers should be installed from other sources.）
 
 ✨ If you like the scripts in this project, you can **Star** it.
 
