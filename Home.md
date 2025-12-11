@@ -4,6 +4,7 @@
 2. [**Gist@Github**](https://gist.github.com/F9y4ng)
 3. [**Scripts@GreasyFork**](https://greasyfork.org/users/17249)
 4. [**Scripts@OpenUserJS**](https://openuserjs.org/users/f9y4ng/scripts)　　（该安装源的脚本名称与其他源不同，请谨慎安装，以免造成冗余错误。）
+4. [**Scripts@Scriptcat**](https://scriptcat.org/zh-CN/users/191525)　　（该安装源为 **Scriptcat** 脚本管理器的专用安装源，其他脚本管理器请通过其他源安装。）
 
 ✨ 如果您喜欢本项目中的脚本，可以在右上角 **Star** 它。
 
