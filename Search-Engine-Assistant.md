@@ -6,8 +6,14 @@
 > * Search result keyword blocking feature to remove spam and block content farms: [Usage and Rules #288](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288) 
 > * Efficient ad filtering and redirection removal.
 
-> [!NOTE]
-> This script is compatible with mainstream browsers `(e.g. Edge, Chrome, Firefox, Opera, Safari)`, and mainstream script managers `(e.g. Tampermonkey, Violentmonkey, Greasymonkey)`.Due to the limited energy, it is only compatible with the **stable version** of the above mainstream browsers and script managers and bugs are corrected (if there is a special need for other browsers, script managers, or other beta versions, please consider other similar scripts), thank you for your cooperation.
+## How to install the script
+1. [Github Gist](https://gist.github.com/de5e9c498eeb8acb38a42c65e9c077b3.git)
+2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
+3. [Script@GreasyFork](https://greasyfork.org/scripts/12909)
+4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Google_baidu_Switcher_(ALL_in_One))
+（WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!）
+5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4864)
+（This installation source is dedicated to Scriptcat script manager, other script managers should be installed from other sources.）
 
 ## Script menu
 ![menu_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a780ba8c-648e-4cad-aa7f-cff3d19f5155)
