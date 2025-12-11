@@ -3,12 +3,10 @@ Enhance browser’s font rendering without installing MacType. This script offer
 
 > [!TIP]
 > [New Feature Description] Predefined rendering data allows you to automatically set specified rendering parameters in most commonly used sites.
->
 > [Pull predefined site rendering rules to automatically fix style errors in most popular sites.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/446) (Chinese)
 
 > [!NOTE]
 > If you are using the Tampermonkey/Violentmonkey/Scriptcat script manager, you can set the timing of script loading to be elevated.
->
 > Please pay attention to [Solution for secondary rendering caused by delayed script loading](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 ### 🧶Useful Links:
@@ -26,7 +24,7 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 
  ***
 
-# Instructions for use V6.6<a name="guide"></a>
+# Instructions for use V7.0<a name="guide"></a>
 ## How to install the script
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
