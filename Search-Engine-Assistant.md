@@ -11,7 +11,6 @@
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
 3. [Script@GreasyFork](https://greasyfork.org/scripts/12909)
 4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Google_baidu_Switcher_(ALL_in_One))
-（WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!）
 5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4864)
 （This installation source is dedicated to Scriptcat script manager, other script managers should be installed from other sources.）
 
