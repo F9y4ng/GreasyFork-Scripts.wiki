@@ -29,10 +29,8 @@ The renderings are for reference only, the image size is 500KB, please wait pati
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 3. [Script@GreasyFork](https://greasyfork.org/scripts/416688)
-4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized))
-（WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!）
-5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4863)
-（This installation source is dedicated to Scriptcat script manager, other script managers should be installed from other sources.）
+4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) (WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!)
+5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4863) (This installation source is dedicated to Scriptcat Script Manager, for non-Scriptcat Script Manager, please install from other sources.)
 
 ## Script logging (picture)
 Script debugging log (press F12 on the browser to open the console interface to see the following information)
