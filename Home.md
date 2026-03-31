@@ -10,7 +10,7 @@
 4. [**Scripts@Scriptcat**](https://scriptcat.org/zh-CN/users/191525) (注：Scriptcat 链接为专用源，其他管理器请通过通用源安装。)
 
 ### 💡 核心使用指南
-* **前置条件**：在安装脚本前，请确保您的浏览器已安装用户脚本管理器扩展（如：Tampermonkey、Violentmonkey、Userscripts 等）。
+* **前置条件**：在安装脚本前，请确保您的浏览器已安装脚本管理器扩展（如：Tampermonkey、Violentmonkey、Userscripts 等）。
 * **认真阅读**：强烈建议在使用脚本前，仔细阅读下方列表中对应的使用说明与功能介绍。
 * **注意事项**：初次使用时，请务必关注各[脚本主页](https://f9y4ng.github.io/GreasyFork-Scripts/)中的注意事项，这些信息对于脚本的稳定运行至关重要。
 * **问题反馈**：若遇到使用问题，建议先在项目的 [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) 或 [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/) 板块中搜索已有的解决方案。如果问题依旧，欢迎提交反馈。
