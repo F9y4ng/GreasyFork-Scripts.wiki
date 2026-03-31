@@ -1,12 +1,18 @@
 # Introduction　[ [中文](字体渲染（自用脚本）) | English ] 　[ [Home](Home_EN) ]
-Enhance browser’s font rendering without installing MacType. This script offers a high-quality, customizable experience with default ‘Microsoft YaHei’ font. It provides advanced features like font rewriting, smoothing, scaling, stroking, shadowing, and filtering of special style elements. It supports global and personalized rendering, compatible with most mainstream browsers, script managers, and common userscripts & browser extensions. Configure parameters via the script manager icon or shortcuts.
+Elevate your web font rendering without MacType. This script provides deep optimization for browser font rendering, giving web text a premium, high-definition look. While "Microsoft YaHei" is the default, the script is fully customizable to suit your aesthetic preferences.
+
+Designed specifically for modern browsers, this tool offers a comprehensive suite of features: Font Rewriting, Smoothing (Anti-aliasing), Scaling, Text Stroke, Shadow Effects, Element Filtering, and Custom Monospace Fonts. It supports both Global Rendering and Per-Site Configuration. You can quickly access the settings via the script manager icon or dedicated hotkeys.
+
+The script is highly compatible with major browsers (Chrome, Edge, Firefox) and popular script managers like Tampermonkey, Violentmonkey, and Greasemonkey.
 
 > [!TIP]
-> [New feature] Predefined rendering data automatically sets specified rendering parameters in most commonly used sites.
+> Most major websites are automatically optimized with "Best Practice" parameters, fixing common layout and font issues out of the box.
+> 
 > [Pulls predefined site rendering rules to automatically fix styling errors in most popular sites.](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/446) (Chinese)
 
 > [!NOTE]
-> If you use the Tampermonkey/Violentmonkey/Scriptcat script manager, you can set the timing to boost script loading.
+> If you are using Tampermonkey, Violentmonkey, or Scriptcat, we recommend enabling the "Accelerate Script Loading" (or similar "Inject at document-start") option to prevent the "Flash of Unstyled Text" (FOUT) during page loads.
+> 
 > Attention: [Solution to the problem of secondary rendering of the page caused by delayed loading of scripts](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/368) (Chinese)
 
 ### 🧶Useful Links:
@@ -48,7 +54,7 @@ The adaptive scroll bar in the script setting interface will automatically appea
 ![scrollingbar_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/834f9a48-4b7b-487b-a792-7152f95c6a4b)
 
 ## Script menu (picture)
-In order to ensure the accuracy of local font detection, the script uses delayed loading to open the menu when manually opening the script menu. (i.e. triggered when all third-party fonts are loaded or within the timeout period)
+To ensure accurate local font detection, the menu uses a delayed loading mechanism (triggered after fonts are loaded or a timeout occurs).
 ### Extended script menu<a name="hotkey"></a>
 
 ![menus_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63397298-0562-4b7c-b46f-4ba0996ccf76)
@@ -63,7 +69,7 @@ In order to ensure the accuracy of local font detection, the script uses delayed
 |Advanced Core Settings|`Alt+G`|`Alt+G`|`Option+G`|
 |Feedback to Author|`Alt+T`|`Alt+T`|`Option+T`|
 
-To prevent multiple triggers, keyboard shortcuts have different time intervals between each click, and multiple quick triggers of shortcuts will be ignored.
+Note: A short cooldown exists between hotkey presses to prevent accidental triggers.
 
 ### Advanced Core Settings
 ![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d975c5fb-8b6c-42fb-91da-db0f017c4d35)
@@ -192,7 +198,7 @@ The following is an example of resuming rendering under pan-domain name rules an
 As shown in the [Script Settings Interface](#config): when reading the introduction, you can open the "Font Rendering Settings" interface in the script menu, which will give you a better experience than reading the instructions!
 
 ### 1. Personalized font selection<a name="setfontText"></a>
-Choose the font you want to appear on all web pages. The list lists the Chinese fonts that have been installed on your computer and are in the code font table. If you want to use fonts such as Pingfang, Siyuan, Hongmeng, etc., you must first install the fonts and then configure and use them. [[As shown in the picture](#setfont)]
+Select your preferred primary font for the web. The list only displays fonts installed on your system that exist in the script's predefined table. If you want to use fonts such as Pingfang, Siyuan, Hongmeng, etc., you must first install the fonts and then configure and use them. [[As shown in the picture](#setfont)]
 * The Microsoft Yahei font is used by default for the first time. If the font is not reselected later, the font that was saved correctly last time will be automatically used.
 * Enter keywords in the input box to search for fonts in the font table. Chinese and English font names are supported.
 * The selection of fonts should be as concise as possible. Even if you select multiple fonts, the first font will be rendered first, so it is better to select only one favorite than multiple selections.
@@ -226,40 +232,40 @@ By rewriting other fonts on the page to the font of your choice and re-rendering
 
 ***
 
-### 3. Font smoothing
-The font smoothing option controls the edge smoothness of fonts on the page. Turning [ON] on will make the fonts more natural and rounded. Turning off the [OFF] state will make the edges of the fonts sharper, and the fonts under Win10 will be blurred due to system rendering problems.
+### 3. Font Smoothing (Anti-aliasing)
+The font smoothing option controls the edge smoothness of fonts on the page. 
+* ON: Softens edges for a more natural, "Mac-like" look.
+* OFF: Sharper edges. (Note: On Windows 10, turning this off may cause fonts to appear slightly "blurry" or thin depending on the display).
 
 ***
 
 ### 4. Font scaling (experimental)
-Font scaling controls the proportional scaling of page fonts to solve the problem that some fonts are normally displayed too small. Attention for users of Firefox browser: Due to the limitation of script scaling in GECKO kernel <126, it will cause many irreparable problems. It is recommended to use this function with caution.
+Font scaling controls the proportional scaling of page fonts to solve the problem that some fonts are normally displayed too small. 
+* The range of font scaling is 0.800~2.500, and setting it to 1.000 means turn off font scaling.
+* **Viewport Fix**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
+* Attention: Due to the limitation of script scaling in GECKO kernel <126, it will cause many irreparable problems. It is recommended to use this function with caution.
 
-**Viewport Fix**: If you find that some sites have overall style errors (at this time, you will find an error when you check the console), please try to turn off this feature.
-
-> Note: The range of font scaling is 0.800~2.500, and setting it to 1.000 means turn off font scaling.
 
 ***
 
 ### 5. Font stroke
 The font stroke makes the font achieve the effect of external stroke, and the font will be displayed with greater word weight. The font stroke color is taken from the original font color itself. Different monitors require you to manually adjust to suit your parameters.
-
-**Bold Fix**: If you notice page lag, lockups, or high CPU usage on some sites, try disabling this feature.
-
-> Note: The range of the font stroke is 0.000~1.000, and setting it to 0 means that the font stroke is turned off.
+* The range of the font stroke is 0.000~1.000, and setting it to 0 means that the font stroke is turned off.
+* **Bold Fix**: If you notice page lag, lockups, or high CPU usage on some sites, try disabling this feature.
 
 ***
 
 ### 6. Font shadow
 Font shadows make the fonts on the page appear clearer, and the new version has fixed the problem of blurry fonts caused by multiple shadows. Adjust the shadow size yourself according to your needs.
-
-**Render Canvas (experimental)**: It is a function switch for font rendering in the Canvas element. If you find that the text of the Canvas canvas is garbled, please uncheck this option and save it as site-exclusive data.
-
-> Note: The range of the font shadow is 0.00 to 4.00, and a setting of 0 means that the font shadow is turned off.
+* The range of the font shadow is 0.00 to 4.00, and a setting of 0 means that the font shadow is turned off.
+* **Render Canvas (experimental)**: It is a function switch for font rendering in the Canvas element. If you find that the text of the Canvas canvas is garbled, please uncheck this option and save it as site-exclusive data.
 
 ***
 
 ### 7. Font shadow color
-The font shadow color generally uses light gray or dark gray as the base color, which will make the fonts on the web page appear more clearly. The input box supports the following color formats. After you input, the program automatically converts it to HEXA format for display, but the color value remains consistent with what you filled in.
+The font shadow color generally uses light gray or dark gray as the base color, which will make the fonts on the web page appear more clearly. 
+
+The input box supports the following color formats. After you input, the program automatically converts it to HEXA format for display, but the color value remains consistent with what you filled in.
 
 **Supported formats for font shadow color** (no matter what format, the color syntax is strictly followed. If you enter an error, the shadow color will automatically revert to the color that was just displayed correctly.)
 
@@ -274,7 +280,9 @@ The font shadow color generally uses light gray or dark gray as the base color, 
 ***
 
 ### 8. Rendered Elements
-What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. The default is read-only, double-clicking the text field unlocks editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
+What is filled in here is the web page elements that need to be rendered. The default is the page elements that need to be rendered after excluding the special CSS styles commonly used by most websites. 
+
+The default is read-only, double-clicking the text field unlocks editing. If you need to add a new style, please continue to add it after the code. The filling format is as follows, following CSS syntax:
 
 * `:not(.fa)` _Note: .fa is the class value of the tag in the web page code. _
 * `:not([class*="fa"])` _Note: The web page code contains the class value of the fa character. _
@@ -286,7 +294,6 @@ What is filled in here is the web page elements that need to be rendered. The de
 
 ### 9. Exclude HTML Labels
 The HTML tags filled in here will not be rendered with font stroke or font shadow effects. If you need to continue adding tags to be excluded, please use half-width commas (,) to separate them. The format is as follows, following CSS syntax.
-
 * The code to filter HTML tags containing nav in all styles of the page is ```[class*="nav"]```
 * The code to filter the DIV tags with page ID here is ```div[id="here"]```
 
@@ -315,23 +322,28 @@ The HTML tags filled in here will not be rendered with font stroke or font shado
 ***
 
 ### 10. Reset button
-<a name="resetconfigText">**Reset button**</a> Reset button will restore all parameters in the script settings to the initial state of the program. This operation needs to be saved manually. Generally, resetting parameters is only performed when you configure parameters incorrectly and the result is irreversible. **Restore Button** is to restore the currently configured data to the last correctly saved parameter value. This operation will automatically restore the preview. [[As shown in the picture](#resetconfig)]
-> Note: To manage personalized website settings, please follow the text prompts in the save button.
+<a name="resetconfigText">**Reset button**</a> Reset button will restore all parameters in the script settings to the initial state of the program. This operation needs to be saved manually. 
+* Generally, resetting parameters is only performed when you configure parameters incorrectly and the result is irreversible. 
+
+<a name="resetconfigText">**Restore Button**</a> is to restore the currently configured data to the last correctly saved parameter value. This operation will automatically restore the preview. [[As shown in the picture](#resetconfig)]
 
 ***
 
 ### 11.Backup button
-<a name="backupconfigText">**Backup button**</a> is used to back up local configuration data, enabling cross-browser and cross-device data sharing. The format of the exported backup file is ```backup.*.sqlitedb```, where * = the date and time of the backup and the browser name. The backup is exported and the backup file is automatically downloaded. When you need to restore, first click 🔎```[Click here to load *.sqlitedb backup file]``` to load the local backup file, and then click the restore button to perform the restore operation. [[As shown in the picture](#backupconfig)]
-> Note: The backup function is enabled by default. If you do not need this function, you can turn it off through advanced function settings.
+<a name="backupconfigText">**Backup button**</a> is used to back up local configuration data, enabling cross-browser and cross-device data sharing. 
+* The format of the exported backup file is ```backup.*.sqlitedb```, where * = the date and time of the backup and the browser name. The backup is exported and the backup file is automatically downloaded. 
+* When you need to restore, first click 🔎```[Click here to load *.sqlitedb backup file]``` to load the local backup file, and then click the restore button to perform the restore operation. [[As shown in the picture](#backupconfig)]
+* Note: The backup function is enabled by default. If you do not need this function, you can turn it off through advanced function settings.
 
 ***
 
-### 12. Save button
-<a name="saveText">**Save button**</a> is used to save configuration data. The new version's save function is divided into global data saving (global default) and data saving of the current website (personalized). Personalized settings take precedence over global settings for rendering, and the management of personalized data for the current website can be directly deleted or overwritten and saved. [```[All data list]```](#alldate) is a list of all your personalized website data, which is used to delete website personalized data that you no longer need. [[As shown in the picture](#save)]
-> Note: The maximum value for the total amount of personalized data is 100, too much personalized data will affect the efficiency of script execution, which in turn will affect the normal access to the web page. If your computer performance is strong, you can modify the maximum value through the advanced function settings.
+### 12. Preview button & Save button
+<a name="previewText">**Preview button**</a> used to preview the rendering effect before saving the data, you can adjust the parameters at any time until you are satisfied and then save it, you can preview the rendering effect in real time without refreshing the page in this process. This function is turned off by default, you need to turn it on in the advanced function settings. [[As shown in the picture](#save)]
 
-> #### preview button
-> <a name="previewText">**Preview button**</a> used to preview the rendering effect before saving the data, you can adjust the parameters at any time until you are satisfied and then save it, you can preview the rendering effect in real time without refreshing the page in this process. This function is turned off by default, you need to turn it on in the advanced function settings. [[As shown in the picture](#save)]
+<a name="saveText">**Save button**</a> is used to save configuration data. The new version's save function is divided into global data saving (global default) and data saving of the current website (personalized). 
+* Personalized settings take precedence over global settings for rendering, and the management of personalized data for the current website can be directly deleted or overwritten and saved. 
+* [```[All data list]```](#alldate) is a list of all your personalized website data, which is used to delete website personalized data that you no longer need. [[As shown in the picture](#save)]
+* Note: The maximum value for the total amount of personalized data is 100, too much personalized data will affect the efficiency of script execution, which in turn will affect the normal access to the web page. If your computer performance is strong, you can modify the maximum value through the advanced function settings.
 
 ***
 
@@ -341,8 +353,9 @@ The prompts for the corresponding operation are displayed by clicking the mouse.
 ***
 
 ### 14. Customize settings for excluded sites<a name="panDomain"></a>
-Customized excluded sites support the correct domain name format and pan-domain name format. The following mainly introduces how to use pan-domain names:
+Customized excluded sites support the correct domain name format and pan-domain name format. 
 
+**The following mainly introduces how to use pan-domain names:**
 1. The program supports generic domain names starting with `*`, such as `*.google.com`, which includes all second-level domain names of `google.com`, but does not include `google.com`;
 2. It should be noted that: `*.google.com` includes `a.google.com`, `wvw.google.com`, but does not include `a.b.google.com`;
 3. It is not recommended to use a generic domain name in general usage scenarios to prevent all subdomain names under the root domain from being excluded.
@@ -350,4 +363,4 @@ Customized excluded sites support the correct domain name format and pan-domain 
 ***
 
 ### 15. Rotating question mark at the top of the page
-Help button, click to open the script usage help page.
+Click the rotating question mark icon at the top of the settings panel for instant help. For bugs or feature requests, please open an [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) or join the [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions) on GitHub.
