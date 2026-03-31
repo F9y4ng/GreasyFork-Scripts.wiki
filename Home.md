@@ -26,13 +26,13 @@
 * ⚙ [详细使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%EF%BC%88%E8%87%AA%E7%94%A8%E8%84%9A%E6%9C%AC%EF%BC%89)
 * 👀 [查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 * 👉 [立即安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)
-
+---
 ### 优雅的搜索引擎助手 | `Google & Baidu Switcher.user.js`
 极大提升搜索效率，为您打造清爽、高效的搜索环境。
 * ⚙ [详细使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E4%BC%98%E9%9B%85%E7%9A%84%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E%E5%8A%A9%E6%89%8B)
 * 👀 [查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
 * 👉 [立即安装此脚本](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
-
+---
 ### 自动关闭知乎登录提示 | `Autoclose Zhihu Login.user.js`
 专注阅读，拒绝打扰。
 * ⚙ [详细使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E8%87%AA%E5%8A%A8%E5%85%B3%E9%97%AD%E7%9F%A5%E4%B9%8E%E7%99%BB%E5%BD%95%E6%8F%90%E7%A4%BA)
