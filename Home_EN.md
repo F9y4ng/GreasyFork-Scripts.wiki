@@ -20,7 +20,7 @@
 > * In some modified versions of Blink-based browsers, disabling DirectWrite will cause the program to fail in identifying most fonts, leading to rendering errors for non-ASCII characters and Emojis.
 > * **Disclaimer:** Future updates will no longer provide compatibility or technical support for browsers with "DirectWrite" disabled. For the best experience, please use official, up-to-date browser versions.
 
-## 🛠️ Script List
+# 🛠️ Scripts List
 ### Font Rendering (Customized) | `Font Rendering.user.js`
 Achieve premium, Mac-like typography without MacType. Enhance your browser's font rendering for a sophisticated and sharp visual experience.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font-Rendering-(Customized))
