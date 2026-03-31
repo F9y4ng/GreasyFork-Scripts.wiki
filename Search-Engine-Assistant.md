@@ -14,7 +14,7 @@
 5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4864) (This installation source is dedicated to Scriptcat Script Manager, for other Script Manager, please install from other sources.)
 
 ## Script menu
-![menu_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a780ba8c-648e-4cad-aa7f-cff3d19f5155)
+![menu_en](https://github.com/user-attachments/assets/2ac9e6d0-c2a0-4db2-8d52-c136a21dbbbb)
 
 ### Script Shortcuts
 The Script menu item has a new configuration item for keyboard shortcuts (function keys + letters) to operate the script menu.
@@ -35,7 +35,7 @@ The Script menu item has a new configuration item for keyboard shortcuts (functi
 ![config_en](https://user-images.githubusercontent.com/15855068/236118764-4152171d-b0a1-4416-bdf7-0d7183115b1a.png)
 
 ## Search Filter Settings [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
-![filter_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6f460c22-4a28-41b4-ad73-3b2b0a052d6d)
+![filter_en](https://github.com/user-attachments/assets/68e133ef-7e7e-48de-9bdd-9bd2ed5a4d55)
 
 ## SearchEngine Jump List
 ![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6c1cc38b-e782-49a8-bfdc-3f3bd3e090c2)
