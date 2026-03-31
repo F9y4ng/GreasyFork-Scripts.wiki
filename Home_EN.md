@@ -38,3 +38,6 @@ Stay focused on reading—no more interruptions.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Autoclose-Zhihu-Login-Prompt)
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Autoclose%20Zhihu%20Login.user.js)
 * 👉 [Install This Script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Autoclose%20Zhihu%20Login.user.js)
+
+## 
+© 2015-2026 F9y4ng. Released under the GPL-3.0 License.
