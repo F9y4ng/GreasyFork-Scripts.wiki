@@ -21,7 +21,7 @@
 > * **重要声明**：本项目后续所有脚本更新将不再对“禁用 DirectWrite”的浏览器进行代码兼容或提供技术支持。为了获得最佳体验，建议您使用主流官方版本的浏览器。
 
 # 🛠️脚本列表
-### 字体渲染（自用脚本）| `Font Rendering.user.js`
+### 字体渲染（自用脚本） | `Font Rendering.user.js`
 无需安装 MacType，即可深度优化浏览器的字体渲染效果，赋予网页文字更加细腻、高级的视觉质感。
 * ⚙ [详细使用说明](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%EF%BC%88%E8%87%AA%E7%94%A8%E8%84%9A%E6%9C%AC%EF%BC%89)
 * 👀 [查看源代码](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
