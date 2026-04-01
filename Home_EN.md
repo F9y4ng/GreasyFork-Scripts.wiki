@@ -26,13 +26,13 @@ Achieve premium, Mac-like typography without MacType. Enhance your browser's fon
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font-Rendering-(Customized))
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 * 👉 [Install This Script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)
-
+---
 ### Search Engine Assistant | `Google & Baidu Switcher.user.js`
 Boost your search productivity by creating a clean, efficient, and distraction-free search environment.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Search-Engine-Assistant)
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
 * 👉 [Install This Script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
-
+---
 ### Autoclose Zhihu Login Prompt | `Autoclose Zhihu Login.user.js`
 Stay focused on reading—no more interruptions.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Autoclose-Zhihu-Login-Prompt)
