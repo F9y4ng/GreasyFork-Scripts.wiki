@@ -21,19 +21,19 @@
 > * **Disclaimer:** Future updates will no longer provide compatibility or technical support for browsers with "DirectWrite" disabled. For the best experience, please use official, up-to-date browser versions.
 
 # 🛠️ Scripts List
-### Font Rendering (Customized) | `Font Rendering.user.js`
+### <img src="https://img.icons8.com/?size=24&id=MrTfA31HZZyr&format=png&color=00000000"> Font Rendering (Customized) | `Font Rendering.user.js`
 Achieve premium, Mac-like typography without MacType. Enhance your browser's font rendering for a sophisticated and sharp visual experience.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Font-Rendering-(Customized))
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
 * 👉 [Install This Script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Font%20Rendering.user.js)
 ---
-### Search Engine Assistant | `Google & Baidu Switcher.user.js`
+### <img src="https://img.icons8.com/?size=24&id=7cXrlWLO2A0K&format=png&color=00000000"> Search Engine Assistant | `Google & Baidu Switcher.user.js`
 Boost your search productivity by creating a clean, efficient, and distraction-free search environment.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Search-Engine-Assistant)
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Google%20%26%20Baidu%20Switcher.user.js)
 * 👉 [Install This Script](https://github.com/F9y4ng/GreasyFork-Scripts/raw/master/Google%20%26%20Baidu%20Switcher.user.js)
 ---
-### Autoclose Zhihu Login Prompt | `Autoclose Zhihu Login.user.js`
+### <img src="https://img.icons8.com/?size=24&id=2Sk9rPFlL-fu&format=png&color=000000"> Autoclose Zhihu Login Prompt | `Autoclose Zhihu Login.user.js`
 Stay focused on reading—no more interruptions.
 * ⚙️ [Detailed User Guide](https://github.com/F9y4ng/GreasyFork-Scripts/wiki/Autoclose-Zhihu-Login-Prompt)
 * 👀 [View Source Code](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Autoclose%20Zhihu%20Login.user.js)
