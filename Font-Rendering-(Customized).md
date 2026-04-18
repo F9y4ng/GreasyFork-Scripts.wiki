@@ -78,7 +78,7 @@ Note: A short cooldown exists between hotkey presses to prevent accidental trigg
 ### Font Rendering Settings Interface<a name="config"></a>
 To preview the complete Font Rendering Settings interface, you can view the [usage help](#configText) for all features.
 
-![settingUI_en](https://github.com/user-attachments/assets/ac1b9397-68c7-4517-a2e1-5dd3b7eb8068)
+![settingUI_en](https://github.com/user-attachments/assets/3f531998-e972-4b6c-a4b5-71c253583a60)
 
 ### Customized font rewrite data
 If you need to reset the font rewrite rules, please visit here for instructions.
