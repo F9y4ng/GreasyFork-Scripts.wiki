@@ -8,7 +8,7 @@ Beyond simple switching, the script integrates advanced features:
 * **Content Purification**: Block specific domains or keywords to filter out "content farms" and information clutter.
 * **Smart Updates**: Stay up-to-date with the latest optimizations and engine support automatically.
 
-**Wide Compatibility**: Fully supports Baidu, Google, Bing, DuckDuckGo, Yandex, Sogou, Qwant, Ecosia, You, Startpage, Brave, Yahoo, Yep, Mojeek, SearXNG, and many other mainstream or niche engines.
+**Wide Compatibility**: Fully supports Baidu, Google, Bing, DuckDuckGo, Yandex, Sogou, Qwant, Ecosia, Startpage, Brave, Yahoo, Yep, Mojeek, SearXNG, and many other mainstream or niche engines.
 
 > [!TIP]
 > * **Visual Optimization**: Perfectly adapted for Dark Mode. The UI elements have been meticulously styled for a premium aesthetic. (Note: For Bing, please use the "System Default" appearance. For Google, a page refresh is required after changing settings.)
@@ -102,9 +102,6 @@ The script provides deep styling and functional optimization for:
 
 #### Ecosia
 ![ecosia](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/08e12bfa-f6c6-45dc-a277-1a3e85f799b7)
-
-#### You
-![you](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/7a96828a-c087-4d40-a6e1-090c95df8a95)
 
 #### StartPage
 ![startpage](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/150faaea-bc8f-4d41-9d3b-9de95faea0d1)
