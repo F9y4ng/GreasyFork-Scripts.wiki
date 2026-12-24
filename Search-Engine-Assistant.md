@@ -24,7 +24,7 @@ Select your preferred source based on your script manager:
 5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4864) (This installation source is dedicated to Scriptcat Script Manager, for other Script Manager, please install from other sources.)
 
 ## Script menu
-![menu_en](https://github.com/user-attachments/assets/2ac9e6d0-c2a0-4db2-8d52-c136a21dbbbb)
+<img width="778" height="246" alt="menu en" src="https://github.com/user-attachments/assets/cb4228cd-3e7f-446c-8d66-44af2a88e885" />
 
 ### Hotkeys
 Boost your efficiency with built-in keyboard shortcuts.
@@ -37,30 +37,30 @@ Boost your efficiency with built-in keyboard shortcuts.
 
 **Note**: To prevent accidental triggers, a "cooldown" interval is implemented. Rapid consecutive presses will be ignored.
 
-## Console
-Real-time feedback on script logic and status.
-
-![console_en](https://github.com/user-attachments/assets/c29fccd1-c8b2-42c6-8cc5-8df8df7b67ee)
-
 ## Configuration
 A sleek, intuitive GUI for all your customization needs.
 
-![config_en](https://user-images.githubusercontent.com/15855068/236118764-4152171d-b0a1-4416-bdf7-0d7183115b1a.png)
+<img width="676" height="1512" alt="config en" src="https://github.com/user-attachments/assets/9af602bf-b4a1-4d75-ae2d-b4d8a49437a6" />
+<img width="676" height="1512" alt="config_tool en" src="https://github.com/user-attachments/assets/36283dd0-1289-4ef7-aed2-59fe5df471a3" />
 
 ## Search Filter 
 Fine-tune your search experience by managing blocked keywords. [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
 
-![filter_en](https://github.com/user-attachments/assets/68e133ef-7e7e-48de-9bdd-9bd2ed5a4d55)
+<img width="900" height="990" alt="filter en" src="https://github.com/user-attachments/assets/3084d644-53dc-4bcb-96b1-6edde4a0f3b8" />
+<img width="864" height="426" alt="filterTool en" src="https://github.com/user-attachments/assets/86cc383e-8fc0-4b7a-b7fc-4a95efb15d6f" />
 
 ## Jump List
 A clean panel for rapid switching between different search providers.
 
-![list_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6c1cc38b-e782-49a8-bfdc-3f3bd3e090c2)
+<img width="400" height="1257" alt="list en" src="https://github.com/user-attachments/assets/608fb4cd-a4bc-487e-924e-73eadb2a1900" />
+
+## Custom SearXNG domain
+
+<img width="804" height="496" alt="searX en" src="https://github.com/user-attachments/assets/a1409048-e7eb-4252-9866-bfa565ef72aa" />
 
 ## Custom Highlights
-Set personalized colors for search keywords to improve readability at a glance.
 
-![customColor_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cd406548-d52f-49ea-b6f7-6bc5ac6da3dd)
+<img width="704" height="678" alt="customColor en" src="https://github.com/user-attachments/assets/eb40c610-37a1-45d2-96ad-5a7fdde1a251" />
 
 ## Supported Search Engines
 The script provides deep styling and functional optimization for:
@@ -108,9 +108,6 @@ The script provides deep styling and functional optimization for:
 
 #### Brave
 ![brave](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cb210ad4-f589-48a5-890a-0c3a9e0e8e25)
-
-#### Yep
-![yep](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8a3c0298-059e-4bcc-b834-5579ee5db154)
 
 #### Mojeek
 ![mojeek](https://github.com/user-attachments/assets/72d9e7ce-0db6-4e07-bdd6-d402634d2e52)
