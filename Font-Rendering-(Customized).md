@@ -30,7 +30,7 @@ The rendering is for reference only, the image size is 1.23M, please be patient 
 
  ***
 
-# Instructions for use V7.0<a name="guide"></a>
+# Instructions for use V8.0<a name="guide"></a>
 ## How to install the script
 1. [Github Gist](https://gist.github.com/66f870cb18cddda4af7f3c555c86acdc.git)
 2. [Script@Github](https://github.com/F9y4ng/GreasyFork-Scripts/blob/master/Font%20Rendering.user.js)
@@ -361,5 +361,3 @@ Customized excluded sites support the correct domain name format and pan-domain 
 
 ### 15. Rotating question mark at the top of the page
 Click the rotating question mark icon at the top of the settings panel for instant help. For bugs or feature requests, please open an [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) or join the [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions) on GitHub.
-<img width="640" height="130" alt="save en" src="https://github.com/user-attachments/assets/5f55dddc-68a5-4c31-9e50-1532369a984c" />
-<img width="900" height="578" alt="backup en" src="https://github.com/user-attachments/assets/699812b5-0305-4a4e-b8fb-ca055388d7d2" />
