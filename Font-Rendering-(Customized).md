@@ -38,27 +38,17 @@ The rendering is for reference only, the image size is 1.23M, please be patient 
 4. [Script@OpenuserJs](https://openuserjs.org/scripts/f9y4ng/Font_Rendering_(Customized)) (WARNING: The name of this installation source script does not match the other sources, do not duplicate the installation!)
 5. [Scripts@Scriptcat](https://scriptcat.org/en/script-show-page/4863) (This installation source is dedicated to Scriptcat script manager, other script managers should be installed from other sources.)
 
-## Script logging (picture)
-Script debugging log (browser press F12 to open the console console screen to see the following information)
-
-![console_en](https://github.com/user-attachments/assets/63570678-869a-4b99-a8f7-136eb0276a51)
-
-## Script error feedback (picture)
-The program automatically activates the error feedback function if a major exception or error occurs during the running of the script.
-
-![errorReport_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b6bec543-26e7-482d-80cb-490376cfd399)
-
 ## Adaptive scroll bar (picture)
 The adaptive scroll bar in the script setting interface will automatically appear when the browser cannot fully display the current page.
 
-![scrollingbar_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/834f9a48-4b7b-487b-a792-7152f95c6a4b)
+<img width="658" height="776" alt="scrollingbar en" src="https://github.com/user-attachments/assets/8023b553-c23d-47dd-a81e-43f997586957" />
 
 ## Script menu (picture)
 To ensure accurate local font detection, the menu uses a delayed loading mechanism (triggered after fonts are loaded or a timeout occurs).
 ### Extended script menu<a name="hotkey"></a>
 
-![menus_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63397298-0562-4b7c-b46f-4ba0996ccf76)
-![menus2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/8bd75f7f-1a44-473e-ac13-0c5fdda45a1e)
+<img width="812" height="243" alt="menus en" src="https://github.com/user-attachments/assets/0688c8fa-8a76-462c-a487-1aa8dc8403bf" />
+<img width="676" height="258" alt="menus2 en" src="https://github.com/user-attachments/assets/9e6a596e-0c43-49a0-be75-a8f9264bc971" />
 
 **The Script menu item has a new configuration item for keyboard shortcuts (function keys + letters) to operate the script menu.**
 
@@ -72,42 +62,43 @@ To ensure accurate local font detection, the menu uses a delayed loading mechani
 Note: A short cooldown exists between hotkey presses to prevent accidental triggers.
 
 ### Advanced Core Settings
-![VIP_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/d975c5fb-8b6c-42fb-91da-db0f017c4d35)
-![VIP2_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/fdc47a27-0994-4e47-b055-5e07d3ce3142)
+
+<img width="900" height="956" alt="VIP en" src="https://github.com/user-attachments/assets/2106c0fb-9392-4225-bc2f-84413ebeea77" />
+<img width="900" height="956" alt="VIP2 en" src="https://github.com/user-attachments/assets/4ba712d5-0f24-4317-814a-e11d29fc79ec" />
 
 ### Font Rendering Settings Interface<a name="config"></a>
 To preview the complete Font Rendering Settings interface, you can view the [usage help](#configText) for all features.
 
-![settingUI_en](https://github.com/user-attachments/assets/3f531998-e972-4b6c-a4b5-71c253583a60)
+<img width="646" height="1590" alt="settingUI en" src="https://github.com/user-attachments/assets/5bacc32a-2423-4b1d-8939-60e34d76dc63" />
 
 ### Customized font rewrite data
 If you need to reset the font rewrite rules, please visit here for instructions.
 
-![fontRewrite_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b68118bf-dd1f-4d95-a1bf-835c518b1aca)
-
-![fontRewriteZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/b06d7940-a433-48a1-9c37-5f3950dbd9e2)
+<img width="836" height="258" alt="fontoverwrite en" src="https://github.com/user-attachments/assets/cbdf3ac6-e69d-4c40-a6ae-e1480dab8a46" />
+<img width="900" height="853" alt="fontrewritezone en" src="https://github.com/user-attachments/assets/859de4b3-acf6-485b-b3c3-a6fc34a47f54" />
 
 #### Firefox input style fix
 If you are using the Firefox browser, due to its style compatibility issues, some `<INPUT>` tags on some sites will be exploded when using the font hot replacement function. If you encounter this kind of problem, please turn on the `<INPUT>` tag style correction function here. Since this data is stored in the browser's localStorage, clearing the browser cookies will cause the saved data to be cleared.
 
-![fontRewriteZone_en](https://github.com/user-attachments/assets/7f579e8b-5202-4987-accb-22b8f7d592e1)
+<img width="900" height="955" alt="fontrewritezone_firefox en" src="https://github.com/user-attachments/assets/d5e1d578-2c11-4e69-a982-969cdd0f5393" />
 
 ### Customized site scaling settings data
 If you need to reset the corrected data rules for site scaling, please visit [here](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/267#discussioncomment-7161615) for instructions.
 
-![fontScaleSet_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/05b466e5-54b5-4b00-85bf-14ba98ae976b)
+<img width="797" height="261" alt="fontscaleset en" src="https://github.com/user-attachments/assets/a4efb93f-36a7-4dfa-9592-55ea2187020e" />
+<img width="900" height="951" alt="fontscalesetzone en" src="https://github.com/user-attachments/assets/4dfda0c2-e816-411d-90cb-613804c448c6" />
 
-![fontScaleSetZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/58255037-13ea-47fb-aded-fdbd876aa004)
 
 ### Bold style stroke correction (Fix Bold)
 Fix a bug in Blink browser of Version 96.0 or above in rendering the stroke attached to the bold style. Enabled by default, please disable it if lagging problem occurs.
 #### Additional Shadow Style Fixes (Add Shadow Fix)
-![fixshadow_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/601fbdf6-78a3-4778-8906-135c18282a13)
+
+<img width="551" height="540" alt="additional fix en" src="https://github.com/user-attachments/assets/a302910d-3102-4a25-857e-437c61805a55" />
 
 Fixed a rendering error in Blink browser version 123.0 and above (default parameters) that adds shadow effects to bold styles. This rendering problem will cause rendering abnormalities of varying severity depending on the custom font. Please determine whether to enable this correction function based on the actual display effect of your local monitor. This option is turned off by default (closed with the bold correction). If the style is abnormal, please turn it off separately.
 
 #### Lazy Loading Fix (Lazyload)
-![lazyload](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/e996cddc-6843-4cd5-be4f-cf0c4ccc2222)
+<img width="551" height="540" alt="additional fix en" src="https://github.com/user-attachments/assets/a302910d-3102-4a25-857e-437c61805a55" />
 
 - This function is turned off by default and only needs to be turned on when the website processing style is abnormal or a program conflict occurs.
 - **Note:** For daily use, please do not turn on delayed loading if there is no abnormal situation, which may cause page rendering blocking or delayed rendering in some sites.
@@ -115,11 +106,11 @@ Fixed a rendering error in Blink browser version 123.0 and above (default parame
 ### Setting interface (save and preview)<a name="save"></a> 
 **Preview button** [[Usage Guidelines](#previewText)]
 
-![preview_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cc036703-890a-4af4-be71-05d829d0a9a5)
+<img width="645" height="150" alt="preview en" src="https://github.com/user-attachments/assets/838377d7-95f8-478c-81f7-39af4b28e3f4" />
 
 **Save button** [[Operation Preview](#savedate)]
 
-![save_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/6944a98a-5001-45df-a7ff-ff523be8d5fd)
+<img width="640" height="130" alt="save en" src="https://github.com/user-attachments/assets/3febe6b1-fcba-403a-9747-bd79ca1e4f07" />
 
 ### Built-in font library
 * If you need to add a new custom font, use [the Custom Font Add feature](#customfont) to add the font into the font library.
@@ -131,12 +122,12 @@ Fixed a rendering error in Blink browser version 123.0 and above (default parame
 ### Custom font selection<a name="setfont"></a>
 By determining whether the fonts listed in the built-in font library have been installed on your system, if they have been installed they are shown in the list, the font table is shown below:
 
-![fontSelect_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/c61aa221-b027-442e-9887-c8f536c59a1e)
+<img width="646" height="802" alt="fontSelect en" src="https://github.com/user-attachments/assets/e9e91ecd-1fca-4912-b0da-50fe9252239c" />
 
 ### Custom font library<a name="customfont"></a>
 Enable customized fonts [[Selection of personalized fonts and how to use custom fonts](#setfontText)]
 
-![customfont_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/4fee32db-3f0b-4d7f-ad81-82d9d10a1dde)
+<img width="701" height="218" alt="customfont_trigger en" src="https://github.com/user-attachments/assets/d6fe6415-e867-4d3b-a4d9-16b1bc78c4fb" />
 
 * You can use this function to add the new fonts you need to the font table. To add them according to the given preset format, please read the instructions of [[1.1 Adding custom fonts]](#custom) carefully.
 * These lead to more effective, predictable, understandable results than font-feature-settings, which is a low-level feature designed to handle special cases where no other way exists to enable or access an OpenType font feature. 
@@ -145,52 +136,58 @@ Enable customized fonts [[Selection of personalized fonts and how to use custom 
   - The tag name is always a [<string>](https://developer.mozilla.org/en-US/docs/Web/CSS/string) of four [ASCII](https://developer.mozilla.org/en-US/docs/Glossary/ASCII) characters. If the tag name has more or fewer characters or if it contains characters outside the U+20 – U+7E code point range, the descriptor is invalid.
   - The optional value can be a positive integer or the keyword on or off. The keywords on and off are synonyms for the values 1 and 0, respectively. If no value is set, the default is 1. For non-boolean OpenType features (e.g., [stylistic alternates](https://learn.microsoft.com/en-ca/typography/opentype/spec/features_pt#tag-salt)), the value implies a particular glyph to be selected; for boolean features, the value turns the feature on or off.
 
-![customfontlibrary_en](https://github.com/user-attachments/assets/03d25826-f7fe-481b-9219-7204e7425479)
+<img width="900" height="971" alt="customfontlibrary en" src="https://github.com/user-attachments/assets/4095ce85-f2c6-4981-be85-01771f48e1e4" />
+<img width="900" height="648" alt="fontAddTool en" src="https://github.com/user-attachments/assets/21f51f4f-2e9d-4205-956a-c65731375200" />
 
 ### Custom monospaced font<a name="custommonofont"></a>
 Enable custom monospaced fonts
 
-![customMonospacedFont_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/63b831e5-48d6-4e3f-a0e6-5ba4dbb06a66)
+<img width="921" height="242" alt="customMonospacedFont en" src="https://github.com/user-attachments/assets/0aa17404-96c6-4fd4-ab05-f3571fda2a33" />
 
 You can add custom monospaced fonts through this function, please read the instructions of [9.1 Adding custom monospaced fonts](#custommono) carefully.
 
-![customMonospacedFontZone_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/cf7fc1e2-5d6b-462d-8fbe-89a1fb5f530e)
+<img width="860" height="921" alt="save_monospace_custom en" src="https://github.com/user-attachments/assets/c1b3bf8b-416f-465a-8b02-6bd7426ac246" />
+<img width="860" height="921" alt="save_monospace_custom_valid en" src="https://github.com/user-attachments/assets/a5705bd7-e6d5-4903-9a53-8bfda0a3f098" />
+
 
 ### Data reset<a name="resetconfig"></a> 
 [[View instructions for data reset](#resetconfigText)]
 
-![reset_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/31554d71-bb16-4a43-8bbb-bc6b8261d1b7)
+<img width="956" height="767" alt="reset en" src="https://github.com/user-attachments/assets/4e499938-ace7-46d3-ac2d-ad2f9e37cd8e" />
 
 ### Backup and restore<a name="backupconfig"></a>
 [[View backup and restore instructions](#backupconfigText)]
 
-![backup_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/134f4a5b-d307-4a15-9390-f0d7a469c1da)
+<img width="900" height="578" alt="backup en" src="https://github.com/user-attachments/assets/50127cc3-4e9c-4403-9c47-5ad3b94c6b50" />
 
 ### Data storage<a name="savedate"></a>
 [[View instructions for saving data](#saveText)]
 
-![saveData_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/2bc06d41-86f0-4424-af68-57f7e43959b0)
+<img width="900" height="473" alt="savedate en" src="https://github.com/user-attachments/assets/05e03ebc-cf9b-4c00-b273-3704c736745f" />
 
 Management of personalized data that can be set up for independent websites
 
-![curSavadate_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/a2665953-f641-4733-abfc-71bba011843a)
+<img width="900" height="483" alt="curSavadate en" src="https://github.com/user-attachments/assets/432a84a9-779b-4de7-b745-e7d5ef3ab324" />
 
 Management of website personalized data lists<a name="alldate"></a> [[Function introduction](#saveText)]
 
-![personalsetting_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5c6cb43b-390b-4291-8fc5-228484739fa7)
+<img width="1040" height="702" alt="personalsetting en" src="https://github.com/user-attachments/assets/c2da8663-ef67-46ae-a71b-25915153fb94" />
 
 ## Introduction to excluded rendering
 ### Disable font rendering for a domain name
-![exclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/5426bc29-a530-47c2-8feb-3af8b8d0a634)
+<img width="900" height="485" alt="exclude en" src="https://github.com/user-attachments/assets/b20f4f84-660d-4031-a449-109bc9ab2f2d" />
 
 ### Restore font rendering for a domain name
-![include_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/002d597d-8783-4b54-8464-8e2abf20a845)
+<img width="900" height="485" alt="include en" src="https://github.com/user-attachments/assets/e2af7b22-ab8b-4358-ad83-1e32df2fdd2e" />
 
 ### Customizing sites that disable font rendering
 The following is an example of resuming rendering under pan-domain name rules and editing the exclusion list. [[Instructions](#panDomain)]
 
-![includePan_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/3cd6e591-3b1c-46de-a405-1eba9b79b5f9)
-![manageExclude_en](https://github.com/F9y4ng/GreasyFork-Scripts/assets/15855068/f0b78721-69c1-469f-bc6b-86de3dad88c6)
+<img width="900" height="601" alt="includePan en" src="https://github.com/user-attachments/assets/db9d9edf-2b0d-473c-b4d0-927f29115a02" />
+
+<img width="890" height="539" alt="manageExclude en" src="https://github.com/user-attachments/assets/8136c97c-7e07-477d-815c-e3b5bb20fc0b" />
+
+<img width="900" height="334" alt="excusionAddTool en" src="https://github.com/user-attachments/assets/d1e101e6-bbad-4e5c-83af-7c27992d6987" />
 
  ***
 
@@ -364,3 +361,5 @@ Customized excluded sites support the correct domain name format and pan-domain 
 
 ### 15. Rotating question mark at the top of the page
 Click the rotating question mark icon at the top of the settings panel for instant help. For bugs or feature requests, please open an [Issues](https://github.com/F9y4ng/GreasyFork-Scripts/issues) or join the [Discussions](https://github.com/F9y4ng/GreasyFork-Scripts/discussions) on GitHub.
+<img width="640" height="130" alt="save en" src="https://github.com/user-attachments/assets/5f55dddc-68a5-4c31-9e50-1532369a984c" />
+<img width="900" height="578" alt="backup en" src="https://github.com/user-attachments/assets/699812b5-0305-4a4e-b8fb-ca055388d7d2" />
