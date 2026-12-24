@@ -146,7 +146,7 @@ Enable custom monospaced fonts
 
 You can add custom monospaced fonts through this function, please read the instructions of [9.1 Adding custom monospaced fonts](#custommono) carefully.
 
-<img width="860" height="921" alt="save_monospace_custom en" src="https://github.com/user-attachments/assets/c1b3bf8b-416f-465a-8b02-6bd7426ac246" />
+<img width="860" height="921" alt="save_monospace_custom en" src="https://github.com/user-attachments/assets/8465f0a8-e43a-497e-abd5-c25d0e70a592" />
 <img width="860" height="921" alt="save_monospace_custom_valid en" src="https://github.com/user-attachments/assets/a5705bd7-e6d5-4903-9a53-8bfda0a3f098" />
 
 
