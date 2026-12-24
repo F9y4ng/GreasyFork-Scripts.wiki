@@ -1,5 +1,5 @@
 # Introduction　[ [中文](优雅的搜索引擎助手) | English ] 　[ [Home](Home_EN) ]
-**Elegant Search Engine Assistant** is a powerful browser script designed to provide the ultimate seamless search switching experience. It empowers users to transition between search engines effortlessly while offering a suite of personalized tools to clean and enhance search results.
+**Elegant Search Engine Assistant** offers a clean, efficient multi-engine search experience. Switch seamlessly between 15 engines like Google, Bing, Baidu, DuckDuckGo, Yandex, Ecosia, Brave, Startpage, and SearXNG. Features include custom engines, keyword highlighting, redirect removal, ad blocking, keyword filtering, and auto-update checks.
 
 Beyond simple switching, the script integrates advanced features:
 
