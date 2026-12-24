@@ -44,7 +44,7 @@ The adaptive scroll bar in the script setting interface will automatically appea
 <img width="658" height="776" alt="scrollingbar en" src="https://github.com/user-attachments/assets/8023b553-c23d-47dd-a81e-43f997586957" />
 
 ## Script menu (picture)
-To ensure accurate local font detection, the menu uses a delayed loading mechanism (triggered after fonts are loaded or a timeout occurs).
+To ensure accurate local font detection, the menu uses a delayed loading mechanism.
 ### Extended script menu<a name="hotkey"></a>
 
 <img width="812" height="243" alt="menus en" src="https://github.com/user-attachments/assets/0688c8fa-8a76-462c-a487-1aa8dc8403bf" />
@@ -175,9 +175,11 @@ Management of website personalized data lists<a name="alldate"></a> [[Function i
 
 ## Introduction to excluded rendering
 ### Disable font rendering for a domain name
+<img width="814" height="251" alt="notallow en" src="https://github.com/user-attachments/assets/eac9ed23-ff06-4096-92b0-ac0bad71b515" />
 <img width="900" height="485" alt="exclude en" src="https://github.com/user-attachments/assets/b20f4f84-660d-4031-a449-109bc9ab2f2d" />
 
 ### Restore font rendering for a domain name
+<img width="678" height="251" alt="allow en" src="https://github.com/user-attachments/assets/63d72748-5425-44dc-bec9-86116af5546a" />
 <img width="900" height="485" alt="include en" src="https://github.com/user-attachments/assets/e2af7b22-ab8b-4358-ad83-1e32df2fdd2e" />
 
 ### Customizing sites that disable font rendering
