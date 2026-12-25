@@ -46,7 +46,7 @@ A sleek, intuitive GUI for all your customization needs.
 ## Search Filter 
 Fine-tune your search experience by managing blocked keywords. [[Setting description](https://github.com/F9y4ng/GreasyFork-Scripts/discussions/288)]
 
-<img width="900" height="990" alt="filter en" src="https://github.com/user-attachments/assets/3084d644-53dc-4bcb-96b1-6edde4a0f3b8" />
+<img width="900" height="990" alt="filter en" src="https://github.com/user-attachments/assets/82fae9c6-71f8-4033-9b28-127665847f75" />
 <img width="864" height="426" alt="filterTool en" src="https://github.com/user-attachments/assets/86cc383e-8fc0-4b7a-b7fc-4a95efb15d6f" />
 
 ## Jump List
