@@ -136,7 +136,7 @@ Enable customized fonts [[Selection of personalized fonts and how to use custom 
   - The tag name is always a [<string>](https://developer.mozilla.org/en-US/docs/Web/CSS/string) of four [ASCII](https://developer.mozilla.org/en-US/docs/Glossary/ASCII) characters. If the tag name has more or fewer characters or if it contains characters outside the U+20 – U+7E code point range, the descriptor is invalid.
   - The optional value can be a positive integer or the keyword on or off. The keywords on and off are synonyms for the values 1 and 0, respectively. If no value is set, the default is 1. For non-boolean OpenType features (e.g., [stylistic alternates](https://learn.microsoft.com/en-ca/typography/opentype/spec/features_pt#tag-salt)), the value implies a particular glyph to be selected; for boolean features, the value turns the feature on or off.
 
-<img width="900" height="971" alt="customfontlibrary en" src="https://github.com/user-attachments/assets/4095ce85-f2c6-4981-be85-01771f48e1e4" />
+<img width="990" height="1071" alt="customfontlibrary en" src="https://github.com/user-attachments/assets/6697e7eb-2442-4d2b-9bdc-ffba685c7126" />
 <img width="900" height="648" alt="fontAddTool en" src="https://github.com/user-attachments/assets/21f51f4f-2e9d-4205-956a-c65731375200" />
 
 ### Custom monospaced font<a name="custommonofont"></a>
